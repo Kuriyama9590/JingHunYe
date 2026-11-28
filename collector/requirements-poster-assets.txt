@@ -1,0 +1,3 @@
+-r requirements.txt
+# Only required when decoding newly exported in-game KTX art.
+texture2ddecoder>=1.0.6

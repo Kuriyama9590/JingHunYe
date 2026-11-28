@@ -1,0 +1,32 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/role-detail/role-detail",
+    "pages/about/about"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#12141c",
+    "navigationBarTitleText": "惊魂夜数据站",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#12141c",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#7a8199",
+    "selectedColor": "#4de2c2",
+    "backgroundColor": "#181b26",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "榜单"
+      },
+      {
+        "pagePath": "pages/about/about",
+        "text": "说明"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

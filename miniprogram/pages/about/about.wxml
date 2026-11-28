@@ -1,0 +1,31 @@
+<view class="page">
+
+  <view class="card">
+    <view class="h">📊 数据是什么</view>
+    <view class="p">基于追捕、逃生榜前300名玩家的公开战绩取得对局，统计《蛋仔派对》逃出惊魂夜巅峰 2v8 的角色出场率与胜平率。每场对局去重后，统计全部2名追捕者和8名逃生者。</view>
+    <view class="p muted" wx:if="{{errorMsg}}">{{errorMsg}}</view>
+    <view class="p muted" wx:if="{{summary}}">
+      当前样本：{{summary.total_battles}} 场对局 · {{summary.total_players}} 名玩家 ·
+      {{summary.time_from}} ~ {{summary.time_to}}
+    </view>
+    <view class="p muted" wx:if="{{summary}}">来源榜单覆盖 {{summary.leaderboard_players}} 人，其中 {{summary.public_players}} 人有公开样本，{{summary.unavailable_players}} 人无公开样本；筛选后的对局共涉及 {{summary.total_players}} 名参赛者。采集于 {{summary.updated_at}}。</view>
+    <view class="p muted" wx:if="{{summary.is_stale}}">这是历史快照，距采集已超过3天，不代表实时榜单。</view>
+  </view>
+
+  <view class="card">
+    <view class="h">🧮 口径说明</view>
+    <view class="p"><text class="k">出场率</text> = 该角色出场人次 ÷ 同阵营总出场人次。每位参赛者计1人次，同局2名矿工计2次，其他角色也分别累计。每场对局只纳入一次；每场追捕分母计2人次、逃生分母计8人次。</view>
+    <view class="p"><text class="k">胜平率</text> = （该角色胜场＋平局）÷ 该角色有效出场人次。零样本留空，不按0%展示。</view>
+    <view class="p">仅纳入实际模式与原始模式均为1347、返回10人且无AI标记的对局；任一玩家有AI或未知标记均剔除。“无AI标记”不保证所有对手都是真人。</view>
+    <view class="p">胜负未知、缺失详情及身份/角色未通过核对的记录不纳入；隐藏战绩不计作失败。当前没有可靠的逐局段位分布。</view>
+    <view class="p">样本仅覆盖主页可查记录，不代表全服、全赛季或生涯统计。更新时间为采集时间。</view>
+  </view>
+
+  <view class="card">
+    <view class="h">⚠️ 声明</view>
+    <view class="p">1. 本工具为玩家自制的数据统计项目，与网易官方无关。</view>
+    <view class="p">2. 数据来自公开战绩采样，仅供个人学习研究，请勿用于商业用途。</view>
+    <view class="p">3. 样本量有限时（单角色 &lt; 100 场）统计波动较大，参考意义有限。</view>
+  </view>
+
+</view>

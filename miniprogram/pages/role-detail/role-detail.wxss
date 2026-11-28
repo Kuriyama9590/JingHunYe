@@ -1,0 +1,108 @@
+/* 详情页 */
+.detail-head {
+  gap: 16rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.detail-name {
+  flex: 1;
+  min-width: 0;
+  word-break: break-all;
+  font-size: 36rpx;
+  font-weight: 700;
+}
+.detail-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  row-gap: 24rpx;
+  margin-top: 30rpx;
+}
+.ds-item { text-align: center; width: 33.33%; }
+.ds-num {
+  font-size: 34rpx;
+  font-weight: 700;
+}
+.ds-num.hl { color: #4de2c2; }
+.ds-label {
+  font-size: 22rpx;
+  color: #7a8199;
+  margin-top: 6rpx;
+}
+
+.section-title {
+  font-size: 28rpx;
+  font-weight: 600;
+  margin-bottom: 24rpx;
+}
+.chart-tip {
+  margin-top: 16rpx;
+  font-size: 20rpx;
+  color: #565d75;
+  text-align: center;
+}
+
+/* 每日趋势：横向滚动柱状图 */
+.trend-scroll {
+  display: flex;
+  align-items: flex-end;
+  gap: 14rpx;
+  overflow-x: auto;
+  padding-bottom: 8rpx;
+}
+.trend-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 72rpx;
+}
+.trend-winrate {
+  font-size: 18rpx;
+  color: #9aa3bd;
+  margin-bottom: 8rpx;
+}
+.trend-bar-zone {
+  width: 34rpx;
+  height: 160rpx;
+  background: #262b3b;
+  border-radius: 8rpx 8rpx 0 0;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.trend-bar {
+  width: 100%;
+  background: linear-gradient(180deg, #4de2c2, #18c79a);
+  border-radius: 8rpx 8rpx 0 0;
+}
+.trend-bar.hunter { background: linear-gradient(180deg, #ff7a5c, #e0483e); }
+.trend-day {
+  font-size: 18rpx;
+  color: #7a8199;
+  margin-top: 8rpx;
+  transform: scale(0.9);
+}
+.trend-picks {
+  font-size: 18rpx;
+  color: #565d75;
+}
+
+/* 段位分布 */
+.tier-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18rpx;
+  gap: 20rpx;
+}
+.tier-name {
+  width: 110rpx;
+  font-size: 24rpx;
+  color: #9aa3bd;
+}
+.tier-nums {
+  width: 190rpx;
+  font-size: 22rpx;
+  color: #7a8199;
+  text-align: right;
+}

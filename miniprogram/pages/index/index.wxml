@@ -1,0 +1,80 @@
+<view class="page">
+
+  <!-- 顶部：数据总览 -->
+  <view class="card head-card" wx:if="{{summary}}">
+    <view class="head-row">
+      <view class="head-item">
+        <view class="head-num">{{summary.total_battles}}</view>
+        <view class="head-label">样本对局</view>
+      </view>
+      <view class="head-item">
+        <view class="head-num">{{summary.total_players}}</view>
+        <view class="head-label">采样玩家</view>
+      </view>
+      <view class="head-item">
+        <view class="head-num">{{summary.total_picks}}</view>
+        <view class="head-label">出场记录</view>
+      </view>
+    </view>
+    <view class="head-meta">
+      <text class="tag warn" wx:if="{{summary.is_mock}}">模拟数据</text>
+      <text class="muted">采集于 {{summary.updated_at}}</text>
+    </view>
+    <view class="muted">{{summary.scope_label}}</view>
+    <view class="muted">追捕 {{summary.side_samples.hunter}} 人次 · 逃生 {{summary.side_samples.survivor}} 人次</view>
+    <view class="muted">全部参赛者逐人计数，同局同角色分别累计；剔除AI · 胜平率＝（胜＋平）÷人次</view>
+    <view class="tag warn" wx:if="{{summary.is_stale}}">当前为历史快照，距采集已超过3天</view>
+  </view>
+
+  <!-- 阵营切换 -->
+  <view class="side-tabs">
+    <view class="side-tab {{side === 'hunter' ? 'active hunter' : ''}}" data-side="hunter" bindtap="switchSide">
+      🔪 追捕者
+    </view>
+    <view class="side-tab {{side === 'survivor' ? 'active survivor' : ''}}" data-side="survivor" bindtap="switchSide">
+      🏃 逃生者
+    </view>
+  </view>
+
+  <!-- 排序切换 -->
+  <view class="sort-row">
+    <view class="sort-item {{sort === 'pick_rate' ? 'on' : ''}}" data-sort="pick_rate" bindtap="switchSort">按出场率</view>
+    <view class="sort-item {{sort === 'win_rate' ? 'on' : ''}}" data-sort="win_rate" bindtap="switchSort">按胜平率</view>
+    <view class="sort-tip">出场率 = 角色出场人次 / 该阵营总人次</view>
+  </view>
+
+  <!-- 角色榜 -->
+  <view wx:if="{{loading}}" class="empty">加载中…</view>
+  <view wx:elif="{{errorMsg}}" class="empty">{{errorMsg}}</view>
+  <view wx:elif="{{roles.length === 0}}" class="empty">暂无数据</view>
+
+  <view wx:else class="role-list">
+    <view class="card role-card" wx:for="{{roles}}" wx:key="role_id"
+          data-id="{{item.role_id}}" bindtap="goDetail">
+
+      <view class="role-head">
+        <view class="role-rank rank-{{index + 1}}">{{index + 1}}</view>
+        <view class="role-name">{{item.name}}</view>
+        <view class="role-picks">{{item.picks}} 人次</view>
+      </view>
+
+      <view class="stat-row">
+        <view class="stat-label">出场率 {{item.pick_rate === null ? '暂无样本' : item.pick_rate + '%'}} </view>
+        <view class="bar-track">
+          <view class="bar-fill pick" style="width: {{item.pick_rate || 0}}%"></view>
+        </view>
+      </view>
+
+      <view class="stat-row">
+        <view class="stat-label">胜平率 {{item.win_rate === null ? '暂无样本' : item.win_rate + '%'}}
+        </view>
+        <view class="bar-track">
+          <view class="bar-fill win {{side === 'hunter' ? 'hunter' : ''}}"
+                style="width: {{item.win_rate || 0}}%"></view>
+        </view>
+      </view>
+
+    </view>
+  </view>
+
+</view>

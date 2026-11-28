@@ -1,0 +1,1849 @@
+/* ==========================================================================
+   逃出惊魂夜 · 巅峰 2v8 周报 — 暗夜哥特数据期刊视觉系统 (v2 HTML/CSS)
+   Canvas: 1080 x 1440 (3:4 Douyin)
+   Douyin Safe Box: left 64px, top 140px, right 900px, bottom 1216px
+                    (width 836px, height 1076px)
+   ========================================================================== */
+
+:root {
+  --canvas-w: 1080px;
+  --canvas-h: 1440px;
+
+  --safe-left: 64px;
+  --safe-top: 140px;
+  --safe-w: 836px;
+  --safe-h: 1076px;
+
+  /* Fonts (100% locally installed on Windows + repo assets) */
+  --font-display: 'Noto Serif SC', 'Source Han Serif SC', 'STSong', Georgia, serif;
+  --font-num: 'Bahnschrift', 'DIN Alternate', 'Segoe UI', sans-serif;
+  --font-sans: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+
+  /* Core Ink Hierarchy */
+  --ink-primary: #f5efe2;
+  --ink-secondary: #bccbc8;
+  --ink-muted: #829795;
+  --ink-dim: #5f7473;
+
+  /* Accent & Faction Palette */
+  --gold: #d9b87a;
+  --gold-bright: #f0d7a3;
+  --gold-line: rgba(217, 184, 122, 0.28);
+  --gold-line-soft: rgba(217, 184, 122, 0.14);
+
+  --hunter: #ffab66;
+  --hunter-bright: #ffd0a1;
+  --hunter-soft: rgba(255, 166, 94, 0.14);
+  --hunter-bar: rgba(255, 158, 82, 0.24);
+  --hunter-glow: rgba(255, 148, 66, 0.34);
+
+  --survivor: #6de6c4;
+  --survivor-bright: #adf7e2;
+  --survivor-soft: rgba(109, 230, 196, 0.13);
+  --survivor-bar: rgba(94, 224, 188, 0.22);
+  --survivor-glow: rgba(78, 218, 178, 0.30);
+
+  --draw: #9db1af;
+
+  /* Unified Glass Surface */
+  --glass-bg: linear-gradient(180deg, rgba(15, 29, 37, 0.80) 0%, rgba(9, 19, 26, 0.88) 100%);
+  --glass-bg-deep: linear-gradient(180deg, rgba(12, 23, 31, 0.86) 0%, rgba(8, 16, 22, 0.93) 100%);
+  --glass-shadow: 0 14px 36px rgba(0, 0, 0, 0.44), inset 0 1px 0 rgba(255, 246, 224, 0.11);
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: var(--canvas-w);
+  height: var(--canvas-h);
+  overflow: hidden;
+  background: #060e14;
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+.num {
+  font-family: var(--font-num);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+.page {
+  position: relative;
+  width: var(--canvas-w);
+  height: var(--canvas-h);
+  overflow: hidden;
+  background: #060e14;
+}
+
+/* ---------- Full-bleed Atmospheric Background & Scrim ---------- */
+.bg-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.page--standard .bg-art {
+  filter: saturate(0.92) contrast(1.04);
+}
+
+.page--map .bg-art {
+  filter: saturate(0.88) brightness(0.90) contrast(1.04);
+}
+
+.bg-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    /* Strong reading basin over left safe area */
+    radial-gradient(ellipse 920px 1180px at 38% 48%, rgba(6, 15, 22, 0.78) 0%, rgba(6, 15, 22, 0.62) 58%, rgba(5, 11, 17, 0.42) 100%),
+    /* Right-side highlight taming (keeps Douyin right edge + bright buildings calm) */
+    linear-gradient(90deg, rgba(5, 13, 19, 0.80) 0%, rgba(5, 13, 19, 0.64) 68%, rgba(5, 11, 16, 0.46) 86%, rgba(4, 9, 14, 0.58) 100%),
+    /* Top and bottom editorial vignette */
+    linear-gradient(180deg, rgba(4, 10, 15, 0.64) 0%, rgba(4, 10, 15, 0.08) 18%, rgba(4, 10, 15, 0.14) 80%, rgba(4, 10, 15, 0.72) 100%);
+}
+
+.page--map .bg-scrim {
+  background:
+    radial-gradient(ellipse 880px 1140px at 40% 48%, rgba(7, 15, 22, 0.76) 0%, rgba(7, 15, 22, 0.56) 60%, rgba(5, 10, 16, 0.36) 100%),
+    linear-gradient(90deg, rgba(6, 13, 20, 0.76) 0%, rgba(6, 13, 20, 0.58) 70%, rgba(6, 11, 18, 0.36) 88%, rgba(4, 8, 14, 0.52) 100%),
+    linear-gradient(180deg, rgba(5, 10, 16, 0.58) 0%, rgba(5, 10, 16, 0.06) 20%, rgba(5, 10, 16, 0.12) 82%, rgba(5, 10, 16, 0.66) 100%);
+}
+
+/* Subtle fine editorial grain */
+.bg-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  opacity: 0.032;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- Douyin Safe Frame (STRICT 64, 140 -> 900, 1216) ---------- */
+.safe-frame {
+  position: absolute;
+  left: var(--safe-left);
+  top: var(--safe-top);
+  width: var(--safe-w);
+  height: var(--safe-h);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Unified Editorial Header ---------- */
+.page-header {
+  flex: 0 0 auto;
+  margin-bottom: 16px;
+}
+
+.header-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+}
+
+.kicker-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 8px rgba(217, 184, 122, 0.7);
+}
+
+.kicker--hunter { color: var(--hunter); }
+.kicker--hunter .kicker-dot { background: var(--hunter); box-shadow: 0 0 8px var(--hunter-glow); }
+.kicker--survivor { color: var(--survivor); }
+.kicker--survivor .kicker-dot { background: var(--survivor); box-shadow: 0 0 8px var(--survivor-glow); }
+
+.date-chip {
+  font-family: var(--font-num);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--gold-line-soft);
+}
+
+.header-main-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.page-title {
+  font-family: var(--font-display);
+  font-size: 52px;
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: 0.03em;
+  background: linear-gradient(180deg, #fffaf0 0%, #efe1c4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.55));
+}
+
+.header-podium {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 4px;
+}
+
+.header-podium-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.16), rgba(8, 17, 23, 0.92));
+  border: 1.5px solid var(--gold-line);
+  padding: 2px;
+  object-fit: contain;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
+}
+
+.header-podium-avatar:first-child {
+  width: 56px;
+  height: 56px;
+  border-color: var(--gold);
+  box-shadow: 0 0 16px rgba(217, 184, 122, 0.35), 0 6px 14px rgba(0, 0, 0, 0.5);
+}
+
+.header-sub-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--gold-line-soft);
+}
+
+.page-subtitle {
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  letter-spacing: 0.02em;
+}
+
+.scope-pill {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 3px 11px;
+  border-radius: 6px;
+  background: rgba(217, 184, 122, 0.11);
+  border: 1px solid rgba(217, 184, 122, 0.28);
+  color: var(--gold-bright);
+}
+
+.scope-pill--hunter {
+  background: var(--hunter-soft);
+  border-color: rgba(255, 171, 102, 0.34);
+  color: var(--hunter-bright);
+}
+
+.scope-pill--survivor {
+  background: var(--survivor-soft);
+  border-color: rgba(109, 230, 196, 0.34);
+  color: var(--survivor-bright);
+}
+
+/* ---------- Unified Main Content & Footer ---------- */
+.page-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.page-footer {
+  flex: 0 0 auto;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--gold-line-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.footer-note {
+  font-size: 15px;
+  line-height: 1.38;
+  color: var(--ink-muted);
+}
+
+.footer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15px;
+  color: var(--ink-dim);
+  letter-spacing: 0.04em;
+}
+
+.page-num {
+  font-family: var(--font-num);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  letter-spacing: 0.08em;
+}
+
+/* ---------- Unified Glass Card System (L1 & L2) ---------- */
+.glass-card {
+  position: relative;
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px) saturate(112%);
+  border: 1px solid var(--gold-line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--glass-shadow);
+  overflow: hidden;
+}
+
+/* Delicate antique-gold corner ticks on every glass card */
+.glass-card::before,
+.glass-card::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.glass-card::before {
+  top: 6px;
+  left: 6px;
+  border-top: 1.5px solid rgba(217, 184, 122, 0.55);
+  border-left: 1.5px solid rgba(217, 184, 122, 0.55);
+  border-top-left-radius: 3px;
+}
+
+.glass-card::after {
+  bottom: 6px;
+  right: 6px;
+  border-bottom: 1.5px solid rgba(217, 184, 122, 0.55);
+  border-right: 1.5px solid rgba(217, 184, 122, 0.55);
+  border-bottom-right-radius: 3px;
+}
+
+/* ---------- Unified 3-Metric Stat Strip (replaces 3 mismatched boxes) ---------- */
+.stat-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 13px 0;
+}
+
+.stat-strip--compact {
+  padding: 10px 0;
+}
+
+.stat-cell {
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  position: relative;
+}
+
+.stat-cell + .stat-cell::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 14%;
+  bottom: 14%;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, var(--gold-line), transparent);
+}
+
+.stat-value {
+  font-family: var(--font-num);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--ink-primary);
+  letter-spacing: 0.02em;
+}
+
+.stat-strip--compact .stat-value {
+  font-size: 30px;
+}
+
+.stat-value--hunter { color: var(--hunter); }
+.stat-value--survivor { color: var(--survivor); }
+.stat-value--gold { color: var(--gold-bright); }
+
+.stat-label {
+  font-size: 15px;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+/* ---------- Ranking Tables with Embedded Data Bars (03, 08, 11-14) ---------- */
+.rank-card {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 14px 12px;
+}
+
+.rank-table-head {
+  display: grid;
+  grid-template-columns: 50px 1fr 110px 136px;
+  align-items: center;
+  padding: 4px 12px 10px;
+  border-bottom: 1px solid var(--gold-line);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  letter-spacing: 0.06em;
+}
+
+.rank-table-head .col-right {
+  text-align: right;
+}
+
+.rank-list {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 6px;
+  gap: 4px;
+}
+
+.rank-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 50px 1fr 110px 136px;
+  align-items: center;
+  padding: 0 12px;
+  flex: 1 1 0;
+  min-height: 46px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.022);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  overflow: hidden;
+}
+
+.rank-row--top {
+  background: rgba(255, 255, 255, 0.045);
+  border-color: rgba(217, 184, 122, 0.16);
+}
+
+.rank-row--top.is-hunter {
+  border-left: 3.5px solid var(--hunter);
+}
+
+.rank-row--top.is-survivor {
+  border-left: 3.5px solid var(--survivor);
+}
+
+/* Embedded Horizontal Data Bar */
+.rank-bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.is-hunter .rank-bar {
+  background: linear-gradient(90deg, rgba(255, 166, 94, 0.22) 0%, rgba(255, 166, 94, 0.05) 100%);
+}
+
+.is-survivor .rank-bar {
+  background: linear-gradient(90deg, rgba(109, 230, 196, 0.20) 0%, rgba(109, 230, 196, 0.04) 100%);
+}
+
+.rank-row > *:not(.rank-bar) {
+  position: relative;
+  z-index: 1;
+}
+
+.rank-idx {
+  font-family: var(--font-num);
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.rank-row--top.is-hunter .rank-idx { color: var(--hunter); }
+.rank-row--top.is-survivor .rank-idx { color: var(--survivor); }
+
+.role-cell {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.role-avatar-ring {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.14), rgba(7, 14, 20, 0.90));
+  border: 1px solid rgba(217, 184, 122, 0.26);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.rank-row--top .role-avatar-ring {
+  border-color: rgba(217, 184, 122, 0.62);
+}
+
+.role-avatar {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
+.role-name-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.role-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.role-alias {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.role-prop {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  opacity: 0.9;
+  margin-left: 2px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
+}
+
+.rank-picks {
+  text-align: right;
+  font-family: var(--font-num);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.rank-rate {
+  text-align: right;
+  font-family: var(--font-num);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.rank-row--top.is-hunter .rank-rate { color: var(--hunter-bright); }
+.rank-row--top.is-survivor .rank-rate { color: var(--survivor-bright); }
+
+/* ---------- 22-Role Tiered Survivor Layout (04, 09) ---------- */
+.survivor-tiered-card {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 14px 12px;
+  gap: 8px;
+}
+
+.tier-top-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tier-top-list .rank-row {
+  flex: 0 0 auto;
+  min-height: 45px;
+  height: 45px;
+}
+
+.tier-top-list .role-avatar-ring {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+}
+
+.tier-top-list .role-avatar {
+  width: 34px;
+  height: 34px;
+}
+
+.tier-top-list .role-name { font-size: 20px; }
+.tier-top-list .role-alias { font-size: 15px; }
+.tier-top-list .rank-picks { font-size: 19px; }
+.tier-top-list .rank-rate { font-size: 23px; }
+.tier-top-list .role-prop { width: 26px; height: 26px; }
+
+.tier-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 2px 4px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.10em;
+  color: var(--ink-muted);
+}
+
+.tier-divider::before,
+.tier-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-line), transparent);
+}
+
+.tier-compact-grid {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 5px 10px;
+}
+
+.compact-role-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  overflow: hidden;
+}
+
+.compact-role-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, rgba(109, 230, 196, 0.16), rgba(109, 230, 196, 0.03));
+  z-index: 0;
+}
+
+.compact-role-left {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.compact-idx {
+  font-family: var(--font-num);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  width: 22px;
+  flex: 0 0 22px;
+}
+
+.compact-avatar {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: rgba(7, 14, 20, 0.72);
+  border: 1px solid rgba(217, 184, 122, 0.22);
+}
+
+.compact-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink-primary);
+  white-space: nowrap;
+}
+
+.compact-alias {
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin-left: 3px;
+}
+
+.compact-right {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.compact-picks {
+  font-family: var(--font-num);
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+
+.compact-rate {
+  font-family: var(--font-num);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  min-width: 56px;
+  text-align: right;
+}
+
+/* ---------- 01 COVER PAGE (Magazine Grade) ---------- */
+.page--cover .bg-scrim {
+  background:
+    linear-gradient(180deg, rgba(16, 10, 32, 0.88) 0%, rgba(16, 10, 32, 0.56) 28%, rgba(12, 8, 26, 0.08) 52%, rgba(8, 6, 18, 0.30) 100%),
+    radial-gradient(ellipse 680px 420px at 30% 22%, rgba(34, 18, 62, 0.55) 0%, transparent 72%);
+}
+
+.cover-top {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cover-masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(230, 208, 255, 0.26);
+}
+
+.cover-brand {
+  font-family: var(--font-num);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: #e4d4ff;
+  text-transform: uppercase;
+}
+
+.cover-issue {
+  font-family: var(--font-num);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.10em;
+  color: #f3dcab;
+}
+
+.cover-title-block {
+  margin-top: 4px;
+}
+
+.cover-eyebrow {
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #e8ddff;
+  text-shadow: 0 4px 20px rgba(10, 4, 24, 0.85);
+}
+
+.cover-headline {
+  font-family: var(--font-display);
+  font-size: 92px;
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: 0.06em;
+  margin-top: 4px;
+  background: linear-gradient(180deg, #ffffff 0%, #f5e6ff 46%, #e7c98f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 8px 26px rgba(8, 4, 22, 0.88));
+}
+
+.cover-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.cover-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(16, 10, 32, 0.66);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(235, 212, 255, 0.28);
+  font-size: 16px;
+  font-weight: 600;
+  color: #f4ecff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.cover-pill strong {
+  color: #f4d697;
+  font-family: var(--font-num);
+}
+
+.cover-bottom-bar {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: rgba(12, 8, 24, 0.68);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(230, 206, 255, 0.22);
+  font-size: 15px;
+  color: #ddd2f0;
+}
+
+/* ---------- 02 BRIEFING PAGE ---------- */
+.briefing-section {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--gold-bright);
+  letter-spacing: 0.06em;
+}
+
+.section-tag::before {
+  content: '';
+  width: 4px;
+  height: 16px;
+  border-radius: 2px;
+  background: var(--gold);
+}
+
+.section-tag--survivor { color: var(--survivor-bright); }
+.section-tag--survivor::before { background: var(--survivor); }
+.section-tag--hunter { color: var(--hunter-bright); }
+.section-tag--hunter::before { background: var(--hunter); }
+
+.section-sub {
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+
+.delta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.delta-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.delta-card--hunter {
+  border-left: 3.5px solid var(--hunter);
+  background: linear-gradient(135deg, rgba(255, 166, 94, 0.10), rgba(255, 255, 255, 0.02));
+}
+
+.delta-card--survivor {
+  border-left: 3.5px solid var(--survivor);
+  background: linear-gradient(135deg, rgba(109, 230, 196, 0.10), rgba(255, 255, 255, 0.02));
+}
+
+.delta-portrait {
+  width: 82px;
+  height: 82px;
+  flex: 0 0 82px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.14), rgba(6, 14, 20, 0.92));
+  border: 1.5px solid var(--gold-line);
+  padding: 3px;
+  object-fit: contain;
+}
+
+.delta-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.delta-role {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.delta-value-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.delta-big {
+  font-family: var(--font-num);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--survivor-bright);
+}
+
+.delta-card--hunter .delta-big {
+  color: var(--hunter-bright);
+}
+
+.delta-unit {
+  font-size: 14px;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.delta-transition {
+  font-family: var(--font-num);
+  font-size: 16px;
+  color: var(--ink-secondary);
+}
+
+/* Game Update Split Card */
+.update-split {
+  display: grid;
+  grid-template-columns: 1fr 228px;
+  gap: 18px;
+  align-items: center;
+}
+
+.update-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.update-headline {
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 900;
+  color: var(--ink-primary);
+  letter-spacing: 0.03em;
+}
+
+.update-date-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.update-date-big {
+  font-family: var(--font-num);
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--gold-bright);
+}
+
+.update-status-pill {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(217, 184, 122, 0.16);
+  border: 1px solid rgba(217, 184, 122, 0.42);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--gold-bright);
+}
+
+.update-detail {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.update-source {
+  font-size: 15px;
+  color: var(--ink-muted);
+}
+
+.update-media-frame {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.update-img-box {
+  width: 216px;
+  height: 186px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(217, 184, 122, 0.40);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.52);
+  position: relative;
+  background: #0b1620;
+}
+
+.update-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 42% 40%;
+  transform: scale(1.34);
+}
+
+.update-img-box::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 28px rgba(6, 13, 20, 0.58);
+  pointer-events: none;
+}
+
+.update-caption {
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+/* Editorial Notes Card */
+.notes-split {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 16px;
+  align-items: center;
+}
+
+.notes-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.notes-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 23px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.3;
+}
+
+.notes-line::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.notes-art {
+  width: 216px;
+  height: 132px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.55));
+}
+
+/* ---------- 05 HUNTER PAIRS PAGE ---------- */
+.pairs-stack {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pair-card {
+  flex: 1 1 0;
+  padding: 20px 24px;
+  display: grid;
+  grid-template-columns: 295px 1fr;
+  gap: 24px;
+  align-items: center;
+  border-left: 4px solid var(--hunter);
+}
+
+.pair-card--rank1 {
+  background: linear-gradient(135deg, rgba(40, 29, 24, 0.86) 0%, rgba(12, 22, 30, 0.90) 65%);
+  border-color: rgba(255, 171, 102, 0.45);
+  border-left-width: 5px;
+}
+
+.pair-left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pair-rank-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 3px 12px;
+  border-radius: 6px;
+  background: var(--hunter-soft);
+  border: 1px solid rgba(255, 171, 102, 0.36);
+  font-family: var(--font-num);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.10em;
+  color: var(--hunter-bright);
+}
+
+.pair-avatars {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pair-medallion {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 35%, rgba(255, 186, 128, 0.20), rgba(9, 17, 24, 0.94) 72%);
+  border: 1.5px solid rgba(217, 184, 122, 0.55);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.52);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.pair-medallion img {
+  width: 102px;
+  height: 102px;
+  object-fit: contain;
+}
+
+.pair-plus {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.pair-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pair-names {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--ink-primary);
+  letter-spacing: 0.02em;
+}
+
+.pair-aliases {
+  font-size: 16px;
+  color: var(--ink-muted);
+  margin-top: -6px;
+}
+
+/* Tight Proximity Metric Group */
+.pair-metrics-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.pair-count-group {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.pair-count-num {
+  font-family: var(--font-num);
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--hunter-bright);
+}
+
+.pair-count-unit {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.pair-share-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.pair-share-label {
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+
+.pair-share-num {
+  font-family: var(--font-num);
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.pair-bar-track {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.pair-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--hunter) 0%, var(--hunter-bright) 100%);
+  box-shadow: 0 0 12px var(--hunter-glow);
+}
+
+.pair-prop-watermark {
+  position: absolute;
+  right: 14px;
+  top: 12px;
+  display: flex;
+  gap: 6px;
+  opacity: 0.65;
+}
+
+.pair-prop-watermark img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.6));
+}
+
+.pair-summary-banner {
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pair-summary-main {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.pair-summary-sub {
+  font-size: 15px;
+  color: var(--ink-muted);
+}
+
+/* ---------- 06 SURVIVOR PERFORMANCE (2x2 Stage) ---------- */
+.perf-grid-4 {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.perf-card {
+  padding: 18px 20px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.perf-card--survivor {
+  border-top: 3px solid var(--survivor);
+}
+
+.perf-card--hunter {
+  border-top: 3px solid var(--hunter);
+}
+
+.perf-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.perf-metric-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--survivor-bright);
+  letter-spacing: 0.04em;
+}
+
+.perf-card--hunter .perf-metric-title {
+  color: var(--hunter-bright);
+}
+
+.perf-prop-badge {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.6));
+}
+
+.perf-center-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 8px 0;
+}
+
+.perf-spotlight {
+  width: 132px;
+  height: 132px;
+  flex: 0 0 132px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 45%, rgba(109, 230, 196, 0.24) 0%, rgba(10, 22, 29, 0.85) 68%, transparent 100%);
+  border: 1px solid rgba(109, 230, 196, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.perf-spotlight img {
+  width: 118px;
+  height: 118px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.55));
+}
+
+.perf-number-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.perf-big-num {
+  font-family: var(--font-num);
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 0.98;
+  color: var(--ink-primary);
+}
+
+.perf-unit {
+  font-size: 16px;
+  color: var(--ink-muted);
+}
+
+.perf-card-foot {
+  padding-top: 12px;
+  border-top: 1px solid var(--gold-line-soft);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.perf-role-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.perf-sample {
+  font-family: var(--font-num);
+  font-size: 15px;
+  color: var(--ink-muted);
+}
+
+/* ---------- 07 HUNTER PERFORMANCE (2 Tall Award Columns) ---------- */
+.perf-grid-2 {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.hunter-perf-card {
+  padding: 20px 22px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.hunter-perf-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hunter-spotlight {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 42%, rgba(255, 171, 102, 0.24) 0%, rgba(18, 25, 32, 0.72) 62%, transparent 74%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 4px 0;
+}
+
+.hunter-spotlight img {
+  width: 214px;
+  height: 214px;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.62));
+}
+
+.hunter-perf-role {
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--ink-primary);
+}
+
+.hunter-perf-score {
+  font-family: var(--font-num);
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1.02;
+  color: var(--hunter-bright);
+  margin: 2px 0;
+}
+
+.hunter-perf-meta {
+  font-size: 16px;
+  color: var(--ink-secondary);
+  line-height: 1.45;
+}
+
+.runnerup-box {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.runnerup-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15px;
+  color: var(--ink-secondary);
+}
+
+.runnerup-rank {
+  font-family: var(--font-num);
+  font-weight: 700;
+  color: var(--gold);
+  margin-right: 6px;
+}
+
+.runnerup-val {
+  font-family: var(--font-num);
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+/* Threshold Callout Banner (06 & 07) */
+.threshold-banner {
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink-primary);
+}
+
+.threshold-banner strong {
+  font-family: var(--font-num);
+  font-size: 26px;
+  color: var(--gold-bright);
+}
+
+.threshold-banner--survivor strong { color: var(--survivor-bright); }
+.threshold-banner--hunter strong { color: var(--hunter-bright); }
+
+/* ---------- 10-14 MAP WIN RATE CHAPTER ---------- */
+.winrate-card {
+  padding: 20px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.winrate-cols {
+  display: grid;
+  grid-template-columns: 1fr 0.72fr 1fr;
+  align-items: center;
+  text-align: center;
+}
+
+.winrate-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+}
+
+.winrate-col + .winrate-col::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 16%;
+  bottom: 16%;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, var(--gold-line), transparent);
+}
+
+.winrate-label {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.winrate-label--hunter { color: var(--hunter); }
+.winrate-label--draw { color: var(--draw); }
+.winrate-label--survivor { color: var(--survivor); }
+
+.winrate-pct {
+  font-family: var(--font-num);
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.02;
+}
+
+.winrate-pct--hunter { color: var(--hunter-bright); }
+.winrate-pct--draw { font-size: 44px; color: var(--ink-secondary); }
+.winrate-pct--survivor { color: var(--survivor-bright); }
+
+.winrate-games {
+  font-family: var(--font-num);
+  font-size: 17px;
+  color: var(--ink-muted);
+}
+
+/* 18px Thick Segmented Bar with 50% Balance Axis */
+.winbar-wrap {
+  position: relative;
+  padding-top: 4px;
+  padding-bottom: 24px;
+}
+
+.winbar-track {
+  height: 18px;
+  border-radius: 999px;
+  overflow: hidden;
+  display: flex;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.winbar-seg-hunter {
+  background: linear-gradient(90deg, #ef8e46 0%, #ffbe80 100%);
+}
+
+.winbar-seg-draw {
+  background: linear-gradient(90deg, #7e9291 0%, #a5b7b6 100%);
+}
+
+.winbar-seg-survivor {
+  background: linear-gradient(90deg, #47caa5 0%, #89f3d4 100%);
+}
+
+.winbar-axis {
+  position: absolute;
+  left: 50%;
+  top: 1px;
+  height: 24px;
+  width: 2px;
+  transform: translateX(-50%);
+  background: rgba(255, 250, 238, 0.90);
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.65);
+}
+
+.winbar-axis-label {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  font-family: var(--font-num);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  letter-spacing: 0.06em;
+  line-height: 1;
+}
+
+/* Directional Bias Callout */
+.bias-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.bias-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.bias-pill--hunter {
+  background: var(--hunter-soft);
+  border: 1px solid rgba(255, 171, 102, 0.42);
+  color: var(--hunter-bright);
+}
+
+.bias-pill--survivor {
+  background: var(--survivor-soft);
+  border: 1px solid rgba(109, 230, 196, 0.42);
+  color: var(--survivor-bright);
+}
+
+.bias-meta {
+  font-family: var(--font-num);
+  font-size: 17px;
+  color: var(--ink-secondary);
+}
+
+/* Overall Map Lead Callout (Page 10) */
+.overall-lead-card {
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-left: 4px solid var(--survivor);
+}
+
+.overall-lead-main {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--survivor-bright);
+}
+
+.overall-lead-main .num {
+  font-size: 38px;
+  margin: 0 4px;
+}
+
+.overall-lead-sub {
+  font-size: 18px;
+  color: var(--ink-secondary);
+}
+
+.map-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.map-mini-card {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.map-mini-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.map-mini-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.map-mini-games {
+  font-family: var(--font-num);
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--gold-bright);
+}
+
+.map-mini-rates {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-num);
+  font-size: 15px;
+}
+
+.map-mini-bar {
+  height: 7px;
+  border-radius: 999px;
+  overflow: hidden;
+  display: flex;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Map Top 5 Hunter Section (Pages 11-14) */
+.map-top5-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 2px;
+}
+
+.map-top5-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--ink-primary);
+}
+
+.map-top5-card {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 14px 12px;
+}
+
+.map-top5-card .rank-row {
+  min-height: 62px;
+}
+
+.map-top5-card .role-avatar-ring {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+}
+
+.map-top5-card .role-avatar {
+  width: 46px;
+  height: 46px;
+}
+
+.map-top5-card .role-name { font-size: 24px; }
+.map-top5-card .rank-picks { font-size: 24px; }
+.map-top5-card .rank-rate { font-size: 28px; }
+
+/* ---------- 15 METHODOLOGY PAGE ---------- */
+.method-stack {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.method-card {
+  flex: 1 1 0;
+  padding: 18px 22px;
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.method-num {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(217, 184, 122, 0.12);
+  border: 1px solid rgba(217, 184, 122, 0.36);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-num);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--gold-bright);
+}
+
+.method-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.method-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.method-lines {
+  font-size: 16.5px;
+  line-height: 1.56;
+  color: var(--ink-secondary);
+}
+
+.method-lines strong {
+  color: var(--gold-bright);
+  font-weight: 700;
+}
+
+.method-callout {
+  padding: 13px 18px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+  border-left: 3.5px solid var(--gold);
+}
+
+.method-callout strong {
+  color: var(--ink-primary);
+}

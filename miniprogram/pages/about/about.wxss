@@ -1,0 +1,16 @@
+.h {
+  font-size: 30rpx;
+  font-weight: 700;
+  margin-bottom: 18rpx;
+}
+.p {
+  font-size: 26rpx;
+  color: #b8bfd4;
+  line-height: 1.7;
+  margin-bottom: 10rpx;
+}
+.p.muted { color: #7a8199; }
+.k {
+  color: #4de2c2;
+  font-weight: 600;
+}

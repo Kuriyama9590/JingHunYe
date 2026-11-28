@@ -1,0 +1,2330 @@
+{
+  "date": "2026-11-28",
+  "issue": 3,
+  "run_id": "20261128_101626",
+  "matches": 2509,
+  "raw_matches": 4392,
+  "public_players": 314,
+  "private_players": 286,
+  "cutoff": "2026-11-27T18:00:00+08:00",
+  "first": "2026-11-27T18:15:21+08:00",
+  "last": "2026-11-27T23:00:14+08:00",
+  "overall": {
+    "outcomes": {
+      "games": 2509,
+      "hunter_win": {
+        "count": 1254,
+        "percent": 49.98
+      },
+      "draw": {
+        "count": 118,
+        "percent": 4.7
+      },
+      "escape_win": {
+        "count": 1137,
+        "percent": 45.32
+      }
+    },
+    "picks": {
+      "hunter": {
+        "all": [
+          {
+            "id": 8,
+            "name": "礼温",
+            "count": 1155,
+            "percent": 23.02,
+            "rank": 1
+          },
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "count": 1047,
+            "percent": 20.86,
+            "rank": 2
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "count": 630,
+            "percent": 12.55,
+            "rank": 3
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "count": 403,
+            "percent": 8.03,
+            "rank": 4
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "count": 365,
+            "percent": 7.27,
+            "rank": 5
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "count": 339,
+            "percent": 6.76,
+            "rank": 6
+          },
+          {
+            "id": 4,
+            "name": "艾琳",
+            "count": 311,
+            "percent": 6.2,
+            "rank": 7
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "count": 277,
+            "percent": 5.52,
+            "rank": 8
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "count": 186,
+            "percent": 3.71,
+            "rank": 9
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "count": 170,
+            "percent": 3.39,
+            "rank": 10
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "count": 70,
+            "percent": 1.39,
+            "rank": 11
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "count": 48,
+            "percent": 0.96,
+            "rank": 12
+          },
+          {
+            "id": 1,
+            "name": "斯黛拉",
+            "count": 17,
+            "percent": 0.34,
+            "rank": 13
+          }
+        ],
+        "board": [
+          {
+            "id": 8,
+            "name": "礼温",
+            "count": 372,
+            "percent": 26.35,
+            "rank": 1
+          },
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "count": 229,
+            "percent": 16.22,
+            "rank": 2
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "count": 186,
+            "percent": 13.17,
+            "rank": 3
+          },
+          {
+            "id": 4,
+            "name": "艾琳",
+            "count": 129,
+            "percent": 9.14,
+            "rank": 4
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "count": 127,
+            "percent": 8.99,
+            "rank": 5
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "count": 105,
+            "percent": 7.44,
+            "rank": 6
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "count": 83,
+            "percent": 5.88,
+            "rank": 7
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "count": 58,
+            "percent": 4.11,
+            "rank": 8
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "count": 51,
+            "percent": 3.61,
+            "rank": 9
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "count": 35,
+            "percent": 2.48,
+            "rank": 10
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "count": 23,
+            "percent": 1.63,
+            "rank": 11
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "count": 14,
+            "percent": 0.99,
+            "rank": 12
+          },
+          {
+            "id": 1,
+            "name": "斯黛拉",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 13
+          }
+        ]
+      },
+      "survivor": {
+        "all": [
+          {
+            "id": 5,
+            "name": "卢修斯",
+            "count": 4649,
+            "percent": 23.16,
+            "rank": 1
+          },
+          {
+            "id": 11,
+            "name": "米隆",
+            "count": 2506,
+            "percent": 12.49,
+            "rank": 2
+          },
+          {
+            "id": 20,
+            "name": "比努斯",
+            "count": 2496,
+            "percent": 12.44,
+            "rank": 3
+          },
+          {
+            "id": 17,
+            "name": "曦",
+            "count": 2458,
+            "percent": 12.25,
+            "rank": 4
+          },
+          {
+            "id": 6,
+            "name": "桑吉斯",
+            "count": 2453,
+            "percent": 12.22,
+            "rank": 5
+          },
+          {
+            "id": 16,
+            "name": "歌萝佩",
+            "count": 2390,
+            "percent": 11.91,
+            "rank": 6
+          },
+          {
+            "id": 7,
+            "name": "克莱蕾",
+            "count": 968,
+            "percent": 4.82,
+            "rank": 7
+          },
+          {
+            "id": 15,
+            "name": "瓦格纳",
+            "count": 734,
+            "percent": 3.66,
+            "rank": 8
+          },
+          {
+            "id": 10,
+            "name": "苏",
+            "count": 423,
+            "percent": 2.11,
+            "rank": 9
+          },
+          {
+            "id": 3,
+            "name": "莉莉丝",
+            "count": 330,
+            "percent": 1.64,
+            "rank": 10
+          },
+          {
+            "id": 23,
+            "name": "小阿娇",
+            "count": 181,
+            "percent": 0.9,
+            "rank": 11
+          },
+          {
+            "id": 13,
+            "name": "劳埃德",
+            "count": 120,
+            "percent": 0.6,
+            "rank": 12
+          },
+          {
+            "id": 9,
+            "name": "亨特",
+            "count": 107,
+            "percent": 0.53,
+            "rank": 13
+          },
+          {
+            "id": 24,
+            "name": "陈横",
+            "count": 63,
+            "percent": 0.31,
+            "rank": 14
+          },
+          {
+            "id": 19,
+            "name": "赫拉",
+            "count": 51,
+            "percent": 0.25,
+            "rank": 15
+          },
+          {
+            "id": 18,
+            "name": "蓝慈",
+            "count": 37,
+            "percent": 0.18,
+            "rank": 16
+          },
+          {
+            "id": 14,
+            "name": "伊万德",
+            "count": 31,
+            "percent": 0.15,
+            "rank": 17
+          },
+          {
+            "id": 4,
+            "name": "托兰",
+            "count": 27,
+            "percent": 0.13,
+            "rank": 18
+          },
+          {
+            "id": 12,
+            "name": "伊文",
+            "count": 18,
+            "percent": 0.09,
+            "rank": 19
+          },
+          {
+            "id": 22,
+            "name": "伊拉拉",
+            "count": 16,
+            "percent": 0.08,
+            "rank": 20
+          },
+          {
+            "id": 2,
+            "name": "美狄亚",
+            "count": 7,
+            "percent": 0.03,
+            "rank": 21
+          },
+          {
+            "id": 8,
+            "name": "多萝西娅",
+            "count": 7,
+            "percent": 0.03,
+            "rank": 21
+          }
+        ],
+        "board": [
+          {
+            "id": 20,
+            "name": "比努斯",
+            "count": 715,
+            "percent": 29.16,
+            "rank": 1
+          },
+          {
+            "id": 11,
+            "name": "米隆",
+            "count": 401,
+            "percent": 16.35,
+            "rank": 2
+          },
+          {
+            "id": 16,
+            "name": "歌萝佩",
+            "count": 401,
+            "percent": 16.35,
+            "rank": 2
+          },
+          {
+            "id": 5,
+            "name": "卢修斯",
+            "count": 300,
+            "percent": 12.23,
+            "rank": 4
+          },
+          {
+            "id": 17,
+            "name": "曦",
+            "count": 272,
+            "percent": 11.09,
+            "rank": 5
+          },
+          {
+            "id": 6,
+            "name": "桑吉斯",
+            "count": 167,
+            "percent": 6.81,
+            "rank": 6
+          },
+          {
+            "id": 7,
+            "name": "克莱蕾",
+            "count": 110,
+            "percent": 4.49,
+            "rank": 7
+          },
+          {
+            "id": 15,
+            "name": "瓦格纳",
+            "count": 37,
+            "percent": 1.51,
+            "rank": 8
+          },
+          {
+            "id": 3,
+            "name": "莉莉丝",
+            "count": 30,
+            "percent": 1.22,
+            "rank": 9
+          },
+          {
+            "id": 10,
+            "name": "苏",
+            "count": 12,
+            "percent": 0.49,
+            "rank": 10
+          },
+          {
+            "id": 14,
+            "name": "伊万德",
+            "count": 3,
+            "percent": 0.12,
+            "rank": 11
+          },
+          {
+            "id": 23,
+            "name": "小阿娇",
+            "count": 2,
+            "percent": 0.08,
+            "rank": 12
+          },
+          {
+            "id": 18,
+            "name": "蓝慈",
+            "count": 1,
+            "percent": 0.04,
+            "rank": 13
+          },
+          {
+            "id": 19,
+            "name": "赫拉",
+            "count": 1,
+            "percent": 0.04,
+            "rank": 13
+          },
+          {
+            "id": 2,
+            "name": "美狄亚",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 15
+          },
+          {
+            "id": 4,
+            "name": "托兰",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 15
+          },
+          {
+            "id": 8,
+            "name": "多萝西娅",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 15
+          },
+          {
+            "id": 9,
+            "name": "亨特",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 15
+          },
+          {
+            "id": 12,
+            "name": "伊文",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 15
+          },
+          {
+            "id": 13,
+            "name": "劳埃德",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 15
+          },
+          {
+            "id": 22,
+            "name": "伊拉拉",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 15
+          },
+          {
+            "id": 24,
+            "name": "陈横",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 15
+          }
+        ]
+      }
+    }
+  },
+  "maps": [
+    {
+      "id": 5000110,
+      "name": "惊魂马戏团",
+      "outcomes": {
+        "games": 639,
+        "hunter_win": {
+          "count": 331,
+          "percent": 51.8
+        },
+        "draw": {
+          "count": 35,
+          "percent": 5.48
+        },
+        "escape_win": {
+          "count": 273,
+          "percent": 42.72
+        }
+      },
+      "picks": {
+        "all": [
+          {
+            "id": 8,
+            "name": "礼温",
+            "count": 342,
+            "percent": 26.76,
+            "rank": 1
+          },
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "count": 237,
+            "percent": 18.54,
+            "rank": 2
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "count": 149,
+            "percent": 11.66,
+            "rank": 3
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "count": 108,
+            "percent": 8.45,
+            "rank": 4
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "count": 103,
+            "percent": 8.06,
+            "rank": 5
+          },
+          {
+            "id": 4,
+            "name": "艾琳",
+            "count": 88,
+            "percent": 6.89,
+            "rank": 6
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "count": 78,
+            "percent": 6.1,
+            "rank": 7
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "count": 65,
+            "percent": 5.09,
+            "rank": 8
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "count": 47,
+            "percent": 3.68,
+            "rank": 9
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "count": 39,
+            "percent": 3.05,
+            "rank": 10
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "count": 14,
+            "percent": 1.1,
+            "rank": 11
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "count": 5,
+            "percent": 0.39,
+            "rank": 12
+          },
+          {
+            "id": 1,
+            "name": "斯黛拉",
+            "count": 3,
+            "percent": 0.23,
+            "rank": 13
+          }
+        ],
+        "board": [
+          {
+            "id": 8,
+            "name": "礼温",
+            "count": 103,
+            "percent": 27.69,
+            "rank": 1
+          },
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "count": 56,
+            "percent": 15.05,
+            "rank": 2
+          },
+          {
+            "id": 4,
+            "name": "艾琳",
+            "count": 41,
+            "percent": 11.02,
+            "rank": 3
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "count": 39,
+            "percent": 10.48,
+            "rank": 4
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "count": 33,
+            "percent": 8.87,
+            "rank": 5
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "count": 32,
+            "percent": 8.6,
+            "rank": 6
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "count": 24,
+            "percent": 6.45,
+            "rank": 7
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "count": 16,
+            "percent": 4.3,
+            "rank": 8
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "count": 11,
+            "percent": 2.96,
+            "rank": 9
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "count": 11,
+            "percent": 2.96,
+            "rank": 9
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "count": 4,
+            "percent": 1.08,
+            "rank": 11
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "count": 2,
+            "percent": 0.54,
+            "rank": 12
+          },
+          {
+            "id": 1,
+            "name": "斯黛拉",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 13
+          }
+        ]
+      }
+    },
+    {
+      "id": 5000210,
+      "name": "惊魂火车站",
+      "outcomes": {
+        "games": 613,
+        "hunter_win": {
+          "count": 282,
+          "percent": 46.0
+        },
+        "draw": {
+          "count": 19,
+          "percent": 3.1
+        },
+        "escape_win": {
+          "count": 312,
+          "percent": 50.9
+        }
+      },
+      "picks": {
+        "all": [
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "count": 275,
+            "percent": 22.43,
+            "rank": 1
+          },
+          {
+            "id": 8,
+            "name": "礼温",
+            "count": 210,
+            "percent": 17.13,
+            "rank": 2
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "count": 162,
+            "percent": 13.21,
+            "rank": 3
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "count": 96,
+            "percent": 7.83,
+            "rank": 4
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "count": 92,
+            "percent": 7.5,
+            "rank": 5
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "count": 90,
+            "percent": 7.34,
+            "rank": 6
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "count": 77,
+            "percent": 6.28,
+            "rank": 7
+          },
+          {
+            "id": 4,
+            "name": "艾琳",
+            "count": 64,
+            "percent": 5.22,
+            "rank": 8
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "count": 52,
+            "percent": 4.24,
+            "rank": 9
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "count": 47,
+            "percent": 3.83,
+            "rank": 10
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "count": 42,
+            "percent": 3.43,
+            "rank": 11
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "count": 12,
+            "percent": 0.98,
+            "rank": 12
+          },
+          {
+            "id": 1,
+            "name": "斯黛拉",
+            "count": 7,
+            "percent": 0.57,
+            "rank": 13
+          }
+        ],
+        "board": [
+          {
+            "id": 8,
+            "name": "礼温",
+            "count": 65,
+            "percent": 20.25,
+            "rank": 1
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "count": 54,
+            "percent": 16.82,
+            "rank": 2
+          },
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "count": 52,
+            "percent": 16.2,
+            "rank": 3
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "count": 27,
+            "percent": 8.41,
+            "rank": 4
+          },
+          {
+            "id": 4,
+            "name": "艾琳",
+            "count": 24,
+            "percent": 7.48,
+            "rank": 5
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "count": 20,
+            "percent": 6.23,
+            "rank": 6
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "count": 20,
+            "percent": 6.23,
+            "rank": 6
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "count": 18,
+            "percent": 5.61,
+            "rank": 8
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "count": 16,
+            "percent": 4.98,
+            "rank": 9
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "count": 13,
+            "percent": 4.05,
+            "rank": 10
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "count": 10,
+            "percent": 3.12,
+            "rank": 11
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "count": 2,
+            "percent": 0.62,
+            "rank": 12
+          },
+          {
+            "id": 1,
+            "name": "斯黛拉",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 13
+          }
+        ]
+      }
+    },
+    {
+      "id": 5000310,
+      "name": "惊魂码头",
+      "outcomes": {
+        "games": 622,
+        "hunter_win": {
+          "count": 309,
+          "percent": 49.68
+        },
+        "draw": {
+          "count": 31,
+          "percent": 4.98
+        },
+        "escape_win": {
+          "count": 282,
+          "percent": 45.34
+        }
+      },
+      "picks": {
+        "all": [
+          {
+            "id": 8,
+            "name": "礼温",
+            "count": 271,
+            "percent": 21.78,
+            "rank": 1
+          },
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "count": 270,
+            "percent": 21.7,
+            "rank": 2
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "count": 168,
+            "percent": 13.5,
+            "rank": 3
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "count": 97,
+            "percent": 7.8,
+            "rank": 4
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "count": 92,
+            "percent": 7.4,
+            "rank": 5
+          },
+          {
+            "id": 4,
+            "name": "艾琳",
+            "count": 80,
+            "percent": 6.43,
+            "rank": 6
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "count": 75,
+            "percent": 6.03,
+            "rank": 7
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "count": 68,
+            "percent": 5.47,
+            "rank": 8
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "count": 57,
+            "percent": 4.58,
+            "rank": 9
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "count": 45,
+            "percent": 3.62,
+            "rank": 10
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "count": 14,
+            "percent": 1.13,
+            "rank": 11
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "count": 4,
+            "percent": 0.32,
+            "rank": 12
+          },
+          {
+            "id": 1,
+            "name": "斯黛拉",
+            "count": 3,
+            "percent": 0.24,
+            "rank": 13
+          }
+        ],
+        "board": [
+          {
+            "id": 8,
+            "name": "礼温",
+            "count": 91,
+            "percent": 25.28,
+            "rank": 1
+          },
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "count": 69,
+            "percent": 19.17,
+            "rank": 2
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "count": 40,
+            "percent": 11.11,
+            "rank": 3
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "count": 34,
+            "percent": 9.44,
+            "rank": 4
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "count": 30,
+            "percent": 8.33,
+            "rank": 5
+          },
+          {
+            "id": 4,
+            "name": "艾琳",
+            "count": 29,
+            "percent": 8.06,
+            "rank": 6
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "count": 23,
+            "percent": 6.39,
+            "rank": 7
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "count": 17,
+            "percent": 4.72,
+            "rank": 8
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "count": 13,
+            "percent": 3.61,
+            "rank": 9
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "count": 6,
+            "percent": 1.67,
+            "rank": 10
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "count": 6,
+            "percent": 1.67,
+            "rank": 10
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "count": 2,
+            "percent": 0.56,
+            "rank": 12
+          },
+          {
+            "id": 1,
+            "name": "斯黛拉",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 13
+          }
+        ]
+      }
+    },
+    {
+      "id": 5000410,
+      "name": "惊魂不夜楼",
+      "outcomes": {
+        "games": 635,
+        "hunter_win": {
+          "count": 332,
+          "percent": 52.28
+        },
+        "draw": {
+          "count": 33,
+          "percent": 5.2
+        },
+        "escape_win": {
+          "count": 270,
+          "percent": 42.52
+        }
+      },
+      "picks": {
+        "all": [
+          {
+            "id": 8,
+            "name": "礼温",
+            "count": 332,
+            "percent": 26.14,
+            "rank": 1
+          },
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "count": 265,
+            "percent": 20.87,
+            "rank": 2
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "count": 151,
+            "percent": 11.89,
+            "rank": 3
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "count": 108,
+            "percent": 8.5,
+            "rank": 4
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "count": 90,
+            "percent": 7.09,
+            "rank": 5
+          },
+          {
+            "id": 4,
+            "name": "艾琳",
+            "count": 79,
+            "percent": 6.22,
+            "rank": 6
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "count": 78,
+            "percent": 6.14,
+            "rank": 7
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "count": 67,
+            "percent": 5.28,
+            "rank": 8
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "count": 40,
+            "percent": 3.15,
+            "rank": 9
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "count": 39,
+            "percent": 3.07,
+            "rank": 10
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "count": 9,
+            "percent": 0.71,
+            "rank": 11
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "count": 8,
+            "percent": 0.63,
+            "rank": 12
+          },
+          {
+            "id": 1,
+            "name": "斯黛拉",
+            "count": 4,
+            "percent": 0.31,
+            "rank": 13
+          }
+        ],
+        "board": [
+          {
+            "id": 8,
+            "name": "礼温",
+            "count": 113,
+            "percent": 31.48,
+            "rank": 1
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "count": 53,
+            "percent": 14.76,
+            "rank": 2
+          },
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "count": 52,
+            "percent": 14.48,
+            "rank": 3
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "count": 37,
+            "percent": 10.31,
+            "rank": 4
+          },
+          {
+            "id": 4,
+            "name": "艾琳",
+            "count": 35,
+            "percent": 9.75,
+            "rank": 5
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "count": 20,
+            "percent": 5.57,
+            "rank": 6
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "count": 19,
+            "percent": 5.29,
+            "rank": 7
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "count": 12,
+            "percent": 3.34,
+            "rank": 8
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "count": 8,
+            "percent": 2.23,
+            "rank": 9
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "count": 7,
+            "percent": 1.95,
+            "rank": 10
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "count": 2,
+            "percent": 0.56,
+            "rank": 11
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "count": 1,
+            "percent": 0.28,
+            "rank": 12
+          },
+          {
+            "id": 1,
+            "name": "斯黛拉",
+            "count": 0,
+            "percent": 0.0,
+            "rank": 13
+          }
+        ]
+      }
+    }
+  ],
+  "performance": {
+    "hunter": [
+      {
+        "key": "hit",
+        "metric": "场均命中",
+        "unit": "次/人次",
+        "rows": [
+          {
+            "id": 8,
+            "name": "礼温",
+            "mean": 29.33,
+            "samples": 372,
+            "rank": 1,
+            "sample_picks": 372,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 4,
+            "name": "艾琳",
+            "mean": 26.78,
+            "samples": 129,
+            "rank": 2,
+            "sample_picks": 129,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "mean": 26.13,
+            "samples": 127,
+            "rank": 3,
+            "sample_picks": 127,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "mean": 26.08,
+            "samples": 186,
+            "rank": 4,
+            "sample_picks": 186,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "mean": 25.3,
+            "samples": 105,
+            "rank": 5,
+            "sample_picks": 105,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "mean": 25.27,
+            "samples": 229,
+            "rank": 6,
+            "sample_picks": 229,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "mean": 32.71,
+            "samples": 14,
+            "rank": null,
+            "sample_picks": 14,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "mean": 24.13,
+            "samples": 23,
+            "rank": null,
+            "sample_picks": 23,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "mean": 24.18,
+            "samples": 83,
+            "rank": null,
+            "sample_picks": 83,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "mean": 22.63,
+            "samples": 35,
+            "rank": null,
+            "sample_picks": 35,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "mean": 24.95,
+            "samples": 58,
+            "rank": null,
+            "sample_picks": 58,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "mean": 24.2,
+            "samples": 51,
+            "rank": null,
+            "sample_picks": 51,
+            "missing_picks": 0,
+            "null_picks": 0
+          }
+        ],
+        "source_field": "hit_count",
+        "minimum_samples": 100,
+        "sample_picks": 1412,
+        "observed_picks": 1412,
+        "missing_picks": 0,
+        "null_picks": 0,
+        "unavailable_picks": 0
+      },
+      {
+        "key": "knockdown",
+        "metric": "场均击倒",
+        "unit": "次/人次",
+        "rows": [
+          {
+            "id": 4,
+            "name": "艾琳",
+            "mean": 11.22,
+            "samples": 129,
+            "rank": 1,
+            "sample_picks": 129,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 5,
+            "name": "雷蒙德",
+            "mean": 11.07,
+            "samples": 186,
+            "rank": 2,
+            "sample_picks": 186,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 8,
+            "name": "礼温",
+            "mean": 11.0,
+            "samples": 372,
+            "rank": 3,
+            "sample_picks": 372,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 9,
+            "name": "梵蒂娅",
+            "mean": 10.55,
+            "samples": 229,
+            "rank": 4,
+            "sample_picks": 229,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 7,
+            "name": "海瑟",
+            "mean": 10.34,
+            "samples": 105,
+            "rank": 5,
+            "sample_picks": 105,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 13,
+            "name": "石英",
+            "mean": 10.34,
+            "samples": 127,
+            "rank": 6,
+            "sample_picks": 127,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 2,
+            "name": "阿巴",
+            "mean": 13.07,
+            "samples": 14,
+            "rank": null,
+            "sample_picks": 14,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 3,
+            "name": "莫比",
+            "mean": 9.04,
+            "samples": 23,
+            "rank": null,
+            "sample_picks": 23,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 6,
+            "name": "佩姬",
+            "mean": 9.88,
+            "samples": 83,
+            "rank": null,
+            "sample_picks": 83,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 10,
+            "name": "桃乐丝",
+            "mean": 8.86,
+            "samples": 35,
+            "rank": null,
+            "sample_picks": 35,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 11,
+            "name": "贝琳达",
+            "mean": 10.31,
+            "samples": 58,
+            "rank": null,
+            "sample_picks": 58,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 12,
+            "name": "沈昭",
+            "mean": 9.8,
+            "samples": 51,
+            "rank": null,
+            "sample_picks": 51,
+            "missing_picks": 0,
+            "null_picks": 0
+          }
+        ],
+        "source_field": "knockdown_count",
+        "minimum_samples": 100,
+        "sample_picks": 1412,
+        "observed_picks": 1412,
+        "missing_picks": 0,
+        "null_picks": 0,
+        "unavailable_picks": 0
+      }
+    ],
+    "survivor": [
+      {
+        "key": "charge",
+        "metric": "场均充能进度",
+        "unit": "进度点/人次",
+        "rows": [
+          {
+            "id": 5,
+            "name": "卢修斯",
+            "mean": 196.34,
+            "samples": 300,
+            "rank": 1,
+            "sample_picks": 300,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 7,
+            "name": "克莱蕾",
+            "mean": 145.8,
+            "samples": 110,
+            "rank": 2,
+            "sample_picks": 110,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 11,
+            "name": "米隆",
+            "mean": 135.87,
+            "samples": 401,
+            "rank": 3,
+            "sample_picks": 401,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 17,
+            "name": "曦",
+            "mean": 89.82,
+            "samples": 272,
+            "rank": 4,
+            "sample_picks": 272,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 6,
+            "name": "桑吉斯",
+            "mean": 72.04,
+            "samples": 167,
+            "rank": 5,
+            "sample_picks": 167,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 16,
+            "name": "歌萝佩",
+            "mean": 29.44,
+            "samples": 401,
+            "rank": 6,
+            "sample_picks": 401,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 20,
+            "name": "比努斯",
+            "mean": 24.13,
+            "samples": 715,
+            "rank": 7,
+            "sample_picks": 715,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 3,
+            "name": "莉莉丝",
+            "mean": 131.63,
+            "samples": 30,
+            "rank": null,
+            "sample_picks": 30,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 10,
+            "name": "苏",
+            "mean": 71.92,
+            "samples": 12,
+            "rank": null,
+            "sample_picks": 12,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 14,
+            "name": "伊万德",
+            "mean": 206.67,
+            "samples": 3,
+            "rank": null,
+            "sample_picks": 3,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 15,
+            "name": "瓦格纳",
+            "mean": 83.03,
+            "samples": 37,
+            "rank": null,
+            "sample_picks": 37,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 18,
+            "name": "蓝慈",
+            "mean": 103.0,
+            "samples": 1,
+            "rank": null,
+            "sample_picks": 1,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 19,
+            "name": "赫拉",
+            "mean": 364.0,
+            "samples": 1,
+            "rank": null,
+            "sample_picks": 1,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 23,
+            "name": "小阿娇",
+            "mean": 33.5,
+            "samples": 2,
+            "rank": null,
+            "sample_picks": 2,
+            "missing_picks": 0,
+            "null_picks": 0
+          }
+        ],
+        "source_field": "decryption_progress",
+        "minimum_samples": 100,
+        "sample_picks": 2452,
+        "observed_picks": 2452,
+        "missing_picks": 0,
+        "null_picks": 0,
+        "unavailable_picks": 0
+      },
+      {
+        "key": "kite",
+        "metric": "场均牵制值",
+        "unit": "原始值/人次",
+        "rows": [
+          {
+            "id": 20,
+            "name": "比努斯",
+            "mean": 147.82,
+            "samples": 715,
+            "rank": 1,
+            "sample_picks": 715,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 16,
+            "name": "歌萝佩",
+            "mean": 119.73,
+            "samples": 401,
+            "rank": 2,
+            "sample_picks": 401,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 6,
+            "name": "桑吉斯",
+            "mean": 87.26,
+            "samples": 167,
+            "rank": 3,
+            "sample_picks": 167,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 7,
+            "name": "克莱蕾",
+            "mean": 78.0,
+            "samples": 110,
+            "rank": 4,
+            "sample_picks": 110,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 11,
+            "name": "米隆",
+            "mean": 76.77,
+            "samples": 401,
+            "rank": 5,
+            "sample_picks": 401,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 5,
+            "name": "卢修斯",
+            "mean": 61.24,
+            "samples": 300,
+            "rank": 6,
+            "sample_picks": 300,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 17,
+            "name": "曦",
+            "mean": 57.68,
+            "samples": 272,
+            "rank": 7,
+            "sample_picks": 272,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 3,
+            "name": "莉莉丝",
+            "mean": 54.7,
+            "samples": 30,
+            "rank": null,
+            "sample_picks": 30,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 10,
+            "name": "苏",
+            "mean": 99.0,
+            "samples": 12,
+            "rank": null,
+            "sample_picks": 12,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 14,
+            "name": "伊万德",
+            "mean": 64.0,
+            "samples": 3,
+            "rank": null,
+            "sample_picks": 3,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 15,
+            "name": "瓦格纳",
+            "mean": 115.03,
+            "samples": 37,
+            "rank": null,
+            "sample_picks": 37,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 18,
+            "name": "蓝慈",
+            "mean": 110.0,
+            "samples": 1,
+            "rank": null,
+            "sample_picks": 1,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 19,
+            "name": "赫拉",
+            "mean": 85.0,
+            "samples": 1,
+            "rank": null,
+            "sample_picks": 1,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 23,
+            "name": "小阿娇",
+            "mean": 176.5,
+            "samples": 2,
+            "rank": null,
+            "sample_picks": 2,
+            "missing_picks": 0,
+            "null_picks": 0
+          }
+        ],
+        "source_field": "duration_restraint",
+        "minimum_samples": 100,
+        "sample_picks": 2452,
+        "observed_picks": 2452,
+        "missing_picks": 0,
+        "null_picks": 0,
+        "unavailable_picks": 0
+      },
+      {
+        "key": "rescue",
+        "metric": "场均救援",
+        "unit": "次/人次",
+        "rows": [
+          {
+            "id": 16,
+            "name": "歌萝佩",
+            "mean": 4.07,
+            "samples": 401,
+            "rank": 1,
+            "sample_picks": 401,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 20,
+            "name": "比努斯",
+            "mean": 2.45,
+            "samples": 715,
+            "rank": 2,
+            "sample_picks": 715,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 17,
+            "name": "曦",
+            "mean": 1.07,
+            "samples": 272,
+            "rank": 3,
+            "sample_picks": 272,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 6,
+            "name": "桑吉斯",
+            "mean": 0.91,
+            "samples": 167,
+            "rank": 4,
+            "sample_picks": 167,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 11,
+            "name": "米隆",
+            "mean": 0.73,
+            "samples": 401,
+            "rank": 5,
+            "sample_picks": 401,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 7,
+            "name": "克莱蕾",
+            "mean": 0.69,
+            "samples": 110,
+            "rank": 6,
+            "sample_picks": 110,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 5,
+            "name": "卢修斯",
+            "mean": 0.21,
+            "samples": 300,
+            "rank": 7,
+            "sample_picks": 300,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 3,
+            "name": "莉莉丝",
+            "mean": 1.0,
+            "samples": 30,
+            "rank": null,
+            "sample_picks": 30,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 10,
+            "name": "苏",
+            "mean": 1.67,
+            "samples": 12,
+            "rank": null,
+            "sample_picks": 12,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 14,
+            "name": "伊万德",
+            "mean": 0.0,
+            "samples": 3,
+            "rank": null,
+            "sample_picks": 3,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 15,
+            "name": "瓦格纳",
+            "mean": 1.49,
+            "samples": 37,
+            "rank": null,
+            "sample_picks": 37,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 18,
+            "name": "蓝慈",
+            "mean": 4.0,
+            "samples": 1,
+            "rank": null,
+            "sample_picks": 1,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 19,
+            "name": "赫拉",
+            "mean": 0.0,
+            "samples": 1,
+            "rank": null,
+            "sample_picks": 1,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 23,
+            "name": "小阿娇",
+            "mean": 2.0,
+            "samples": 2,
+            "rank": null,
+            "sample_picks": 2,
+            "missing_picks": 0,
+            "null_picks": 0
+          }
+        ],
+        "source_field": "rescue_count",
+        "minimum_samples": 100,
+        "sample_picks": 2452,
+        "observed_picks": 2452,
+        "missing_picks": 0,
+        "null_picks": 0,
+        "unavailable_picks": 0
+      },
+      {
+        "key": "control",
+        "metric": "场均控制计数",
+        "unit": "次/人次",
+        "rows": [
+          {
+            "id": 20,
+            "name": "比努斯",
+            "mean": 8.45,
+            "samples": 715,
+            "rank": 1,
+            "sample_picks": 715,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 11,
+            "name": "米隆",
+            "mean": 5.34,
+            "samples": 401,
+            "rank": 2,
+            "sample_picks": 401,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 16,
+            "name": "歌萝佩",
+            "mean": 2.26,
+            "samples": 401,
+            "rank": 3,
+            "sample_picks": 401,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 17,
+            "name": "曦",
+            "mean": 1.26,
+            "samples": 272,
+            "rank": 4,
+            "sample_picks": 272,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 5,
+            "name": "卢修斯",
+            "mean": 0.97,
+            "samples": 300,
+            "rank": 5,
+            "sample_picks": 300,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 6,
+            "name": "桑吉斯",
+            "mean": 0.75,
+            "samples": 167,
+            "rank": 6,
+            "sample_picks": 167,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 7,
+            "name": "克莱蕾",
+            "mean": 0.68,
+            "samples": 110,
+            "rank": 7,
+            "sample_picks": 110,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 3,
+            "name": "莉莉丝",
+            "mean": 0.7,
+            "samples": 30,
+            "rank": null,
+            "sample_picks": 30,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 10,
+            "name": "苏",
+            "mean": 3.5,
+            "samples": 12,
+            "rank": null,
+            "sample_picks": 12,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 14,
+            "name": "伊万德",
+            "mean": 1.0,
+            "samples": 3,
+            "rank": null,
+            "sample_picks": 3,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 15,
+            "name": "瓦格纳",
+            "mean": 2.7,
+            "samples": 37,
+            "rank": null,
+            "sample_picks": 37,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 18,
+            "name": "蓝慈",
+            "mean": 3.0,
+            "samples": 1,
+            "rank": null,
+            "sample_picks": 1,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 19,
+            "name": "赫拉",
+            "mean": 0.0,
+            "samples": 1,
+            "rank": null,
+            "sample_picks": 1,
+            "missing_picks": 0,
+            "null_picks": 0
+          },
+          {
+            "id": 23,
+            "name": "小阿娇",
+            "mean": 5.5,
+            "samples": 2,
+            "rank": null,
+            "sample_picks": 2,
+            "missing_picks": 0,
+            "null_picks": 0
+          }
+        ],
+        "source_field": "add_stun_count",
+        "minimum_samples": 100,
+        "sample_picks": 2452,
+        "observed_picks": 2452,
+        "missing_picks": 0,
+        "null_picks": 0,
+        "unavailable_picks": 0
+      }
+    ]
+  },
+  "liwen_reference": {
+    "date": "2026-11-19",
+    "matches": 1484,
+    "count": 992,
+    "denominator": 2968,
+    "percent": 33.42,
+    "rank": 1
+  },
+  "page_order": [
+    {
+      "file": "01_封面.png",
+      "title": "石英封面"
+    },
+    {
+      "file": "02_新赛季与版本改动.png",
+      "title": "新赛季与版本改动"
+    },
+    {
+      "file": "03_追逃总胜率.png",
+      "title": "追逃总胜率"
+    },
+    {
+      "file": "04_惊魂马戏团_胜率.png",
+      "title": "惊魂马戏团"
+    },
+    {
+      "file": "05_惊魂火车站_胜率.png",
+      "title": "惊魂火车站"
+    },
+    {
+      "file": "06_惊魂码头_胜率.png",
+      "title": "惊魂码头"
+    },
+    {
+      "file": "07_惊魂不夜楼_胜率.png",
+      "title": "惊魂不夜楼"
+    },
+    {
+      "file": "08_追捕角色总榜.png",
+      "title": "追捕角色总榜"
+    },
+    {
+      "file": "09_逃生角色总榜.png",
+      "title": "逃生角色总榜"
+    },
+    {
+      "file": "10_惊魂马戏团_追捕出场率.png",
+      "title": "惊魂马戏团"
+    },
+    {
+      "file": "11_惊魂火车站_追捕出场率.png",
+      "title": "惊魂火车站"
+    },
+    {
+      "file": "12_惊魂码头_追捕出场率.png",
+      "title": "惊魂码头"
+    },
+    {
+      "file": "13_惊魂不夜楼_追捕出场率.png",
+      "title": "惊魂不夜楼"
+    },
+    {
+      "file": "14_统计口径.png",
+      "title": "统计口径"
+    },
+    {
+      "file": "15_追捕表现.png",
+      "title": "榜前追捕表现之最"
+    },
+    {
+      "file": "16_逃生表现.png",
+      "title": "榜前逃生表现之最"
+    }
+  ],
+  "numbering_basis": "按工作区已归档的 11 月 14 日和 11 月 20 日两期周报续排",
+  "cover_art": "素材/周报封面/2026-11-28_石英/10_石英_周报生成主视觉.png",
+  "motion": "背景缓动和榜单边缘扫光由代码合成，图表保持固定"
+}

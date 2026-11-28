@@ -1,0 +1,72 @@
+<view class="page">
+
+  <view wx:if="{{loading}}" class="empty">加载中…</view>
+  <view wx:elif="{{errorMsg}}" class="empty">{{errorMsg}}</view>
+
+  <block wx:elif="{{detail}}">
+    <!-- 角色头部 -->
+    <view class="card">
+      <view class="detail-head">
+        <view class="detail-name">{{detail.name}}</view>
+        <view class="tag">{{detail.side === 'hunter' ? '追捕者' : '逃生者'}}</view>
+      </view>
+      <view class="muted">{{detail.scope_label}}</view>
+      <view class="muted">采集于 {{detail.updated_at}}</view>
+      <view class="muted">{{detail.policy_description}}</view>
+      <view class="detail-stats" wx:if="{{detail.stats}}">
+        <view class="ds-item">
+          <view class="ds-num">{{detail.stats.picks}}</view>
+          <view class="ds-label">出场人次</view>
+        </view>
+        <view class="ds-item">
+          <view class="ds-num">{{detail.stats.wins}}</view>
+          <view class="ds-label">获胜人次</view>
+        </view>
+        <view class="ds-item">
+          <view class="ds-num">{{detail.stats.ties}}</view>
+          <view class="ds-label">平局人次</view>
+        </view>
+        <view class="ds-item">
+          <view class="ds-num">{{detail.stats.pick_rate === null ? '暂无样本' : detail.stats.pick_rate + '%'}}</view>
+          <view class="ds-label">出场率</view>
+        </view>
+        <view class="ds-item">
+          <view class="ds-num hl">{{detail.stats.win_rate === null ? '暂无样本' : detail.stats.win_rate + '%'}}</view>
+          <view class="ds-label">胜平率</view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 每日胜率趋势 -->
+    <view class="card">
+      <view class="section-title">样本日期表现（{{detail.trend.length}}个有样本日期）</view>
+      <view class="empty" wx:if="{{detail.trend.length === 0}}">暂无有效趋势样本</view>
+      <view class="trend-scroll" wx:else>
+        <view class="trend-item" wx:for="{{detail.trend}}" wx:key="day">
+          <view class="trend-winrate">{{item.win_rate}}%</view>
+          <view class="trend-bar-zone">
+            <view class="trend-bar {{detail.side === 'hunter' ? 'hunter' : ''}}"
+                  style="height: {{item.picks / maxTrendPicks * 100}}%"></view>
+          </view>
+          <view class="trend-day">{{item.day}}</view>
+          <view class="trend-picks">{{item.picks}}人次</view>
+        </view>
+      </view>
+      <view class="chart-tip">柱高=当日出场人次，顶部数字=当日胜平率；日期为北京时间</view>
+    </view>
+
+    <!-- 段位分布 -->
+    <view class="card">
+      <view class="section-title">段位分布</view>
+      <view class="muted" wx:if="{{detail.tiers.length === 0}}">{{detail.tier_note || '暂无可靠的逐局段位数据'}}</view>
+      <view class="tier-row" wx:for="{{detail.tiers}}" wx:key="tier">
+        <view class="tier-name">{{item.tier}}</view>
+        <view class="bar-track">
+          <view class="bar-fill pick" style="width: {{item.picks / detail.tiers[0].picks * 100}}%"></view>
+        </view>
+        <view class="tier-nums">{{item.picks}}场 · {{item.win_rate}}%</view>
+      </view>
+    </view>
+  </block>
+
+</view>

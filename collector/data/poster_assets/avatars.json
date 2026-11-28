@@ -1,0 +1,613 @@
+{
+  "source": "installed com.netease.party game art via cc.FileUtils",
+  "files": {
+    "gui2/battleui/fifth_personality/card_egg/defender_beast.png": {
+      "file": "defender_beast.png",
+      "width": 212,
+      "height": 180,
+      "native_sha256": "7ecf06d09ee058b51ee58680333d8179be29e0c348e35a50575f8a8880f97fb6",
+      "png_sha256": "095bf12ba51c18cde90b943a289e792fa1d9c7f0fa6ef83fc3b9d080c901e7b2"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_beast_card.png": {
+      "file": "defender_beast_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "a501d1e573d821cbae9c1a1714ce041b322af0223cc4e81e2ec12d94eae8ead1",
+      "png_sha256": "66177bf4144885749f5269a1a5d8b78448b7426d7fe3a5f99a880e3e17a9bddc"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_clown.png": {
+      "file": "defender_clown.png",
+      "width": 212,
+      "height": 180,
+      "native_sha256": "1ca9522c051aa4953913a3819c1d73b1ff2defd44bb768a49efc45a585fa4ebd",
+      "png_sha256": "4cda5839094803f0e080e0581f3809f97fdaf7c8287bde76bd11aca893e6019a"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_clown_card.png": {
+      "file": "defender_clown_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "39dec46d3f222a0ecbae04299fd08e191dafda881084952852d6795c70a411bd",
+      "png_sha256": "b8aadab98abe66149172ce4b02e53f95199ae20f250b7b17506385daabc01b43"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_dorothy.png": {
+      "file": "defender_dorothy.png",
+      "width": 212,
+      "height": 180,
+      "native_sha256": "890ba311bab40f37ac614ec3821616f6b8163b138d7bc47b6ae1d2c81674a639",
+      "png_sha256": "8cf42391059ec26adabba3ef96d2e4b9273548abd6f202fafed8f0f233a9b26d"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_dorothy_card.png": {
+      "file": "defender_dorothy_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "9d4d9b9ebc8b88600d768e0dcc36f045a4fb89569ce15babee19a35b0416d483",
+      "png_sha256": "2ea6f582ae01461070c58d5c6e13d9aff5672fe7ca62ee60ab0505071c4cda62"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_dumb.png": {
+      "file": "defender_dumb.png",
+      "width": 212,
+      "height": 180,
+      "native_sha256": "e49ff98562ff21277a848838706928825af192f53dffcf3db1488f11c9b75a84",
+      "png_sha256": "594225196b4d8dae516fe7d9c397eea2c897db8cf2abf88fd0eaf6698bee4920"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_dumb_card.png": {
+      "file": "defender_dumb_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "5ea833fb14b7c81acfd52ad4dac2468aafe21e5b928d10c307853ce9abc17d6c",
+      "png_sha256": "7c2004b5ee352af03615deecd0cd116860832234c260419f8332fb1c2318a275"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_elephant.png": {
+      "file": "defender_elephant.png",
+      "width": 212,
+      "height": 180,
+      "native_sha256": "563d81e06ceedf42fe148789b045cb0326c219ec92abc504c3e92fd14ab92e5b",
+      "png_sha256": "7cc3e6893c07aa0117b622d655a5eb282f93e756a00dc7073fc88181fa6a87cc"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_elephant_card.png": {
+      "file": "defender_elephant_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "7ac182ceb46fdcd734c0eecc26fa43fc58a2487c1da8e9299d3d45184a6fa5a3",
+      "png_sha256": "87c638c9d70b66437647ed59cec6740cf36d1ea3f429d2eec729460619905357"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_hznl.png": {
+      "file": "defender_hznl.png",
+      "width": 212,
+      "height": 181,
+      "native_sha256": "8bb68726058ad7de74c6afbfe6f0b6e5ac20f4e68ef70422f889f7d0e444d3ed",
+      "png_sha256": "25dea434514b9e66fdf967440ea99b2a558baa1884534ea156d8388285e21605"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_hznl_card.png": {
+      "file": "defender_hznl_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "36f84060f1615f0a050da908707c5a9090b370c02856d6ac8468147d09ac5497",
+      "png_sha256": "7a5a53eea31cfa63d0f217b7282d1f7e25ed2ae1ae982010451f42170640a01c"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_nj.png": {
+      "file": "defender_nj.png",
+      "width": 212,
+      "height": 180,
+      "native_sha256": "e200bd3d0772d930975348350d67acb153785dfa4027c6a4496ef4a806948914",
+      "png_sha256": "8266850a43c4c3ba0f19d5542d7b2bb8110f29e2852147c1605a06dbe19ffb01"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_nj_card.png": {
+      "file": "defender_nj_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "b6adb06ec45f3b3cb095a11767c5fa1bb5b949c89c5e188ca5571908c6298bd2",
+      "png_sha256": "4e0bb14a8c173d44dd25cd2bdbae8c2595e62c2a1b4e556e48526ad4a2c389d1"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_nurse.png": {
+      "file": "defender_nurse.png",
+      "width": 212,
+      "height": 180,
+      "native_sha256": "7ede054a6a9bf7968da580da720b0d27d97422aae8902867f45da70c7fc9d1d9",
+      "png_sha256": "02f703f89d1cb9cd63d3fbe35f964788671df3fb94b72799efe728716aa67d1e"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_nurse_card.png": {
+      "file": "defender_nurse_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "4175f174bac199002a2c10bf8724b98984c2df9cc5e32a08ef4dd0f187aa4d76",
+      "png_sha256": "ee45c594dc5c640a84f2593694136a773a69f7be10268f4dcb3f488bea3b8847"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_rgss.png": {
+      "file": "defender_rgss.png",
+      "width": 212,
+      "height": 180,
+      "native_sha256": "325d1feef88f8f737fa0601314247750dfc93324a9369255ae326f4ecdeb996c",
+      "png_sha256": "f3ca6c7d86d42b973597be2cd15d25484c03d37117d769b5c14744ea43ff0425"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_rgss_card.png": {
+      "file": "defender_rgss_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "b14963ac2562a724d65b9670d62090377bde5e51f27105676095cf1e9138ad08",
+      "png_sha256": "95498ced408007a41d3ee88760eb4ff530fa4da806c5adc6f78f550b00e1b08d"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_snake.png": {
+      "file": "defender_snake.png",
+      "width": 212,
+      "height": 180,
+      "native_sha256": "6f43fcc10832aa8c6276f46f93729c6128ff72fe3c048577987d069a551a8bbd",
+      "png_sha256": "c21bae55f9ba9be9a5c3cc7c7ca18121d51cc91abb51015957ed9891e3af32d5"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_snake_card.png": {
+      "file": "defender_snake_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "0c02a74303b80e7f9cc500318a30db842a1f40cb622e04b9c6dd2f0c37efc9dd",
+      "png_sha256": "ffc3460bc49bfecbbd27f8f29c47494517c557cf0ba3cdd335b190b0bab5f612"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_xxg.png": {
+      "file": "defender_xxg.png",
+      "width": 212,
+      "height": 180,
+      "native_sha256": "16d2c5d673adf55fd673c180aa3f57da27f572098bcb33562ad1c867af2ab88c",
+      "png_sha256": "da966bfb89df4725719954361ebd2d340b1160ad1db4d6e56ef4b353c76b77dd"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_xxg_card.png": {
+      "file": "defender_xxg_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "7a662c5c4ce8133dae2f6a2f9cdfe48ea6d422b45bf5db1217125012483e761d",
+      "png_sha256": "422664d6b1fc2ad2637426ddee5a8cd6f1004a8901fcef526f60e87fe68f15c9"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_yz.png": {
+      "file": "defender_yz.png",
+      "width": 212,
+      "height": 180,
+      "native_sha256": "aedefad1ad26a2603da6c768561810135c487a8034447f532f7ae7040e5b6e15",
+      "png_sha256": "9b77f9d0403821e4d4df8a5316a721a875aa63b41f30a5d384497b05744115b2"
+    },
+    "gui2/battleui/fifth_personality/card_egg/defender_yz_card.png": {
+      "file": "defender_yz_card.png",
+      "width": 154,
+      "height": 194,
+      "native_sha256": "42fc6a069a052c09bfd97f115ebd9088ab159da6b765cc8c0367266f97ac1710",
+      "png_sha256": "9925c89bea35359b93b335defb57b3a09e9b9d7619da71796f3305d1dfea5b90"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_alchemist.png": {
+      "file": "egg_alchemist.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "93dbd5ace4ce8211a850a4f56088f0314533d97be9c4f501b08b35d07dd15a72",
+      "png_sha256": "81cbe954ce25c2b7a6582375056ce9046a660faecbf3245bbe789f5f44a833a2"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_baopozhuanjia.png": {
+      "file": "egg_baopozhuanjia.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "8b3306ab2dd1568360569112f9b61726dd2b586e66e5fe0710a9627adc6e6993",
+      "png_sha256": "9f0a72b9678bff83b53c9f0cd7b9ef88fe266f732b71a4420be599860f82107d"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_dancer.png": {
+      "file": "egg_dancer.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "228ededbaa07b49d96828fe064b4428f81d900458efe41696a0e24cd39c79610",
+      "png_sha256": "fc36a296600eecb0918fe413dd4485a8c40dab1ca0358151c78983b3bacde710"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_doctor.png": {
+      "file": "egg_doctor.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "d82eb44f7ab602abc5d4e4e76db43346e9b4d5a18df25aa1e2c1e406ef037a8e",
+      "png_sha256": "6c0f8dda642889465aec720c679439feb7bf6e8296cd634b5873ee784443bae7"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_driver.png": {
+      "file": "egg_driver.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "6595467f174a89cb13ade0adfaf4218267a67931ec2f521bcdc837dbef475a77",
+      "png_sha256": "9e67131a40f11284003a630583656cfd21756a0a90c85c87b0cc7175b5628738"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_genv.png": {
+      "file": "egg_genv.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "4d748f4066041344b9744e64e012e1470f72653fbfb39c7205b4bc13d4c9d281",
+      "png_sha256": "464a0d5fd38636b669528dfc4373e234dc2000ca127e76d241cf23e5e8b0e644"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_guanjia.png": {
+      "file": "egg_guanjia.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "f473e351f65bcd3cbbb2915b4a3a1b57cc4f8196115cc14f88f71d693d4de13e",
+      "png_sha256": "bbb64418f993af2bdd149f7903cf927adea008ebfb43da12bdd0b641ba64402e"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_guifu.png": {
+      "file": "egg_guifu.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "ebbd489ad023be746a83ee32b108749a2fe7b00940cb41504eca5128a001b8d0",
+      "png_sha256": "958ad78d84a4a3b5b240b624d4be66e542dfeda3559b515af69dc622c55e55d8"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_haishangtihu.png": {
+      "file": "egg_haishangtihu.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "fa0ccf6e5cc6a0a2693ae7ed95c90171856aea8018f101e9209a88411d0f8a03",
+      "png_sha256": "d5c6ed59e8f3971a4f2eab1f403cf4f45d2885b26d80061e46c611978aee724a"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_heiquan.png": {
+      "file": "egg_heiquan.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "88ab36d809cbbeabd52b78a6916310bb3861413bc027def81dfa84b60607317a",
+      "png_sha256": "21e92605fe26684761917e772759feb4b1958adbeac6d8917263752fcb1f855e"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_jizhe.png": {
+      "file": "egg_jizhe.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "8ea19480f6eb6c95106829e6cf2c121ee0d71b22fe586c43ae78409e931bc6b8",
+      "png_sha256": "ce096251ee22927d97da78d3b8cf8fe39dc7bd68b440ef96b351acc70fdc2d43"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_kexuejia.png": {
+      "file": "egg_kexuejia.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "a0e7c4453c48928d7e84b8dc4737da07fd7edde7505d3fd538b5c447543c338e",
+      "png_sha256": "794aed4ad2e0c6833b9dc24355f296c106fae69a0974106f49fcb911e42e6d61"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_miner.png": {
+      "file": "egg_miner.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "2aa0f698aaa9aef0d35ac4d1c8be0dd2684bdde80c62f82a0ff7d538a4682668",
+      "png_sha256": "eecea0a508bee39b6d695ee757aea9db55799c856bff880bed9b76035edd4731"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_moshushi.png": {
+      "file": "egg_moshushi.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "50eeaacfafb62035d17bda7f31d31da1bf59355de47cb848c512ab9a18706d50",
+      "png_sha256": "2bc9bc30819bd72e4d775e34f144518f5fd97511937f9540db4f1f547cbd7eee"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_pope.png": {
+      "file": "egg_pope.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "0314df273f8e4825f48a3b89846148eb674e0105a46e5efdafc0735acc75f35f",
+      "png_sha256": "537bf20b15086e383cf2980ed1e6877aaf6030c00959196a9a3d923e75a3a6ed"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_shuigui.png": {
+      "file": "egg_shuigui.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "5026115918068950977e240be8d3c812b0a5d1926384cb6f0fe30e8da5b88837",
+      "png_sha256": "077433a8e425f3a7fe8eb7d78d06f3a2073604cc7d9c85be4612dbf606093251"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_soldier.png": {
+      "file": "egg_soldier.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "991d31f275414d0364c444eff3866b8b4e1b0e7be9e848a9a1983d5c41e5596c",
+      "png_sha256": "4bd1adf234022b65cc9ba70f5a6c11930082fcbf8ce2ee0e5d8ab3e51992449a"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_student.png": {
+      "file": "egg_student.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "fd17af8e4318cbb79b8d5bbe0b45b4478ae96843fd1011f5f021e2be63e2ad42",
+      "png_sha256": "adb133364908ec54b56006cffb50e6280bd5ac8ad98804ebb02a24fec361f5d1"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_tamer.png": {
+      "file": "egg_tamer.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "072953a1da84412ad811211d9b0548d6cdaf29e8bd463bfd18fd02912b16e3d8",
+      "png_sha256": "87f57ba9cebcfe00681728c723ec77dca06ded653af38776ed4fcfc94b4d3c2b"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_tonglingzhe.png": {
+      "file": "egg_tonglingzhe.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "1142c5d96179f8d810603bd1356098138dba8186afd6b014a3c0c91f3586fa37",
+      "png_sha256": "d0ed2d76dcc6883555a602c8046b5cdbfa6529b74ca096805f72c158dec7b08c"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_xingxingguan.png": {
+      "file": "egg_xingxingguan.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "706f41784dacd8959589e5f943a0e321cdb76785cf100ce8d4d738da55f10e8c",
+      "png_sha256": "98c022bba9f217fdbf21e0f1193a5ea994cf3f27f958ef98eb19093b4fcf2d0a"
+    },
+    "gui2/battleui/fifth_personality/card_egg/egg_yeren.png": {
+      "file": "egg_yeren.png",
+      "width": 154,
+      "height": 150,
+      "native_sha256": "a7889a48a29d07b4ed1ddd3c6d89695716d362b64cba3ae430a04a0f42769f9f",
+      "png_sha256": "c8a71feb57aa54b0a46c1dd8fc09576dbff20bc38e5b20987fafa7bcc2b4cfd5"
+    }
+  },
+  "roles": {
+    "hunter:1": {
+      "icon": "defender_dumb.png",
+      "card": "defender_dumb_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME1",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_dumb_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_dumb.png"
+      }
+    },
+    "hunter:2": {
+      "icon": "defender_clown.png",
+      "card": "defender_clown_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME2",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_clown_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_clown.png"
+      }
+    },
+    "hunter:3": {
+      "icon": "defender_elephant.png",
+      "card": "defender_elephant_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME3",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_elephant_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_elephant.png"
+      }
+    },
+    "hunter:4": {
+      "icon": "defender_nj.png",
+      "card": "defender_nj_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME4",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_nj_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_nj.png"
+      }
+    },
+    "hunter:5": {
+      "icon": "defender_beast.png",
+      "card": "defender_beast_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME5",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_beast_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_beast.png"
+      }
+    },
+    "hunter:6": {
+      "icon": "defender_snake.png",
+      "card": "defender_snake_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME6",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_snake_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_snake.png"
+      }
+    },
+    "hunter:7": {
+      "icon": "defender_nurse.png",
+      "card": "defender_nurse_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME7",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_nurse_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_nurse.png"
+      }
+    },
+    "hunter:8": {
+      "icon": "defender_xxg.png",
+      "card": "defender_xxg_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME8",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_xxg_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_xxg.png"
+      }
+    },
+    "hunter:9": {
+      "icon": "defender_yz.png",
+      "card": "defender_yz_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME9",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_yz_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_yz.png"
+      }
+    },
+    "hunter:10": {
+      "icon": "defender_dorothy.png",
+      "card": "defender_dorothy_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME10",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_dorothy_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_dorothy.png"
+      }
+    },
+    "hunter:11": {
+      "icon": "defender_hznl.png",
+      "card": "defender_hznl_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME11",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_hznl_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_hznl.png"
+      }
+    },
+    "hunter:12": {
+      "icon": "defender_rgss.png",
+      "card": "defender_rgss_card.png",
+      "name_key": "OGC2_DENFENDER_CHAR_NAME12",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_rgss_card.png",
+        "small_head_icon": "gui2/battleui/fifth_personality/card_egg/defender_rgss.png"
+      }
+    },
+    "survivor:2": {
+      "icon": "egg_tamer.png",
+      "card": "egg_tamer.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME2",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_tamer.png"
+      }
+    },
+    "survivor:3": {
+      "icon": "egg_dancer.png",
+      "card": "egg_dancer.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME3",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_dancer.png"
+      }
+    },
+    "survivor:4": {
+      "icon": "egg_soldier.png",
+      "card": "egg_soldier.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME4",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_soldier.png"
+      }
+    },
+    "survivor:5": {
+      "icon": "egg_miner.png",
+      "card": "egg_miner.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME5",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_miner.png"
+      }
+    },
+    "survivor:6": {
+      "icon": "egg_doctor.png",
+      "card": "egg_doctor.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME6",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_doctor.png"
+      }
+    },
+    "survivor:7": {
+      "icon": "egg_moshushi.png",
+      "card": "egg_moshushi.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME7",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_moshushi.png"
+      }
+    },
+    "survivor:8": {
+      "icon": "egg_guifu.png",
+      "card": "egg_guifu.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME8",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_guifu.png"
+      }
+    },
+    "survivor:9": {
+      "icon": "egg_yeren.png",
+      "card": "egg_yeren.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME9",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_yeren.png"
+      }
+    },
+    "survivor:10": {
+      "icon": "egg_baopozhuanjia.png",
+      "card": "egg_baopozhuanjia.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME10",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_baopozhuanjia.png"
+      }
+    },
+    "survivor:11": {
+      "icon": "egg_jizhe.png",
+      "card": "egg_jizhe.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME11",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_jizhe.png"
+      }
+    },
+    "survivor:12": {
+      "icon": "egg_shuigui.png",
+      "card": "egg_shuigui.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME12",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_shuigui.png"
+      }
+    },
+    "survivor:13": {
+      "icon": "egg_guanjia.png",
+      "card": "egg_guanjia.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME13",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_guanjia.png"
+      }
+    },
+    "survivor:14": {
+      "icon": "egg_kexuejia.png",
+      "card": "egg_kexuejia.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME14",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_kexuejia.png"
+      }
+    },
+    "survivor:15": {
+      "icon": "egg_heiquan.png",
+      "card": "egg_heiquan.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME15",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_heiquan.png"
+      }
+    },
+    "survivor:16": {
+      "icon": "egg_haishangtihu.png",
+      "card": "egg_haishangtihu.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME16",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_haishangtihu.png"
+      }
+    },
+    "survivor:17": {
+      "icon": "egg_tonglingzhe.png",
+      "card": "egg_tonglingzhe.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME17",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_tonglingzhe.png"
+      }
+    },
+    "survivor:18": {
+      "icon": "egg_pope.png",
+      "card": "egg_pope.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME18",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_pope.png"
+      }
+    },
+    "survivor:19": {
+      "icon": "egg_alchemist.png",
+      "card": "egg_alchemist.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME19",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_alchemist.png"
+      }
+    },
+    "survivor:20": {
+      "icon": "egg_xingxingguan.png",
+      "card": "egg_xingxingguan.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME20",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_xingxingguan.png"
+      }
+    },
+    "survivor:22": {
+      "icon": "egg_student.png",
+      "card": "egg_student.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME22",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_student.png"
+      }
+    },
+    "survivor:23": {
+      "icon": "egg_genv.png",
+      "card": "egg_genv.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME23",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_genv.png"
+      }
+    },
+    "survivor:24": {
+      "icon": "egg_driver.png",
+      "card": "egg_driver.png",
+      "name_key": "OGC2_ATTACKER_CHAR_NAME24",
+      "game_resources": {
+        "battle_head_icon": "gui2/battleui/fifth_personality/card_egg/egg_driver.png"
+      }
+    }
+  }
+}

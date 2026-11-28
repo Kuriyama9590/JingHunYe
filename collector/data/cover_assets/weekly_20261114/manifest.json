@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "source": "image_gen",
+  "file": "hero_eight_characters_v3.png",
+  "sha256": "d8dacaac0fdd4cdfa9467bac4e5bec2992057b00139b592ac9c70e9c9e4858e2",
+  "size": [
+    1086,
+    1448
+  ],
+  "aspect_ratio": "3:4",
+  "reference_keys": [
+    "hunter:11",
+    "hunter:12",
+    "hunter:10",
+    "survivor:11",
+    "survivor:17",
+    "survivor:15",
+    "survivor:5",
+    "survivor:7"
+  ],
+  "reference_sources": [
+    {
+      "key": "hunter:11",
+      "file": "collector/data/poster_assets/defender_hznl_card.png",
+      "field": "card",
+      "sha256": "7a5a53eea31cfa63d0f217b7282d1f7e25ed2ae1ae982010451f42170640a01c"
+    },
+    {
+      "key": "hunter:12",
+      "file": "collector/data/poster_assets/defender_rgss_card.png",
+      "field": "card",
+      "sha256": "95498ced408007a41d3ee88760eb4ff530fa4da806c5adc6f78f550b00e1b08d"
+    },
+    {
+      "key": "hunter:10",
+      "file": "collector/data/poster_assets/defender_dorothy_card.png",
+      "field": "card",
+      "sha256": "2ea6f582ae01461070c58d5c6e13d9aff5672fe7ca62ee60ab0505071c4cda62"
+    },
+    {
+      "key": "survivor:11",
+      "file": "collector/data/poster_assets/egg_jizhe.png",
+      "field": "card",
+      "sha256": "ce096251ee22927d97da78d3b8cf8fe39dc7bd68b440ef96b351acc70fdc2d43"
+    },
+    {
+      "key": "survivor:17",
+      "file": "collector/data/poster_assets/egg_tonglingzhe.png",
+      "field": "card",
+      "sha256": "d0ed2d76dcc6883555a602c8046b5cdbfa6529b74ca096805f72c158dec7b08c"
+    },
+    {
+      "key": "survivor:15",
+      "file": "collector/data/poster_assets/egg_heiquan.png",
+      "field": "card",
+      "sha256": "21e92605fe26684761917e772759feb4b1958adbeac6d8917263752fcb1f855e"
+    },
+    {
+      "key": "survivor:5",
+      "file": "collector/data/poster_assets/egg_miner.png",
+      "field": "card",
+      "sha256": "eecea0a508bee39b6d695ee757aea9db55799c856bff880bed9b76035edd4731"
+    },
+    {
+      "key": "survivor:7",
+      "file": "collector/data/poster_assets/egg_moshushi.png",
+      "field": "card",
+      "sha256": "2bc9bc30819bd72e4d775e34f144518f5fd97511937f9540db4f1f547cbd7eee"
+    }
+  ],
+  "layout": "douyin_hero_v1",
+  "description": "Eight-character cinematic weekly cover in a new haunted portrait gallery, with three hunters and five small survivors.",
+  "prompts_file": "prompts.json",
+  "prompts_sha256": "381a5e86f4272ecb6e92fb8dbf4ff64df1a54aa2339ca844fcba81793263dffc",
+  "character_names": {
+    "hunter:11": "贝琳达（画中女郎）",
+    "hunter:12": "沈昭（少盟主）",
+    "hunter:10": "桃乐丝（转校生）",
+    "survivor:11": "米隆（报童）",
+    "survivor:17": "曦（灵媒）",
+    "survivor:15": "瓦格纳（黑拳）",
+    "survivor:5": "卢修斯（矿工）",
+    "survivor:7": "克莱蕾（魔术师）"
+  },
+  "background": "幽暗肖像画廊、彩绘玻璃、鎏金画框与紫青雾气"
+}

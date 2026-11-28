@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "source": "image_gen",
+  "file": "hero_master_gauze_v2.png",
+  "sha256": "26ca8d9cb8a75b1ab14caf4332f0214d9031a7ae4f9202e6e83004db7222882b",
+  "size": [
+    1086,
+    1448
+  ],
+  "aspect_ratio": "3:4",
+  "reference_keys": [
+    "hunter:8",
+    "hunter:9",
+    "hunter:7",
+    "survivor:20",
+    "survivor:16",
+    "survivor:5"
+  ],
+  "reference_sources": [
+    {
+      "key": "hunter:8",
+      "file": "collector/data/poster_assets/defender_xxg_card.png",
+      "field": "card",
+      "sha256": "422664d6b1fc2ad2637426ddee5a8cd6f1004a8901fcef526f60e87fe68f15c9"
+    },
+    {
+      "key": "hunter:9",
+      "file": "collector/data/poster_assets/defender_yz_card.png",
+      "field": "card",
+      "sha256": "9925c89bea35359b93b335defb57b3a09e9b9d7619da71796f3305d1dfea5b90"
+    },
+    {
+      "key": "hunter:7",
+      "file": "collector/data/poster_assets/defender_nurse_card.png",
+      "field": "card",
+      "sha256": "ee45c594dc5c640a84f2593694136a773a69f7be10268f4dcb3f488bea3b8847"
+    },
+    {
+      "key": "survivor:20",
+      "file": "collector/data/poster_assets/egg_xingxingguan.png",
+      "field": "card",
+      "sha256": "98c022bba9f217fdbf21e0f1193a5ea994cf3f27f958ef98eb19093b4fcf2d0a"
+    },
+    {
+      "key": "survivor:16",
+      "file": "collector/data/poster_assets/egg_haishangtihu.png",
+      "field": "card",
+      "sha256": "d5c6ed59e8f3971a4f2eab1f403cf4f45d2885b26d80061e46c611978aee724a"
+    },
+    {
+      "key": "survivor:5",
+      "file": "collector/data/poster_assets/egg_miner.png",
+      "field": "card",
+      "sha256": "eecea0a508bee39b6d695ee757aea9db55799c856bff880bed9b76035edd4731"
+    }
+  ],
+  "reference_board": {
+    "file": "character_references_v1.png",
+    "sha256": "6a387479579acb3103073fcef2150f6b02c233358f7ea3a412c2c75cfe9cee17"
+  },
+  "layout": "douyin_hero_v1",
+  "description": "Six-character layered cinematic cover art with dark negative space above; title/date/issue typeset separately. No character frames or grid.",
+  "prompts_file": "prompts.json",
+  "prompts_sha256": "feda5582edf1989900d26b5d89ab83fe20b9fc1d8f81ec42184d0909a433f197",
+  "identity_notes": {
+    "hunter:7": "海瑟的角色左眼（画面右侧）必须由白色医疗纱布覆盖，仅另一眼可见。"
+  }
+}

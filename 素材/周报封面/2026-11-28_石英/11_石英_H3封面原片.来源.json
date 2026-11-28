@@ -1,0 +1,13 @@
+{
+  "模型": "MiniMaxAI/MiniMax-H3",
+  "生成方式": "指定服务器 H3 工作台图生视频",
+  "首帧": "10_石英_周报生成主视觉.png",
+  "画幅": "9:16",
+  "时长": 6,
+  "采样步数": 30,
+  "目标短边": 768,
+  "下载时间": "2026-11-28T13:10:28+08:00",
+  "提示词": "Continue the supplied frame as a 6-second vertical animated cover for a polished fantasy game report. Keep Shi Ying's poised face, hairstyle, indigo costume, ribbons and jade calligraphy brush identical in design. A restrained cinematic slow camera approach, flowing silk and hair tips, drifting cool moonlit mist, subtle warm lantern flicker, and a luminous crescent of wet indigo ink and jade particles gathering at the tip of the single brush and curling gently to the right. Move gracefully and hold the final pose softly. Keep the upper-left negative space dark, quiet and clear for separate titles. One person, one brush, stable anatomy, coherent costume, no cuts, no zoom jump, no dialogue, no lettering, no logo, no watermark.",
+  "实际生成分辨率": "768x1344",
+  "SHA256": "cfe41b04756f08ff4fcfd584bbbfa9b5b99405e39ebe90938ef3d8439417d589"
+}

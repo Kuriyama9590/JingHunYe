@@ -1,0 +1,41 @@
+{
+  "roles": [
+    {
+      "key": "hunter:8",
+      "skin_name": "不羁贝斯",
+      "file": "collector/data/cover_assets/weekly_20261120/礼温_不羁贝斯_游戏原图.png",
+      "size": [
+        154,
+        194
+      ],
+      "sha256": "42693b67547bc42af37df347d4fb6a0e6db9b87d0ac77eff89446087c69d75e3",
+      "source_type": "installed_client_texture",
+      "source_archive": "/sdcard/Android/data/com.netease.party/files/NeoX/Documents/subpackage/ext_packer_game_plays_3.npk",
+      "archive_sha256": "25800f968ae01c89de34217194d0fa5127f05542d846fe65bd28386b348a4e8c",
+      "frame_offset": 130644180,
+      "ktx_sha256": "a6eceb14012cdf8a15e652031244f44633930786b09b125fec6aec8479a6fd78"
+    },
+    {
+      "key": "hunter:10",
+      "skin_name": "叛逆吉他",
+      "file": "collector/data/cover_assets/weekly_20261120/桃乐丝_叛逆吉他_游戏原图.png",
+      "size": [
+        154,
+        194
+      ],
+      "sha256": "4b1c2c7b953b3a35d2eeedf5a3014c8a837ce39deaab5fa654a7776eff8fd78d",
+      "source_type": "installed_client_texture",
+      "source_archive": "/sdcard/Android/data/com.netease.party/files/NeoX/Documents/subpackage/ext_packer_game_plays_3.npk",
+      "archive_sha256": "25800f968ae01c89de34217194d0fa5127f05542d846fe65bd28386b348a4e8c",
+      "frame_offset": 130161116,
+      "ktx_sha256": "f3d8dbc56e37b9696e4b4190bc3928a382b064bc8acdc3d1ec23a2c3b4f358e4"
+    }
+  ],
+  "visual_reference": {
+    "file": "乐队官方实机预告封图.jpg",
+    "source_url": "https://www.youtube.com/watch?v=0od2DzisdLk",
+    "sha256": "403a4e2e765e4e6783814a43fb29854d7bd2d5a26a725ffa5cfdbf9cbee5d268"
+  },
+  "official_skin_announcement": "https://www.sina.cn/news/detail/5331563677221846.html",
+  "extraction": "从已安装游戏的静态资源包读取两张原生 KTX，解码为原尺寸 PNG，与官方乐队实机预告核对。"
+}

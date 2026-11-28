@@ -1,0 +1,5363 @@
+{
+  "schema_version": 1,
+  "report_type": "weekly_cumulative",
+  "run_id": "20261120_123210",
+  "snapshot_date": "2026-11-20",
+  "collection_started_at": "2026-11-16T14:45:41.389119+08:00",
+  "collected_at": "2026-11-20T13:37:32.792094+08:00",
+  "policy_version": "all-participants-no-ai-1347-v2",
+  "scope": "本周各验收批次中有完整详情的有效对局按场去重，统计全部参赛者。",
+  "date_definition": "按本周采集日期纳入各验收批次，保留较早开局的有效对局。",
+  "top_each": 300,
+  "leaderboard_players": 600,
+  "public_players": 311,
+  "unavailable_players": 289,
+  "match_count": 8817,
+  "participant_picks": 88170,
+  "battle_time_min": "2026-11-02T19:38:44+08:00",
+  "battle_time_max": "2026-11-19T23:00:12+08:00",
+  "sides": {
+    "hunter": {
+      "sample_picks": 17634,
+      "roles": [
+        {
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "picks": 5527,
+          "pick_rate_percent": "31.34",
+          "rank": 1
+        },
+        {
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "picks": 4157,
+          "pick_rate_percent": "23.57",
+          "rank": 2
+        },
+        {
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "picks": 2518,
+          "pick_rate_percent": "14.28",
+          "rank": 3
+        },
+        {
+          "hero_id": 10,
+          "name": "桃乐丝（转校生）",
+          "picks": 1215,
+          "pick_rate_percent": "6.89",
+          "rank": 4
+        },
+        {
+          "hero_id": 4,
+          "name": "艾琳（魔警）",
+          "picks": 858,
+          "pick_rate_percent": "4.87",
+          "rank": 5
+        },
+        {
+          "hero_id": 11,
+          "name": "贝琳达（画中女郎）",
+          "picks": 843,
+          "pick_rate_percent": "4.78",
+          "rank": 6
+        },
+        {
+          "hero_id": 12,
+          "name": "沈昭（少盟主）",
+          "picks": 750,
+          "pick_rate_percent": "4.25",
+          "rank": 7
+        },
+        {
+          "hero_id": 5,
+          "name": "雷蒙德（困兽）",
+          "picks": 700,
+          "pick_rate_percent": "3.97",
+          "rank": 8
+        },
+        {
+          "hero_id": 6,
+          "name": "佩姬（冥蛇）",
+          "picks": 536,
+          "pick_rate_percent": "3.04",
+          "rank": 9
+        },
+        {
+          "hero_id": 3,
+          "name": "莫比（疯象）",
+          "picks": 220,
+          "pick_rate_percent": "1.25",
+          "rank": 10
+        },
+        {
+          "hero_id": 2,
+          "name": "阿巴（怨灵小丑）",
+          "picks": 216,
+          "pick_rate_percent": "1.22",
+          "rank": 11
+        },
+        {
+          "hero_id": 1,
+          "name": "斯黛拉（哑女）",
+          "picks": 94,
+          "pick_rate_percent": "0.53",
+          "rank": 12
+        }
+      ]
+    },
+    "survivor": {
+      "sample_picks": 70536,
+      "roles": [
+        {
+          "hero_id": 5,
+          "name": "卢修斯（矿工）",
+          "picks": 16040,
+          "pick_rate_percent": "22.74",
+          "rank": 1
+        },
+        {
+          "hero_id": 20,
+          "name": "比努斯（行刑官）",
+          "picks": 8790,
+          "pick_rate_percent": "12.46",
+          "rank": 2
+        },
+        {
+          "hero_id": 11,
+          "name": "米隆（报童）",
+          "picks": 8781,
+          "pick_rate_percent": "12.45",
+          "rank": 3
+        },
+        {
+          "hero_id": 17,
+          "name": "曦（灵媒）",
+          "picks": 8683,
+          "pick_rate_percent": "12.31",
+          "rank": 4
+        },
+        {
+          "hero_id": 6,
+          "name": "桑吉斯（医生）",
+          "picks": 8616,
+          "pick_rate_percent": "12.22",
+          "rank": 5
+        },
+        {
+          "hero_id": 16,
+          "name": "歌萝佩（船长）",
+          "picks": 8364,
+          "pick_rate_percent": "11.86",
+          "rank": 6
+        },
+        {
+          "hero_id": 7,
+          "name": "克莱蕾（魔术师）",
+          "picks": 3592,
+          "pick_rate_percent": "5.09",
+          "rank": 7
+        },
+        {
+          "hero_id": 15,
+          "name": "瓦格纳（黑拳）",
+          "picks": 2796,
+          "pick_rate_percent": "3.96",
+          "rank": 8
+        },
+        {
+          "hero_id": 3,
+          "name": "莉莉丝（舞女）",
+          "picks": 1391,
+          "pick_rate_percent": "1.97",
+          "rank": 9
+        },
+        {
+          "hero_id": 10,
+          "name": "苏（爆破师）",
+          "picks": 1237,
+          "pick_rate_percent": "1.75",
+          "rank": 10
+        },
+        {
+          "hero_id": 23,
+          "name": "小阿娇（歌女）",
+          "picks": 571,
+          "pick_rate_percent": "0.81",
+          "rank": 11
+        },
+        {
+          "hero_id": 13,
+          "name": "劳埃德（管家）",
+          "picks": 405,
+          "pick_rate_percent": "0.57",
+          "rank": 12
+        },
+        {
+          "hero_id": 24,
+          "name": "陈横（车夫）",
+          "picks": 260,
+          "pick_rate_percent": "0.37",
+          "rank": 13
+        },
+        {
+          "hero_id": 18,
+          "name": "蓝慈（主教）",
+          "picks": 244,
+          "pick_rate_percent": "0.35",
+          "rank": 14
+        },
+        {
+          "hero_id": 19,
+          "name": "赫拉（炼金师）",
+          "picks": 232,
+          "pick_rate_percent": "0.33",
+          "rank": 15
+        },
+        {
+          "hero_id": 4,
+          "name": "托兰（士兵）",
+          "picks": 133,
+          "pick_rate_percent": "0.19",
+          "rank": 16
+        },
+        {
+          "hero_id": 9,
+          "name": "亨特（猎人）",
+          "picks": 102,
+          "pick_rate_percent": "0.14",
+          "rank": 17
+        },
+        {
+          "hero_id": 14,
+          "name": "伊万德（科学家）",
+          "picks": 82,
+          "pick_rate_percent": "0.12",
+          "rank": 18
+        },
+        {
+          "hero_id": 22,
+          "name": "伊拉拉（学生会长）",
+          "picks": 65,
+          "pick_rate_percent": "0.09",
+          "rank": 19
+        },
+        {
+          "hero_id": 12,
+          "name": "伊文（水鬼）",
+          "picks": 63,
+          "pick_rate_percent": "0.09",
+          "rank": 20
+        },
+        {
+          "hero_id": 8,
+          "name": "多萝西娅（贵族）",
+          "picks": 56,
+          "pick_rate_percent": "0.08",
+          "rank": 21
+        },
+        {
+          "hero_id": 2,
+          "name": "美狄亚（驯兽师）",
+          "picks": 33,
+          "pick_rate_percent": "0.05",
+          "rank": 22
+        }
+      ]
+    }
+  },
+  "board_analysis_scope": {
+    "membership_scope": "all_collected_boards",
+    "definition": "逐批绑定当时本阵营榜前300及其当批本人主页记录，跨批按玩家与对局去重。",
+    "usage": "累计实际角色使用次数，1场即计。",
+    "performance": "仅上述榜前本人同阵营记录，按字段有返回值的人次取均值。",
+    "sample_records_file": "outputs/weekly_images/2026-11-20/20261120_123210_周报十五图_表现样本修订/数据归档/历次榜前本人有效记录.json",
+    "sample_records_sha256": "5e504bc0463b6a502755b4b00a5652552f068f7d042969c2a77a24f5df8a2985"
+  },
+  "comparison": {
+    "available": false,
+    "label": "本周去重样本"
+  },
+  "source_provenance": [
+    {
+      "run_id": "20261116_144035",
+      "started_at": 1794811541.389119,
+      "finished_at": 1794815775.390998,
+      "raw_matches": 4750,
+      "added_unique_matches": 4750,
+      "files": {
+        "capture/analysis/20261116_144035/rank_lists.json": "5eb3df4753933c9fda7cdae8b1de08d655d4e3a94a8042605bffb70615c35fda",
+        "capture/analysis/20261116_144035/rank_battles.json": "90dc63007fa27f586d66aa5c1f57c33a0e73267760bb4622c678a167c7d2481b",
+        "capture/analysis/20261116_144035/采集验收.json": "9ac63004ae96f4bf9a9338089009bdc8aa320b082bfeaea29b228c045801e9c6",
+        "capture/analysis/20261116_144035/rank_battles_full.jsonl": "2d88ec395e03fac4d9a5038c50459fb82943878b7dc0ab6b2699567b0d2e5837"
+      },
+      "full_fields_preserved": true
+    },
+    {
+      "run_id": "20261117_155012",
+      "started_at": 1794902224.66702,
+      "finished_at": 1794906158.603517,
+      "raw_matches": 4767,
+      "added_unique_matches": 2589,
+      "files": {
+        "capture/analysis/20261117_155012/rank_lists.json": "849de7f26dcce358f0e01b3f5439fae559fc90f5724ea47bf9830828352c1d42",
+        "capture/analysis/20261117_155012/rank_battles.json": "9d56c406322d4b84cbed0027c176ce0ee26b12ccb6c90e64f2df0bec4ba42efe",
+        "capture/analysis/20261117_155012/采集验收.json": "78923e6b89fca29cc81d959876d55de59137602771eda4861ade4b1b5a23a33c",
+        "capture/analysis/20261117_155012/rank_battles_full.jsonl": "b21e618af53be01a4b101f50fd65e961ba11793d0d89d5ba685583bf4e07b8c4"
+      },
+      "full_fields_preserved": true
+    },
+    {
+      "run_id": "20261118_162047",
+      "started_at": 1794990054.872218,
+      "finished_at": 1794993982.602001,
+      "raw_matches": 4621,
+      "added_unique_matches": 2456,
+      "files": {
+        "capture/analysis/20261118_162047/rank_lists.json": "c46ce31e30510586f9676869da04f92b72c8c231ae8a5a8a5563c3731103137b",
+        "capture/analysis/20261118_162047/rank_battles.json": "d608b476c64a505a3732c101811bf4356b3796c841177de481190bcf3a0acde9",
+        "capture/analysis/20261118_162047/采集验收.json": "346f998a112480feab1502df8e59bed7448ee6619d1e401fbb2a7048ff09d762",
+        "capture/analysis/20261118_162047/rank_battles_full.jsonl": "81e9c78f7f23bc2ecd0730e9e55c364f267f7a761e8acd02568e8caff9dde0f3"
+      },
+      "full_fields_preserved": true
+    },
+    {
+      "run_id": "20261120_123210",
+      "started_at": 1795149137.842868,
+      "finished_at": 1795153052.792094,
+      "raw_matches": 4710,
+      "added_unique_matches": 3700,
+      "files": {
+        "capture/analysis/20261120_123210/rank_lists.json": "7b2cff938dab4ca7a8f9c5e1d63ed0d975b8260dcbc384a80350db1088878003",
+        "capture/analysis/20261120_123210/rank_battles.json": "086666953d5cd7839ef0ebf49f947c6594cf2313602ac7e7a477896bc50d0b6a",
+        "capture/analysis/20261120_123210/采集验收.json": "bb881979f9557fec991b545a5021fbc6a71d1a956c36a1e97dc60ba017e6e829",
+        "capture/analysis/20261120_123210/rank_battles_full.jsonl": "65ae10b31c13071459e3f6cdfad0e1483cfe57951f46308737167f024a03363b"
+      },
+      "full_fields_preserved": true
+    }
+  ],
+  "deduplication": {
+    "raw_match_rows": 18848,
+    "unique_raw_matches": 13495,
+    "duplicate_match_rows_removed": 5353,
+    "match_key": "battle_id",
+    "participant_key": [
+      "battle_id",
+      "avatar_id"
+    ],
+    "overlapping_identity_conflicts": 0
+  },
+  "historical_summary_references": [],
+  "current_collection_coverage": {
+    "run_id": "20261120_123210",
+    "unique_players": 600,
+    "public_players": 311,
+    "private_players": 289,
+    "definition": "本次榜单及本次主页返回状态。"
+  },
+  "page_count": 15,
+  "template_version": 8,
+  "cover_layout": "douyin_hero_v1",
+  "issue_label": "周报",
+  "performance_comments": {
+    "hunter": "每个角色单项有效记录满 100 人次才参评",
+    "survivor": "每个角色单项有效记录满 100 人次才参评"
+  },
+  "limitations": [
+    "本周采集缺 2 条对局详情，仅计有完整记录的有效局。",
+    "样本来自榜前玩家的公开战绩。"
+  ],
+  "cover_art": {
+    "manifest": "collector/data/cover_assets/weekly_20261120/manifest.json",
+    "manifest_sha256": "c21a961b2c0997a8f9f2e1545bd66c4cd8facb5d7b063529ef7b171e06ba96cc",
+    "artwork_file": "collector/data/cover_assets/weekly_20261120/礼温与桃乐丝_乐队封面主视觉.png",
+    "artwork_sha256": "9845e2372b25e554f286a42fbf096db7c3948a6a14899573eeee83abaa248864",
+    "reference_keys": [
+      "hunter:8",
+      "hunter:10"
+    ]
+  },
+  "board_usage": {
+    "semantics_version": "board-player-own-usage-v1",
+    "run_id": "20261120_123210",
+    "membership_scope": "all_collected_boards",
+    "deduplication_key": [
+      "battle_id",
+      "avatar_id"
+    ],
+    "definition": "逐批采用当时本阵营榜前300及其当批本人主页返回记录，保留有效同阵营出场，跨批按玩家与对局去重。",
+    "usage_definition": "每次有效本人出场计一次实际使用；1场即计，同一玩家的不同对局分别累计。",
+    "rate_definition": "角色实际使用次数除以该阵营榜前本人有效出场总次数。",
+    "raw_record_rows": 14600,
+    "sample_picks": 11149,
+    "duplicate_record_rows_removed": 3451,
+    "unique_effective_matches": 7349,
+    "effective_players": 361,
+    "batches": [
+      {
+        "run_id": "20261116_144035",
+        "effective_own_record_rows": 3570,
+        "added_unique_records": 3570
+      },
+      {
+        "run_id": "20261117_155012",
+        "effective_own_record_rows": 3668,
+        "added_unique_records": 2312
+      },
+      {
+        "run_id": "20261118_162047",
+        "effective_own_record_rows": 3668,
+        "added_unique_records": 2202
+      },
+      {
+        "run_id": "20261120_123210",
+        "effective_own_record_rows": 3694,
+        "added_unique_records": 3065
+      }
+    ],
+    "hunter": {
+      "board_players": 329,
+      "public_archive_players": 218,
+      "no_public_archive_players": 111,
+      "players_with_samples": 209,
+      "public_without_valid_samples": 9,
+      "sample_picks": 3616,
+      "unique_effective_matches": 2824,
+      "roles": [
+        {
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "picks": 891,
+          "usage_rate_percent": "24.64",
+          "rank": 1,
+          "players_using_role": 102
+        },
+        {
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "picks": 647,
+          "usage_rate_percent": "17.89",
+          "rank": 2,
+          "players_using_role": 78
+        },
+        {
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "picks": 501,
+          "usage_rate_percent": "13.86",
+          "rank": 3,
+          "players_using_role": 62
+        },
+        {
+          "hero_id": 12,
+          "name": "沈昭（少盟主）",
+          "picks": 326,
+          "usage_rate_percent": "9.02",
+          "rank": 4,
+          "players_using_role": 36
+        },
+        {
+          "hero_id": 5,
+          "name": "雷蒙德（困兽）",
+          "picks": 293,
+          "usage_rate_percent": "8.10",
+          "rank": 5,
+          "players_using_role": 31
+        },
+        {
+          "hero_id": 4,
+          "name": "艾琳（魔警）",
+          "picks": 258,
+          "usage_rate_percent": "7.13",
+          "rank": 6,
+          "players_using_role": 35
+        },
+        {
+          "hero_id": 11,
+          "name": "贝琳达（画中女郎）",
+          "picks": 253,
+          "usage_rate_percent": "7.00",
+          "rank": 7,
+          "players_using_role": 34
+        },
+        {
+          "hero_id": 10,
+          "name": "桃乐丝（转校生）",
+          "picks": 213,
+          "usage_rate_percent": "5.89",
+          "rank": 8,
+          "players_using_role": 27
+        },
+        {
+          "hero_id": 6,
+          "name": "佩姬（冥蛇）",
+          "picks": 122,
+          "usage_rate_percent": "3.37",
+          "rank": 9,
+          "players_using_role": 10
+        },
+        {
+          "hero_id": 2,
+          "name": "阿巴（怨灵小丑）",
+          "picks": 64,
+          "usage_rate_percent": "1.77",
+          "rank": 10,
+          "players_using_role": 5
+        },
+        {
+          "hero_id": 3,
+          "name": "莫比（疯象）",
+          "picks": 41,
+          "usage_rate_percent": "1.13",
+          "rank": 11,
+          "players_using_role": 13
+        },
+        {
+          "hero_id": 1,
+          "name": "斯黛拉（哑女）",
+          "picks": 7,
+          "usage_rate_percent": "0.19",
+          "rank": 12,
+          "players_using_role": 1
+        }
+      ],
+      "zero_sample_role_ids": []
+    },
+    "survivor": {
+      "board_players": 320,
+      "public_archive_players": 153,
+      "no_public_archive_players": 167,
+      "players_with_samples": 152,
+      "public_without_valid_samples": 1,
+      "sample_picks": 7533,
+      "unique_effective_matches": 5543,
+      "roles": [
+        {
+          "hero_id": 20,
+          "name": "比努斯（行刑官）",
+          "picks": 2014,
+          "usage_rate_percent": "26.74",
+          "rank": 1,
+          "players_using_role": 98
+        },
+        {
+          "hero_id": 11,
+          "name": "米隆（报童）",
+          "picks": 1173,
+          "usage_rate_percent": "15.57",
+          "rank": 2,
+          "players_using_role": 93
+        },
+        {
+          "hero_id": 16,
+          "name": "歌萝佩（船长）",
+          "picks": 1103,
+          "usage_rate_percent": "14.64",
+          "rank": 3,
+          "players_using_role": 94
+        },
+        {
+          "hero_id": 17,
+          "name": "曦（灵媒）",
+          "picks": 948,
+          "usage_rate_percent": "12.58",
+          "rank": 4,
+          "players_using_role": 87
+        },
+        {
+          "hero_id": 5,
+          "name": "卢修斯（矿工）",
+          "picks": 879,
+          "usage_rate_percent": "11.67",
+          "rank": 5,
+          "players_using_role": 116
+        },
+        {
+          "hero_id": 6,
+          "name": "桑吉斯（医生）",
+          "picks": 502,
+          "usage_rate_percent": "6.66",
+          "rank": 6,
+          "players_using_role": 96
+        },
+        {
+          "hero_id": 7,
+          "name": "克莱蕾（魔术师）",
+          "picks": 406,
+          "usage_rate_percent": "5.39",
+          "rank": 7,
+          "players_using_role": 81
+        },
+        {
+          "hero_id": 15,
+          "name": "瓦格纳（黑拳）",
+          "picks": 344,
+          "usage_rate_percent": "4.57",
+          "rank": 8,
+          "players_using_role": 45
+        },
+        {
+          "hero_id": 10,
+          "name": "苏（爆破师）",
+          "picks": 60,
+          "usage_rate_percent": "0.80",
+          "rank": 9,
+          "players_using_role": 15
+        },
+        {
+          "hero_id": 18,
+          "name": "蓝慈（主教）",
+          "picks": 39,
+          "usage_rate_percent": "0.52",
+          "rank": 10,
+          "players_using_role": 3
+        },
+        {
+          "hero_id": 3,
+          "name": "莉莉丝（舞女）",
+          "picks": 30,
+          "usage_rate_percent": "0.40",
+          "rank": 11,
+          "players_using_role": 9
+        },
+        {
+          "hero_id": 13,
+          "name": "劳埃德（管家）",
+          "picks": 10,
+          "usage_rate_percent": "0.13",
+          "rank": 12,
+          "players_using_role": 4
+        },
+        {
+          "hero_id": 24,
+          "name": "陈横（车夫）",
+          "picks": 8,
+          "usage_rate_percent": "0.11",
+          "rank": 13,
+          "players_using_role": 6
+        },
+        {
+          "hero_id": 19,
+          "name": "赫拉（炼金师）",
+          "picks": 7,
+          "usage_rate_percent": "0.09",
+          "rank": 14,
+          "players_using_role": 4
+        },
+        {
+          "hero_id": 23,
+          "name": "小阿娇（歌女）",
+          "picks": 3,
+          "usage_rate_percent": "0.04",
+          "rank": 15,
+          "players_using_role": 2
+        },
+        {
+          "hero_id": 2,
+          "name": "美狄亚（驯兽师）",
+          "picks": 2,
+          "usage_rate_percent": "0.03",
+          "rank": 16,
+          "players_using_role": 1
+        },
+        {
+          "hero_id": 12,
+          "name": "伊文（水鬼）",
+          "picks": 2,
+          "usage_rate_percent": "0.03",
+          "rank": 16,
+          "players_using_role": 2
+        },
+        {
+          "hero_id": 4,
+          "name": "托兰（士兵）",
+          "picks": 1,
+          "usage_rate_percent": "0.01",
+          "rank": 18,
+          "players_using_role": 1
+        },
+        {
+          "hero_id": 9,
+          "name": "亨特（猎人）",
+          "picks": 1,
+          "usage_rate_percent": "0.01",
+          "rank": 18,
+          "players_using_role": 1
+        },
+        {
+          "hero_id": 22,
+          "name": "伊拉拉（学生会长）",
+          "picks": 1,
+          "usage_rate_percent": "0.01",
+          "rank": 18,
+          "players_using_role": 1
+        }
+      ],
+      "zero_sample_role_ids": [
+        8,
+        14,
+        21,
+        25,
+        26
+      ]
+    },
+    "sample_records_file": "outputs/weekly_images/2026-11-20/20261120_123210_周报十五图_表现样本修订/数据归档/历次榜前本人有效记录.json",
+    "sample_records_sha256": "5e504bc0463b6a502755b4b00a5652552f068f7d042969c2a77a24f5df8a2985"
+  },
+  "collection_scope": "collection_week",
+  "week_start": "2026-11-16",
+  "map_chapter": {
+    "as_of": "2026-11-20",
+    "week_start": "2026-11-16",
+    "collection_first_date": "2026-11-16",
+    "collection_last_date": "2026-11-20",
+    "actual_first_start": "2026-11-02T19:38:44+08:00",
+    "actual_last_start": "2026-11-19T23:00:12+08:00",
+    "sources": [
+      {
+        "batch": "20261116_144035",
+        "collection_date": "2026-11-16",
+        "status": "archived_with_missing_details",
+        "valid_games": 3044,
+        "new_games": 3044,
+        "hunter_board_size": 300,
+        "unavailable_details": 2,
+        "board_hunter_picks": 1151,
+        "new_board_hunter_picks": 1151
+      },
+      {
+        "batch": "20261117_155012",
+        "collection_date": "2026-11-17",
+        "status": "complete",
+        "valid_games": 3128,
+        "new_games": 1788,
+        "hunter_board_size": 300,
+        "unavailable_details": 0,
+        "board_hunter_picks": 1290,
+        "new_board_hunter_picks": 729
+      },
+      {
+        "batch": "20261118_162047",
+        "collection_date": "2026-11-18",
+        "status": "complete",
+        "valid_games": 3008,
+        "new_games": 1659,
+        "hunter_board_size": 300,
+        "unavailable_details": 0,
+        "board_hunter_picks": 1254,
+        "new_board_hunter_picks": 632
+      },
+      {
+        "batch": "20261120_123210",
+        "collection_date": "2026-11-20",
+        "status": "complete",
+        "valid_games": 3066,
+        "new_games": 2326,
+        "hunter_board_size": 300,
+        "unavailable_details": 0,
+        "board_hunter_picks": 1264,
+        "new_board_hunter_picks": 1104
+      }
+    ],
+    "overall": {
+      "games": 8817,
+      "hunter_win": {
+        "count": 3757,
+        "percent": "42.61"
+      },
+      "draw": {
+        "count": 738,
+        "percent": "8.37"
+      },
+      "escape_win": {
+        "count": 4322,
+        "percent": "49.02"
+      }
+    },
+    "maps": [
+      {
+        "map_id": 5000110,
+        "name": "惊魂马戏团",
+        "games": 2200,
+        "hunter_win": {
+          "count": 1038,
+          "percent": "47.18"
+        },
+        "draw": {
+          "count": 185,
+          "percent": "8.41"
+        },
+        "escape_win": {
+          "count": 977,
+          "percent": "44.41"
+        },
+        "hunter_picks": 936,
+        "hunter_roles": [
+          {
+            "rank": 1,
+            "hero_id": 8,
+            "name": "礼温（血衣教师）",
+            "picks": 270,
+            "percent": "28.85"
+          },
+          {
+            "rank": 2,
+            "hero_id": 9,
+            "name": "梵蒂娅（影爪）",
+            "picks": 152,
+            "percent": "16.24"
+          },
+          {
+            "rank": 3,
+            "hero_id": 7,
+            "name": "海瑟（丧心护士）",
+            "picks": 127,
+            "percent": "13.57"
+          },
+          {
+            "rank": 4,
+            "hero_id": 12,
+            "name": "沈昭（少盟主）",
+            "picks": 83,
+            "percent": "8.87"
+          },
+          {
+            "rank": 5,
+            "hero_id": 4,
+            "name": "艾琳（魔警）",
+            "picks": 70,
+            "percent": "7.48"
+          },
+          {
+            "rank": 6,
+            "hero_id": 11,
+            "name": "贝琳达（画中女郎）",
+            "picks": 62,
+            "percent": "6.62"
+          },
+          {
+            "rank": 7,
+            "hero_id": 5,
+            "name": "雷蒙德（困兽）",
+            "picks": 58,
+            "percent": "6.20"
+          },
+          {
+            "rank": 8,
+            "hero_id": 10,
+            "name": "桃乐丝（转校生）",
+            "picks": 52,
+            "percent": "5.56"
+          },
+          {
+            "rank": 9,
+            "hero_id": 6,
+            "name": "佩姬（冥蛇）",
+            "picks": 38,
+            "percent": "4.06"
+          },
+          {
+            "rank": 10,
+            "hero_id": 2,
+            "name": "阿巴（怨灵小丑）",
+            "picks": 16,
+            "percent": "1.71"
+          },
+          {
+            "rank": 11,
+            "hero_id": 3,
+            "name": "莫比（疯象）",
+            "picks": 8,
+            "percent": "0.85"
+          }
+        ],
+        "players_with_hunter_picks": 204,
+        "games_with_hunter_picks": 727
+      },
+      {
+        "map_id": 5000210,
+        "name": "惊魂火车站",
+        "games": 2198,
+        "hunter_win": {
+          "count": 788,
+          "percent": "35.85"
+        },
+        "draw": {
+          "count": 180,
+          "percent": "8.19"
+        },
+        "escape_win": {
+          "count": 1230,
+          "percent": "55.96"
+        },
+        "hunter_picks": 852,
+        "hunter_roles": [
+          {
+            "rank": 1,
+            "hero_id": 8,
+            "name": "礼温（血衣教师）",
+            "picks": 175,
+            "percent": "20.54"
+          },
+          {
+            "rank": 2,
+            "hero_id": 9,
+            "name": "梵蒂娅（影爪）",
+            "picks": 173,
+            "percent": "20.31"
+          },
+          {
+            "rank": 3,
+            "hero_id": 7,
+            "name": "海瑟（丧心护士）",
+            "picks": 101,
+            "percent": "11.85"
+          },
+          {
+            "rank": 4,
+            "hero_id": 12,
+            "name": "沈昭（少盟主）",
+            "picks": 92,
+            "percent": "10.80"
+          },
+          {
+            "rank": 5,
+            "hero_id": 5,
+            "name": "雷蒙德（困兽）",
+            "picks": 73,
+            "percent": "8.57"
+          },
+          {
+            "rank": 6,
+            "hero_id": 11,
+            "name": "贝琳达（画中女郎）",
+            "picks": 64,
+            "percent": "7.51"
+          },
+          {
+            "rank": 7,
+            "hero_id": 4,
+            "name": "艾琳（魔警）",
+            "picks": 59,
+            "percent": "6.92"
+          },
+          {
+            "rank": 8,
+            "hero_id": 10,
+            "name": "桃乐丝（转校生）",
+            "picks": 50,
+            "percent": "5.87"
+          },
+          {
+            "rank": 9,
+            "hero_id": 6,
+            "name": "佩姬（冥蛇）",
+            "picks": 31,
+            "percent": "3.64"
+          },
+          {
+            "rank": 10,
+            "hero_id": 3,
+            "name": "莫比（疯象）",
+            "picks": 21,
+            "percent": "2.46"
+          },
+          {
+            "rank": 11,
+            "hero_id": 2,
+            "name": "阿巴（怨灵小丑）",
+            "picks": 10,
+            "percent": "1.17"
+          },
+          {
+            "rank": 12,
+            "hero_id": 1,
+            "name": "斯黛拉（哑女）",
+            "picks": 3,
+            "percent": "0.35"
+          }
+        ],
+        "players_with_hunter_picks": 201,
+        "games_with_hunter_picks": 666
+      },
+      {
+        "map_id": 5000310,
+        "name": "惊魂码头",
+        "games": 2250,
+        "hunter_win": {
+          "count": 938,
+          "percent": "41.69"
+        },
+        "draw": {
+          "count": 189,
+          "percent": "8.40"
+        },
+        "escape_win": {
+          "count": 1123,
+          "percent": "49.91"
+        },
+        "hunter_picks": 976,
+        "hunter_roles": [
+          {
+            "rank": 1,
+            "hero_id": 8,
+            "name": "礼温（血衣教师）",
+            "picks": 235,
+            "percent": "24.08"
+          },
+          {
+            "rank": 2,
+            "hero_id": 9,
+            "name": "梵蒂娅（影爪）",
+            "picks": 172,
+            "percent": "17.62"
+          },
+          {
+            "rank": 3,
+            "hero_id": 7,
+            "name": "海瑟（丧心护士）",
+            "picks": 143,
+            "percent": "14.65"
+          },
+          {
+            "rank": 4,
+            "hero_id": 5,
+            "name": "雷蒙德（困兽）",
+            "picks": 93,
+            "percent": "9.53"
+          },
+          {
+            "rank": 5,
+            "hero_id": 12,
+            "name": "沈昭（少盟主）",
+            "picks": 80,
+            "percent": "8.20"
+          },
+          {
+            "rank": 6,
+            "hero_id": 4,
+            "name": "艾琳（魔警）",
+            "picks": 71,
+            "percent": "7.27"
+          },
+          {
+            "rank": 7,
+            "hero_id": 10,
+            "name": "桃乐丝（转校生）",
+            "picks": 62,
+            "percent": "6.35"
+          },
+          {
+            "rank": 7,
+            "hero_id": 11,
+            "name": "贝琳达（画中女郎）",
+            "picks": 62,
+            "percent": "6.35"
+          },
+          {
+            "rank": 9,
+            "hero_id": 2,
+            "name": "阿巴（怨灵小丑）",
+            "picks": 27,
+            "percent": "2.77"
+          },
+          {
+            "rank": 10,
+            "hero_id": 6,
+            "name": "佩姬（冥蛇）",
+            "picks": 22,
+            "percent": "2.25"
+          },
+          {
+            "rank": 11,
+            "hero_id": 3,
+            "name": "莫比（疯象）",
+            "picks": 6,
+            "percent": "0.61"
+          },
+          {
+            "rank": 12,
+            "hero_id": 1,
+            "name": "斯黛拉（哑女）",
+            "picks": 3,
+            "percent": "0.31"
+          }
+        ],
+        "players_with_hunter_picks": 197,
+        "games_with_hunter_picks": 761
+      },
+      {
+        "map_id": 5000410,
+        "name": "惊魂不夜楼",
+        "games": 2169,
+        "hunter_win": {
+          "count": 993,
+          "percent": "45.78"
+        },
+        "draw": {
+          "count": 184,
+          "percent": "8.48"
+        },
+        "escape_win": {
+          "count": 992,
+          "percent": "45.74"
+        },
+        "hunter_picks": 852,
+        "hunter_roles": [
+          {
+            "rank": 1,
+            "hero_id": 8,
+            "name": "礼温（血衣教师）",
+            "picks": 211,
+            "percent": "24.77"
+          },
+          {
+            "rank": 2,
+            "hero_id": 9,
+            "name": "梵蒂娅（影爪）",
+            "picks": 150,
+            "percent": "17.61"
+          },
+          {
+            "rank": 3,
+            "hero_id": 7,
+            "name": "海瑟（丧心护士）",
+            "picks": 130,
+            "percent": "15.26"
+          },
+          {
+            "rank": 4,
+            "hero_id": 12,
+            "name": "沈昭（少盟主）",
+            "picks": 71,
+            "percent": "8.33"
+          },
+          {
+            "rank": 5,
+            "hero_id": 5,
+            "name": "雷蒙德（困兽）",
+            "picks": 69,
+            "percent": "8.10"
+          },
+          {
+            "rank": 6,
+            "hero_id": 11,
+            "name": "贝琳达（画中女郎）",
+            "picks": 65,
+            "percent": "7.63"
+          },
+          {
+            "rank": 7,
+            "hero_id": 4,
+            "name": "艾琳（魔警）",
+            "picks": 58,
+            "percent": "6.81"
+          },
+          {
+            "rank": 8,
+            "hero_id": 10,
+            "name": "桃乐丝（转校生）",
+            "picks": 49,
+            "percent": "5.75"
+          },
+          {
+            "rank": 9,
+            "hero_id": 6,
+            "name": "佩姬（冥蛇）",
+            "picks": 31,
+            "percent": "3.64"
+          },
+          {
+            "rank": 10,
+            "hero_id": 2,
+            "name": "阿巴（怨灵小丑）",
+            "picks": 11,
+            "percent": "1.29"
+          },
+          {
+            "rank": 11,
+            "hero_id": 3,
+            "name": "莫比（疯象）",
+            "picks": 6,
+            "percent": "0.70"
+          },
+          {
+            "rank": 12,
+            "hero_id": 1,
+            "name": "斯黛拉（哑女）",
+            "picks": 1,
+            "percent": "0.12"
+          }
+        ],
+        "players_with_hunter_picks": 198,
+        "games_with_hunter_picks": 670
+      }
+    ],
+    "board_hunter_sample": {
+      "board_players": 329,
+      "public_players": 218,
+      "players_with_picks": 209,
+      "games_with_picks": 2824,
+      "picks": 3616,
+      "deduplication_key": [
+        "battle_id",
+        "avatar_id"
+      ]
+    },
+    "game_scope": "按北京时间采集日期选取本周各验收批次，纳入其中所有已核验的完整真人巅峰 2v8。样本来自两榜公开战绩，包括早于本周开局的对局，按对局 ID 跨批去重。",
+    "partial_batch_definition": "对验收标记为缺失部分详情的批次，仅纳入有完整记录且通过核验的有效对局。",
+    "outcome_definition": "追捕胜、平局、逃生胜各自除以同一范围的有效局数。总体按全部有效局计算。",
+    "difference_definition": "胜率差以未取整的原始比例之差计算，最后显示到小数点后两位。",
+    "pick_definition": "逐批核对采集时的追捕榜与同批本人公开战绩，只计本人担任追捕的有效选角。同一玩家同一场跨批只计一次，两个符合条件的玩家同场各计一次。选用占比＝角色在本图的选用次数÷本图所有符合条件的选角次数，同次数并列。",
+    "displayed_hunter_rank_limit": 5,
+    "approved_source": "outputs/weekly_images/2026-11-20/地图胜率五图_4/数据与口径.json",
+    "approved_sha256": "af7345dd0a3b18bfcb6c843b69cd9cb06382821e6214122629359252a12f2966"
+  },
+  "briefing": {
+    "game_updates": {
+      "subtitle": "执笔者·石英剧情预告",
+      "lines": [
+        "11月19日，执笔者·石英剧情预告《闺中字，人间声》公开，角色将于11月27日上线。"
+      ],
+      "source_label": "《蛋仔派对》剧情预告 · 11.19",
+      "news": [
+        {
+          "title": "执笔者石英发布剧情预告《闺中字，人间声》",
+          "content": "剧情预告已于11月19日公开，石英将于11月27日上线。",
+          "source_url": "https://www.9game.cn/dzpd/12212625.html",
+          "source_name": "九游《蛋仔派对》游戏新闻（GM）",
+          "official_post": "https://www.taptap.cn/moment/872435207335055194",
+          "published_at": "2026-11-19T12:43:29+08:00",
+          "effective_at": "2026-11-27",
+          "verification_status": "verified",
+          "source_excerpt": "11月27日（周五），“逃出惊魂夜”全新追捕者-执笔者石英即将上线。",
+          "provenance_file": "capture/analysis/20261120_123210/石英剧情预告来源.json",
+          "source_sha256": "020ddb38ec5e08691f9a73c31ebda39917fb4d8465e74d620572bdf53d521ee2"
+        }
+      ],
+      "headline": "执笔者·石英",
+      "release_date_label": "11.27",
+      "release_status_label": "上线",
+      "detail": "剧情预告《闺中字，人间声》",
+      "visual": {
+        "file": "素材/周报简报/shiying_brush_square.png",
+        "sha256": "c61acf78b92d7a9a5bee5becda45766973bd0e9db17318949d410a7f182d2525",
+        "crop": [
+          36,
+          49,
+          326,
+          339
+        ],
+        "shape": "circle",
+        "caption": "石英早期官方预告画面",
+        "provenance_file": "capture/analysis/20261114_103812/briefing_assets/shiying_official_assets.source.json",
+        "source_sha256": "e95fc214a9b513bcc461d8852d8aabc9c09c4dd021bb673e7273c29eaa612a04"
+      }
+    },
+    "personal": {
+      "lines": [
+        "本期新增四张地图胜率",
+        "每图列出榜前追捕选角前五"
+      ],
+      "visual": {
+        "file": "素材/周报简报/weekly_journal_v1.png",
+        "sha256": "22e9e2172dc536bac1edd687cd1444339b3931ad2e89c9b9b38ca938707a311d"
+      }
+    },
+    "data_changes": {
+      "subtitle": "11.16 → 11.20 采集快照对比",
+      "lines": [
+        "有效对局 3,044 → 3,066 场",
+        "追捕 · 礼温 +1.00个百分点",
+        "逃生 · 克莱蕾 +0.36个百分点"
+      ],
+      "source_label": "分别采用两批有效样本，展示各阵营出场率变动最大的角色。"
+    },
+    "data_comparison": {
+      "baseline_run_id": "20261116_144035",
+      "current_run_id": "20261120_123210",
+      "baseline_matches": 3044,
+      "current_matches": 3066,
+      "rate_change_definition": "本次单批图示出场率减最早单批图示出场率，单位为百分点，保留两位小数。",
+      "changes": [
+        {
+          "camp": "hunter",
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "previous_picks": 1884,
+          "current_picks": 1959,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "30.95",
+          "current_rate_percent": "31.95",
+          "change_pp": "1.00",
+          "previous_rank": 1,
+          "current_rank": 1
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 4,
+          "name": "艾琳（魔警）",
+          "previous_picks": 265,
+          "current_picks": 327,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "4.35",
+          "current_rate_percent": "5.33",
+          "change_pp": "0.98",
+          "previous_rank": 6,
+          "current_rank": 5
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 10,
+          "name": "桃乐丝（转校生）",
+          "previous_picks": 459,
+          "current_picks": 403,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "7.54",
+          "current_rate_percent": "6.57",
+          "change_pp": "-0.97",
+          "previous_rank": 4,
+          "current_rank": 4
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "previous_picks": 896,
+          "current_picks": 855,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "14.72",
+          "current_rate_percent": "13.94",
+          "change_pp": "-0.78",
+          "previous_rank": 3,
+          "current_rank": 3
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 6,
+          "name": "佩姬（冥蛇）",
+          "previous_picks": 203,
+          "current_picks": 169,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "3.33",
+          "current_rate_percent": "2.76",
+          "change_pp": "-0.57",
+          "previous_rank": 9,
+          "current_rank": 9
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 2,
+          "name": "阿巴（怨灵小丑）",
+          "previous_picks": 65,
+          "current_picks": 85,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "1.07",
+          "current_rate_percent": "1.39",
+          "change_pp": "0.32",
+          "previous_rank": 11,
+          "current_rank": 10
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 12,
+          "name": "沈昭（少盟主）",
+          "previous_picks": 255,
+          "current_picks": 270,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "4.19",
+          "current_rate_percent": "4.40",
+          "change_pp": "0.21",
+          "previous_rank": 7,
+          "current_rank": 7
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 3,
+          "name": "莫比（疯象）",
+          "previous_picks": 82,
+          "current_picks": 71,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "1.35",
+          "current_rate_percent": "1.16",
+          "change_pp": "-0.19",
+          "previous_rank": 10,
+          "current_rank": 11
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 5,
+          "name": "雷蒙德（困兽）",
+          "previous_picks": 237,
+          "current_picks": 249,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "3.89",
+          "current_rate_percent": "4.06",
+          "change_pp": "0.17",
+          "previous_rank": 8,
+          "current_rank": 8
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "previous_picks": 1424,
+          "current_picks": 1424,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "23.39",
+          "current_rate_percent": "23.22",
+          "change_pp": "-0.17",
+          "previous_rank": 2,
+          "current_rank": 2
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 11,
+          "name": "贝琳达（画中女郎）",
+          "previous_picks": 281,
+          "current_picks": 280,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "4.62",
+          "current_rate_percent": "4.57",
+          "change_pp": "-0.05",
+          "previous_rank": 5,
+          "current_rank": 6
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 1,
+          "name": "斯黛拉（哑女）",
+          "previous_picks": 37,
+          "current_picks": 40,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "0.61",
+          "current_rate_percent": "0.65",
+          "change_pp": "0.04",
+          "previous_rank": 12,
+          "current_rank": 12
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 7,
+          "name": "克莱蕾（魔术师）",
+          "previous_picks": 1181,
+          "current_picks": 1278,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "4.85",
+          "current_rate_percent": "5.21",
+          "change_pp": "0.36",
+          "previous_rank": 7,
+          "current_rank": 7
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 19,
+          "name": "赫拉（炼金师）",
+          "previous_picks": 54,
+          "current_picks": 119,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.22",
+          "current_rate_percent": "0.49",
+          "change_pp": "0.27",
+          "previous_rank": 15,
+          "current_rank": 13
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 5,
+          "name": "卢修斯（矿工）",
+          "previous_picks": 5548,
+          "current_picks": 5523,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "22.78",
+          "current_rate_percent": "22.52",
+          "change_pp": "-0.26",
+          "previous_rank": 1,
+          "current_rank": 1
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 10,
+          "name": "苏（爆破师）",
+          "previous_picks": 450,
+          "current_picks": 418,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "1.85",
+          "current_rate_percent": "1.70",
+          "change_pp": "-0.15",
+          "previous_rank": 10,
+          "current_rank": 10
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 3,
+          "name": "莉莉丝（舞女）",
+          "previous_picks": 457,
+          "current_picks": 494,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "1.88",
+          "current_rate_percent": "2.01",
+          "change_pp": "0.13",
+          "previous_rank": 9,
+          "current_rank": 9
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 9,
+          "name": "亨特（猎人）",
+          "previous_picks": 49,
+          "current_picks": 33,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.20",
+          "current_rate_percent": "0.13",
+          "change_pp": "-0.07",
+          "previous_rank": 17,
+          "current_rank": 17
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 16,
+          "name": "歌萝佩（船长）",
+          "previous_picks": 2904,
+          "current_picks": 2908,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "11.93",
+          "current_rate_percent": "11.86",
+          "change_pp": "-0.07",
+          "previous_rank": 6,
+          "current_rank": 6
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 18,
+          "name": "蓝慈（主教）",
+          "previous_picks": 89,
+          "current_picks": 74,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.37",
+          "current_rate_percent": "0.30",
+          "change_pp": "-0.07",
+          "previous_rank": 13,
+          "current_rank": 15
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 11,
+          "name": "米隆（报童）",
+          "previous_picks": 3034,
+          "current_picks": 3042,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "12.46",
+          "current_rate_percent": "12.40",
+          "change_pp": "-0.06",
+          "previous_rank": 3,
+          "current_rank": 3
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 13,
+          "name": "劳埃德（管家）",
+          "previous_picks": 131,
+          "current_picks": 146,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.54",
+          "current_rate_percent": "0.60",
+          "change_pp": "0.06",
+          "previous_rank": 12,
+          "current_rank": 12
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 14,
+          "name": "伊万德（科学家）",
+          "previous_picks": 33,
+          "current_picks": 20,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.14",
+          "current_rate_percent": "0.08",
+          "change_pp": "-0.06",
+          "previous_rank": 18,
+          "current_rank": 19
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 17,
+          "name": "曦（灵媒）",
+          "previous_picks": 3004,
+          "current_picks": 3015,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "12.34",
+          "current_rate_percent": "12.29",
+          "change_pp": "-0.05",
+          "previous_rank": 4,
+          "current_rank": 4
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 2,
+          "name": "美狄亚（驯兽师）",
+          "previous_picks": 8,
+          "current_picks": 17,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.03",
+          "current_rate_percent": "0.07",
+          "change_pp": "0.04",
+          "previous_rank": 22,
+          "current_rank": 22
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 15,
+          "name": "瓦格纳（黑拳）",
+          "previous_picks": 985,
+          "current_picks": 981,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "4.04",
+          "current_rate_percent": "4.00",
+          "change_pp": "-0.04",
+          "previous_rank": 8,
+          "current_rank": 8
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 4,
+          "name": "托兰（士兵）",
+          "previous_picks": 50,
+          "current_picks": 59,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.21",
+          "current_rate_percent": "0.24",
+          "change_pp": "0.03",
+          "previous_rank": 16,
+          "current_rank": 16
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 23,
+          "name": "小阿娇（歌女）",
+          "previous_picks": 199,
+          "current_picks": 193,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.82",
+          "current_rate_percent": "0.79",
+          "change_pp": "-0.03",
+          "previous_rank": 11,
+          "current_rank": 11
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 20,
+          "name": "比努斯（行刑官）",
+          "previous_picks": 3040,
+          "current_picks": 3055,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "12.48",
+          "current_rate_percent": "12.46",
+          "change_pp": "-0.02",
+          "previous_rank": 2,
+          "current_rank": 2
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 22,
+          "name": "伊拉拉（学生会长）",
+          "previous_picks": 24,
+          "current_picks": 20,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.10",
+          "current_rate_percent": "0.08",
+          "change_pp": "-0.02",
+          "previous_rank": 19,
+          "current_rank": 19
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 6,
+          "name": "桑吉斯（医生）",
+          "previous_picks": 2983,
+          "current_picks": 3003,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "12.25",
+          "current_rate_percent": "12.24",
+          "change_pp": "-0.01",
+          "previous_rank": 5,
+          "current_rank": 5
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 8,
+          "name": "多萝西娅（贵族）",
+          "previous_picks": 18,
+          "current_picks": 20,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.07",
+          "current_rate_percent": "0.08",
+          "change_pp": "0.01",
+          "previous_rank": 21,
+          "current_rank": 19
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 24,
+          "name": "陈横（车夫）",
+          "previous_picks": 87,
+          "current_picks": 86,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.36",
+          "current_rate_percent": "0.35",
+          "change_pp": "-0.01",
+          "previous_rank": 14,
+          "current_rank": 14
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 12,
+          "name": "伊文（水鬼）",
+          "previous_picks": 24,
+          "current_picks": 24,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "0.10",
+          "current_rate_percent": "0.10",
+          "change_pp": "0.00",
+          "previous_rank": 19,
+          "current_rank": 18
+        }
+      ],
+      "selected_changes": [
+        {
+          "camp": "hunter",
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "previous_picks": 1884,
+          "current_picks": 1959,
+          "previous_denominator": 6088,
+          "current_denominator": 6132,
+          "previous_rate_percent": "30.95",
+          "current_rate_percent": "31.95",
+          "change_pp": "1.00",
+          "previous_rank": 1,
+          "current_rank": 1
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 7,
+          "name": "克莱蕾（魔术师）",
+          "previous_picks": 1181,
+          "current_picks": 1278,
+          "previous_denominator": 24352,
+          "current_denominator": 24528,
+          "previous_rate_percent": "4.85",
+          "current_rate_percent": "5.21",
+          "change_pp": "0.36",
+          "previous_rank": 7,
+          "current_rank": 7
+        }
+      ]
+    }
+  },
+  "supplemental_statistics": {
+    "metric_semantics_version": "full-response-per-pick-v3",
+    "match_count": 8817,
+    "minimum_observed_picks": 100,
+    "full_field_matches": 8817,
+    "basic_only_matches": 0,
+    "full_field_coverage_percent": "100.00",
+    "archive_provenance": [
+      {
+        "file": "capture/analysis/20261116_144035/rank_battles_full.jsonl",
+        "sha256": "2d88ec395e03fac4d9a5038c50459fb82943878b7dc0ab6b2699567b0d2e5837",
+        "indexed_matches": 4750,
+        "retained_lines": 4750
+      },
+      {
+        "file": "capture/analysis/20261117_155012/rank_battles_full.jsonl",
+        "sha256": "b21e618af53be01a4b101f50fd65e961ba11793d0d89d5ba685583bf4e07b8c4",
+        "indexed_matches": 4767,
+        "retained_lines": 4767
+      },
+      {
+        "file": "capture/analysis/20261118_162047/rank_battles_full.jsonl",
+        "sha256": "81e9c78f7f23bc2ecd0730e9e55c364f267f7a761e8acd02568e8caff9dde0f3",
+        "indexed_matches": 4621,
+        "retained_lines": 4621
+      },
+      {
+        "file": "capture/analysis/20261120_123210/rank_battles_full.jsonl",
+        "sha256": "65ae10b31c13071459e3f6cdfad0e1483cfe57951f46308737167f024a03363b",
+        "indexed_matches": 4710,
+        "retained_lines": 4710
+      }
+    ],
+    "hunter_pairs": {
+      "sample_matches": 8817,
+      "pairs": [
+        {
+          "rank": 1,
+          "hero_ids": [
+            8,
+            9
+          ],
+          "names": [
+            "礼温（血衣教师）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 2205,
+          "match_rate_percent": "25.01"
+        },
+        {
+          "rank": 2,
+          "hero_ids": [
+            7,
+            8
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 1000,
+          "match_rate_percent": "11.34"
+        },
+        {
+          "rank": 3,
+          "hero_ids": [
+            7,
+            9
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 830,
+          "match_rate_percent": "9.41"
+        },
+        {
+          "rank": 4,
+          "hero_ids": [
+            8,
+            10
+          ],
+          "names": [
+            "礼温（血衣教师）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 571,
+          "match_rate_percent": "6.48"
+        },
+        {
+          "rank": 5,
+          "hero_ids": [
+            8,
+            11
+          ],
+          "names": [
+            "礼温（血衣教师）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 356,
+          "match_rate_percent": "4.04"
+        },
+        {
+          "rank": 6,
+          "hero_ids": [
+            5,
+            8
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 353,
+          "match_rate_percent": "4.00"
+        },
+        {
+          "rank": 7,
+          "hero_ids": [
+            4,
+            8
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 333,
+          "match_rate_percent": "3.78"
+        },
+        {
+          "rank": 8,
+          "hero_ids": [
+            9,
+            10
+          ],
+          "names": [
+            "梵蒂娅（影爪）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 295,
+          "match_rate_percent": "3.35"
+        },
+        {
+          "rank": 9,
+          "hero_ids": [
+            8,
+            12
+          ],
+          "names": [
+            "礼温（血衣教师）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 291,
+          "match_rate_percent": "3.30"
+        },
+        {
+          "rank": 10,
+          "hero_ids": [
+            6,
+            8
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 229,
+          "match_rate_percent": "2.60"
+        },
+        {
+          "rank": 11,
+          "hero_ids": [
+            4,
+            9
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 192,
+          "match_rate_percent": "2.18"
+        },
+        {
+          "rank": 12,
+          "hero_ids": [
+            9,
+            11
+          ],
+          "names": [
+            "梵蒂娅（影爪）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 172,
+          "match_rate_percent": "1.95"
+        },
+        {
+          "rank": 13,
+          "hero_ids": [
+            7,
+            10
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 156,
+          "match_rate_percent": "1.77"
+        },
+        {
+          "rank": 14,
+          "hero_ids": [
+            9,
+            12
+          ],
+          "names": [
+            "梵蒂娅（影爪）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 141,
+          "match_rate_percent": "1.60"
+        },
+        {
+          "rank": 15,
+          "hero_ids": [
+            5,
+            9
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 127,
+          "match_rate_percent": "1.44"
+        },
+        {
+          "rank": 16,
+          "hero_ids": [
+            4,
+            7
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 104,
+          "match_rate_percent": "1.18"
+        },
+        {
+          "rank": 16,
+          "hero_ids": [
+            6,
+            7
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 104,
+          "match_rate_percent": "1.18"
+        },
+        {
+          "rank": 18,
+          "hero_ids": [
+            6,
+            9
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 103,
+          "match_rate_percent": "1.17"
+        },
+        {
+          "rank": 19,
+          "hero_ids": [
+            7,
+            12
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 101,
+          "match_rate_percent": "1.15"
+        },
+        {
+          "rank": 20,
+          "hero_ids": [
+            3,
+            8
+          ],
+          "names": [
+            "莫比（疯象）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 90,
+          "match_rate_percent": "1.02"
+        },
+        {
+          "rank": 21,
+          "hero_ids": [
+            2,
+            8
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 80,
+          "match_rate_percent": "0.91"
+        },
+        {
+          "rank": 22,
+          "hero_ids": [
+            5,
+            7
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 73,
+          "match_rate_percent": "0.83"
+        },
+        {
+          "rank": 22,
+          "hero_ids": [
+            7,
+            11
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 73,
+          "match_rate_percent": "0.83"
+        },
+        {
+          "rank": 24,
+          "hero_ids": [
+            4,
+            11
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 70,
+          "match_rate_percent": "0.79"
+        },
+        {
+          "rank": 25,
+          "hero_ids": [
+            11,
+            12
+          ],
+          "names": [
+            "贝琳达（画中女郎）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 67,
+          "match_rate_percent": "0.76"
+        },
+        {
+          "rank": 26,
+          "hero_ids": [
+            10,
+            11
+          ],
+          "names": [
+            "桃乐丝（转校生）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 47,
+          "match_rate_percent": "0.53"
+        },
+        {
+          "rank": 27,
+          "hero_ids": [
+            4,
+            10
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 42,
+          "match_rate_percent": "0.48"
+        },
+        {
+          "rank": 28,
+          "hero_ids": [
+            2,
+            9
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 40,
+          "match_rate_percent": "0.45"
+        },
+        {
+          "rank": 28,
+          "hero_ids": [
+            3,
+            9
+          ],
+          "names": [
+            "莫比（疯象）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 40,
+          "match_rate_percent": "0.45"
+        },
+        {
+          "rank": 28,
+          "hero_ids": [
+            10,
+            12
+          ],
+          "names": [
+            "桃乐丝（转校生）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 40,
+          "match_rate_percent": "0.45"
+        },
+        {
+          "rank": 31,
+          "hero_ids": [
+            4,
+            5
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "雷蒙德（困兽）"
+          ],
+          "matches": 38,
+          "match_rate_percent": "0.43"
+        },
+        {
+          "rank": 32,
+          "hero_ids": [
+            2,
+            7
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 34,
+          "match_rate_percent": "0.39"
+        },
+        {
+          "rank": 32,
+          "hero_ids": [
+            4,
+            12
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 34,
+          "match_rate_percent": "0.39"
+        },
+        {
+          "rank": 34,
+          "hero_ids": [
+            5,
+            12
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 33,
+          "match_rate_percent": "0.37"
+        },
+        {
+          "rank": 35,
+          "hero_ids": [
+            5,
+            10
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 29,
+          "match_rate_percent": "0.33"
+        },
+        {
+          "rank": 36,
+          "hero_ids": [
+            5,
+            11
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 27,
+          "match_rate_percent": "0.31"
+        },
+        {
+          "rank": 37,
+          "hero_ids": [
+            6,
+            12
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 26,
+          "match_rate_percent": "0.29"
+        },
+        {
+          "rank": 38,
+          "hero_ids": [
+            1,
+            7
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 23,
+          "match_rate_percent": "0.26"
+        },
+        {
+          "rank": 39,
+          "hero_ids": [
+            3,
+            7
+          ],
+          "names": [
+            "莫比（疯象）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 20,
+          "match_rate_percent": "0.23"
+        },
+        {
+          "rank": 40,
+          "hero_ids": [
+            1,
+            8
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 19,
+          "match_rate_percent": "0.22"
+        },
+        {
+          "rank": 41,
+          "hero_ids": [
+            4,
+            6
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "佩姬（冥蛇）"
+          ],
+          "matches": 18,
+          "match_rate_percent": "0.20"
+        },
+        {
+          "rank": 41,
+          "hero_ids": [
+            6,
+            10
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 18,
+          "match_rate_percent": "0.20"
+        },
+        {
+          "rank": 43,
+          "hero_ids": [
+            1,
+            2
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "阿巴（怨灵小丑）"
+          ],
+          "matches": 15,
+          "match_rate_percent": "0.17"
+        },
+        {
+          "rank": 44,
+          "hero_ids": [
+            1,
+            4
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "艾琳（魔警）"
+          ],
+          "matches": 13,
+          "match_rate_percent": "0.15"
+        },
+        {
+          "rank": 44,
+          "hero_ids": [
+            2,
+            3
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "莫比（疯象）"
+          ],
+          "matches": 13,
+          "match_rate_percent": "0.15"
+        },
+        {
+          "rank": 46,
+          "hero_ids": [
+            1,
+            9
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 12,
+          "match_rate_percent": "0.14"
+        },
+        {
+          "rank": 46,
+          "hero_ids": [
+            3,
+            6
+          ],
+          "names": [
+            "莫比（疯象）",
+            "佩姬（冥蛇）"
+          ],
+          "matches": 12,
+          "match_rate_percent": "0.14"
+        },
+        {
+          "rank": 48,
+          "hero_ids": [
+            3,
+            11
+          ],
+          "names": [
+            "莫比（疯象）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 11,
+          "match_rate_percent": "0.12"
+        },
+        {
+          "rank": 49,
+          "hero_ids": [
+            3,
+            10
+          ],
+          "names": [
+            "莫比（疯象）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 10,
+          "match_rate_percent": "0.11"
+        },
+        {
+          "rank": 49,
+          "hero_ids": [
+            5,
+            6
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "佩姬（冥蛇）"
+          ],
+          "matches": 10,
+          "match_rate_percent": "0.11"
+        },
+        {
+          "rank": 49,
+          "hero_ids": [
+            6,
+            11
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 10,
+          "match_rate_percent": "0.11"
+        },
+        {
+          "rank": 52,
+          "hero_ids": [
+            2,
+            11
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 9,
+          "match_rate_percent": "0.10"
+        },
+        {
+          "rank": 52,
+          "hero_ids": [
+            3,
+            4
+          ],
+          "names": [
+            "莫比（疯象）",
+            "艾琳（魔警）"
+          ],
+          "matches": 9,
+          "match_rate_percent": "0.10"
+        },
+        {
+          "rank": 54,
+          "hero_ids": [
+            2,
+            12
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 7,
+          "match_rate_percent": "0.08"
+        },
+        {
+          "rank": 54,
+          "hero_ids": [
+            3,
+            12
+          ],
+          "names": [
+            "莫比（疯象）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 7,
+          "match_rate_percent": "0.08"
+        },
+        {
+          "rank": 56,
+          "hero_ids": [
+            2,
+            4
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "艾琳（魔警）"
+          ],
+          "matches": 5,
+          "match_rate_percent": "0.06"
+        },
+        {
+          "rank": 56,
+          "hero_ids": [
+            2,
+            5
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "雷蒙德（困兽）"
+          ],
+          "matches": 5,
+          "match_rate_percent": "0.06"
+        },
+        {
+          "rank": 56,
+          "hero_ids": [
+            3,
+            5
+          ],
+          "names": [
+            "莫比（疯象）",
+            "雷蒙德（困兽）"
+          ],
+          "matches": 5,
+          "match_rate_percent": "0.06"
+        },
+        {
+          "rank": 59,
+          "hero_ids": [
+            2,
+            6
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "佩姬（冥蛇）"
+          ],
+          "matches": 4,
+          "match_rate_percent": "0.05"
+        },
+        {
+          "rank": 59,
+          "hero_ids": [
+            2,
+            10
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 4,
+          "match_rate_percent": "0.05"
+        },
+        {
+          "rank": 61,
+          "hero_ids": [
+            1,
+            3
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "莫比（疯象）"
+          ],
+          "matches": 3,
+          "match_rate_percent": "0.03"
+        },
+        {
+          "rank": 61,
+          "hero_ids": [
+            1,
+            10
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 3,
+          "match_rate_percent": "0.03"
+        },
+        {
+          "rank": 61,
+          "hero_ids": [
+            1,
+            12
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 3,
+          "match_rate_percent": "0.03"
+        },
+        {
+          "rank": 64,
+          "hero_ids": [
+            1,
+            6
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "佩姬（冥蛇）"
+          ],
+          "matches": 2,
+          "match_rate_percent": "0.02"
+        },
+        {
+          "rank": 65,
+          "hero_ids": [
+            1,
+            11
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 1,
+          "match_rate_percent": "0.01"
+        }
+      ],
+      "top_three": [
+        {
+          "rank": 1,
+          "hero_ids": [
+            8,
+            9
+          ],
+          "names": [
+            "礼温（血衣教师）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 2205,
+          "match_rate_percent": "25.01"
+        },
+        {
+          "rank": 2,
+          "hero_ids": [
+            7,
+            8
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 1000,
+          "match_rate_percent": "11.34"
+        },
+        {
+          "rank": 3,
+          "hero_ids": [
+            7,
+            9
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 830,
+          "match_rate_percent": "9.41"
+        }
+      ]
+    },
+    "hunter_metrics": {
+      "scope": "historical_board_players_own_camp",
+      "sample_picks": 3616,
+      "full_field_picks": 3616,
+      "metrics": {
+        "hit": {
+          "label": "场均命中",
+          "source_field": "hit_count",
+          "unit": "次/人次",
+          "unit_confirmed": true,
+          "unit_note": "使用hit_count专用计数；不以hit_records条数、命中评分或伤害替代。不同角色的事件列表与计数可能不同，沿用游戏原始计数规则。",
+          "definition": "hit_count原始计数合计 / 有返回数值的该追捕角色出场人次。",
+          "sample_picks": 3616,
+          "observed_picks": 3616,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 8,
+              "name": "礼温（血衣教师）",
+              "sample_picks": 891,
+              "observed_picks": 891,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 27519,
+              "average": "30.89",
+              "rank": 1
+            },
+            {
+              "hero_id": 4,
+              "name": "艾琳（魔警）",
+              "sample_picks": 258,
+              "observed_picks": 258,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 7326,
+              "average": "28.40",
+              "rank": 2
+            },
+            {
+              "hero_id": 5,
+              "name": "雷蒙德（困兽）",
+              "sample_picks": 293,
+              "observed_picks": 293,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 7704,
+              "average": "26.29",
+              "rank": 3
+            },
+            {
+              "hero_id": 7,
+              "name": "海瑟（丧心护士）",
+              "sample_picks": 501,
+              "observed_picks": 501,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 12957,
+              "average": "25.86",
+              "rank": 4
+            },
+            {
+              "hero_id": 9,
+              "name": "梵蒂娅（影爪）",
+              "sample_picks": 647,
+              "observed_picks": 647,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 16317,
+              "average": "25.22",
+              "rank": 5
+            },
+            {
+              "hero_id": 10,
+              "name": "桃乐丝（转校生）",
+              "sample_picks": 213,
+              "observed_picks": 213,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 5231,
+              "average": "24.56",
+              "rank": 6
+            },
+            {
+              "hero_id": 11,
+              "name": "贝琳达（画中女郎）",
+              "sample_picks": 253,
+              "observed_picks": 253,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 6068,
+              "average": "23.98",
+              "rank": 7
+            },
+            {
+              "hero_id": 6,
+              "name": "佩姬（冥蛇）",
+              "sample_picks": 122,
+              "observed_picks": 122,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2900,
+              "average": "23.77",
+              "rank": 8
+            },
+            {
+              "hero_id": 12,
+              "name": "沈昭（少盟主）",
+              "sample_picks": 326,
+              "observed_picks": 326,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 7426,
+              "average": "22.78",
+              "rank": 9
+            },
+            {
+              "hero_id": 1,
+              "name": "斯黛拉（哑女）",
+              "sample_picks": 7,
+              "observed_picks": 7,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 157,
+              "average": "22.43",
+              "rank": null
+            },
+            {
+              "hero_id": 2,
+              "name": "阿巴（怨灵小丑）",
+              "sample_picks": 64,
+              "observed_picks": 64,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2230,
+              "average": "34.84",
+              "rank": null
+            },
+            {
+              "hero_id": 3,
+              "name": "莫比（疯象）",
+              "sample_picks": 41,
+              "observed_picks": 41,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1233,
+              "average": "30.07",
+              "rank": null
+            }
+          ],
+          "leader": {
+            "hero_id": 8,
+            "name": "礼温（血衣教师）",
+            "sample_picks": 891,
+            "observed_picks": 891,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 27519,
+            "average": "30.89",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 8,
+              "name": "礼温（血衣教师）",
+              "sample_picks": 891,
+              "observed_picks": 891,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 27519,
+              "average": "30.89",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "每个角色该项至少有 100 人次有效记录才参评。按未取整的均值降序，同均值并列，后续名次跳位。",
+          "total": 97068,
+          "average": "26.84"
+        },
+        "knockdown": {
+          "label": "场均击倒",
+          "source_field": "knockdown_count",
+          "unit": "次/人次",
+          "unit_confirmed": true,
+          "unit_note": "使用knockdown_count专用总击倒计数；不使用knock_down_when_*条件计数、击倒评分或事件时间；同一逃生者重复被击倒可多次计入，不是击倒人数。",
+          "definition": "knockdown_count原始计数合计 / 有返回数值的该追捕角色出场人次。",
+          "sample_picks": 3616,
+          "observed_picks": 3616,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 4,
+              "name": "艾琳（魔警）",
+              "sample_picks": 258,
+              "observed_picks": 258,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2648,
+              "average": "10.26",
+              "rank": 1
+            },
+            {
+              "hero_id": 8,
+              "name": "礼温（血衣教师）",
+              "sample_picks": 891,
+              "observed_picks": 891,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 8814,
+              "average": "9.89",
+              "rank": 2
+            },
+            {
+              "hero_id": 5,
+              "name": "雷蒙德（困兽）",
+              "sample_picks": 293,
+              "observed_picks": 293,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2838,
+              "average": "9.69",
+              "rank": 3
+            },
+            {
+              "hero_id": 7,
+              "name": "海瑟（丧心护士）",
+              "sample_picks": 501,
+              "observed_picks": 501,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 4827,
+              "average": "9.63",
+              "rank": 4
+            },
+            {
+              "hero_id": 11,
+              "name": "贝琳达（画中女郎）",
+              "sample_picks": 253,
+              "observed_picks": 253,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2406,
+              "average": "9.51",
+              "rank": 5
+            },
+            {
+              "hero_id": 9,
+              "name": "梵蒂娅（影爪）",
+              "sample_picks": 647,
+              "observed_picks": 647,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 5981,
+              "average": "9.24",
+              "rank": 6
+            },
+            {
+              "hero_id": 12,
+              "name": "沈昭（少盟主）",
+              "sample_picks": 326,
+              "observed_picks": 326,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2789,
+              "average": "8.56",
+              "rank": 7
+            },
+            {
+              "hero_id": 6,
+              "name": "佩姬（冥蛇）",
+              "sample_picks": 122,
+              "observed_picks": 122,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1020,
+              "average": "8.36",
+              "rank": 8
+            },
+            {
+              "hero_id": 10,
+              "name": "桃乐丝（转校生）",
+              "sample_picks": 213,
+              "observed_picks": 213,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1760,
+              "average": "8.26",
+              "rank": 9
+            },
+            {
+              "hero_id": 1,
+              "name": "斯黛拉（哑女）",
+              "sample_picks": 7,
+              "observed_picks": 7,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 68,
+              "average": "9.71",
+              "rank": null
+            },
+            {
+              "hero_id": 2,
+              "name": "阿巴（怨灵小丑）",
+              "sample_picks": 64,
+              "observed_picks": 64,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 749,
+              "average": "11.70",
+              "rank": null
+            },
+            {
+              "hero_id": 3,
+              "name": "莫比（疯象）",
+              "sample_picks": 41,
+              "observed_picks": 41,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 369,
+              "average": "9.00",
+              "rank": null
+            }
+          ],
+          "leader": {
+            "hero_id": 4,
+            "name": "艾琳（魔警）",
+            "sample_picks": 258,
+            "observed_picks": 258,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 2648,
+            "average": "10.26",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 4,
+              "name": "艾琳（魔警）",
+              "sample_picks": 258,
+              "observed_picks": 258,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2648,
+              "average": "10.26",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "每个角色该项至少有 100 人次有效记录才参评。按未取整的均值降序，同均值并列，后续名次跳位。",
+          "total": 34269,
+          "average": "9.48"
+        }
+      }
+    },
+    "survivor_metrics": {
+      "scope": "historical_board_players_own_camp",
+      "sample_picks": 7533,
+      "full_field_picks": 7533,
+      "metrics": {
+        "charge": {
+          "label": "场均充能进度",
+          "source_field": "decryption_progress",
+          "unit": "进度点/人次",
+          "unit_confirmed": true,
+          "unit_note": "原始进度值；不将100点解释为一台装置或补成百分比。",
+          "definition": "decryption_progress原始值合计 / 有返回数值的该角色出场人次。",
+          "sample_picks": 7533,
+          "observed_picks": 7533,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 5,
+              "name": "卢修斯（矿工）",
+              "sample_picks": 879,
+              "observed_picks": 879,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 165700,
+              "average": "188.51",
+              "rank": 1
+            },
+            {
+              "hero_id": 7,
+              "name": "克莱蕾（魔术师）",
+              "sample_picks": 406,
+              "observed_picks": 406,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 61249,
+              "average": "150.86",
+              "rank": 2
+            },
+            {
+              "hero_id": 11,
+              "name": "米隆（报童）",
+              "sample_picks": 1173,
+              "observed_picks": 1173,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 173677,
+              "average": "148.06",
+              "rank": 3
+            },
+            {
+              "hero_id": 15,
+              "name": "瓦格纳（黑拳）",
+              "sample_picks": 344,
+              "observed_picks": 344,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 40411,
+              "average": "117.47",
+              "rank": 4
+            },
+            {
+              "hero_id": 17,
+              "name": "曦（灵媒）",
+              "sample_picks": 948,
+              "observed_picks": 948,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 85173,
+              "average": "89.84",
+              "rank": 5
+            },
+            {
+              "hero_id": 6,
+              "name": "桑吉斯（医生）",
+              "sample_picks": 502,
+              "observed_picks": 502,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 35256,
+              "average": "70.23",
+              "rank": 6
+            },
+            {
+              "hero_id": 16,
+              "name": "歌萝佩（船长）",
+              "sample_picks": 1103,
+              "observed_picks": 1103,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 29943,
+              "average": "27.15",
+              "rank": 7
+            },
+            {
+              "hero_id": 20,
+              "name": "比努斯（行刑官）",
+              "sample_picks": 2014,
+              "observed_picks": 2014,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 38211,
+              "average": "18.97",
+              "rank": 8
+            },
+            {
+              "hero_id": 2,
+              "name": "美狄亚（驯兽师）",
+              "sample_picks": 2,
+              "observed_picks": 2,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 72,
+              "average": "36.00",
+              "rank": null
+            },
+            {
+              "hero_id": 3,
+              "name": "莉莉丝（舞女）",
+              "sample_picks": 30,
+              "observed_picks": 30,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 5043,
+              "average": "168.10",
+              "rank": null
+            },
+            {
+              "hero_id": 4,
+              "name": "托兰（士兵）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 26,
+              "average": "26.00",
+              "rank": null
+            },
+            {
+              "hero_id": 9,
+              "name": "亨特（猎人）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 105,
+              "average": "105.00",
+              "rank": null
+            },
+            {
+              "hero_id": 10,
+              "name": "苏（爆破师）",
+              "sample_picks": 60,
+              "observed_picks": 60,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 6032,
+              "average": "100.53",
+              "rank": null
+            },
+            {
+              "hero_id": 12,
+              "name": "伊文（水鬼）",
+              "sample_picks": 2,
+              "observed_picks": 2,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 274,
+              "average": "137.00",
+              "rank": null
+            },
+            {
+              "hero_id": 13,
+              "name": "劳埃德（管家）",
+              "sample_picks": 10,
+              "observed_picks": 10,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 516,
+              "average": "51.60",
+              "rank": null
+            },
+            {
+              "hero_id": 18,
+              "name": "蓝慈（主教）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 4353,
+              "average": "111.62",
+              "rank": null
+            },
+            {
+              "hero_id": 19,
+              "name": "赫拉（炼金师）",
+              "sample_picks": 7,
+              "observed_picks": 7,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1889,
+              "average": "269.86",
+              "rank": null
+            },
+            {
+              "hero_id": 22,
+              "name": "伊拉拉（学生会长）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 102,
+              "average": "102.00",
+              "rank": null
+            },
+            {
+              "hero_id": 23,
+              "name": "小阿娇（歌女）",
+              "sample_picks": 3,
+              "observed_picks": 3,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 152,
+              "average": "50.67",
+              "rank": null
+            },
+            {
+              "hero_id": 24,
+              "name": "陈横（车夫）",
+              "sample_picks": 8,
+              "observed_picks": 8,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 345,
+              "average": "43.13",
+              "rank": null
+            }
+          ],
+          "leader": {
+            "hero_id": 5,
+            "name": "卢修斯（矿工）",
+            "sample_picks": 879,
+            "observed_picks": 879,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 165700,
+            "average": "188.51",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 5,
+              "name": "卢修斯（矿工）",
+              "sample_picks": 879,
+              "observed_picks": 879,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 165700,
+              "average": "188.51",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "每个角色该项至少有 100 人次有效记录才参评。按未取整的均值降序，同均值并列，后续名次跳位。",
+          "total": 648529,
+          "average": "86.09"
+        },
+        "kite": {
+          "label": "场均牵制值",
+          "source_field": "duration_restraint",
+          "unit": "原始值/人次",
+          "unit_confirmed": false,
+          "unit_note": "保存并平均原始时长字段；本地归档未能核实显示换算，不声明为秒。",
+          "definition": "duration_restraint原始值合计 / 有返回数值的该角色出场人次。",
+          "sample_picks": 7533,
+          "observed_picks": 7533,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 20,
+              "name": "比努斯（行刑官）",
+              "sample_picks": 2014,
+              "observed_picks": 2014,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 281465,
+              "average": "139.75",
+              "rank": 1
+            },
+            {
+              "hero_id": 16,
+              "name": "歌萝佩（船长）",
+              "sample_picks": 1103,
+              "observed_picks": 1103,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 133461,
+              "average": "121.00",
+              "rank": 2
+            },
+            {
+              "hero_id": 15,
+              "name": "瓦格纳（黑拳）",
+              "sample_picks": 344,
+              "observed_picks": 344,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 38654,
+              "average": "112.37",
+              "rank": 3
+            },
+            {
+              "hero_id": 6,
+              "name": "桑吉斯（医生）",
+              "sample_picks": 502,
+              "observed_picks": 502,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 43938,
+              "average": "87.53",
+              "rank": 4
+            },
+            {
+              "hero_id": 11,
+              "name": "米隆（报童）",
+              "sample_picks": 1173,
+              "observed_picks": 1173,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 99327,
+              "average": "84.68",
+              "rank": 5
+            },
+            {
+              "hero_id": 7,
+              "name": "克莱蕾（魔术师）",
+              "sample_picks": 406,
+              "observed_picks": 406,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 31933,
+              "average": "78.65",
+              "rank": 6
+            },
+            {
+              "hero_id": 17,
+              "name": "曦（灵媒）",
+              "sample_picks": 948,
+              "observed_picks": 948,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 53081,
+              "average": "55.99",
+              "rank": 7
+            },
+            {
+              "hero_id": 5,
+              "name": "卢修斯（矿工）",
+              "sample_picks": 879,
+              "observed_picks": 879,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 45743,
+              "average": "52.04",
+              "rank": 8
+            },
+            {
+              "hero_id": 2,
+              "name": "美狄亚（驯兽师）",
+              "sample_picks": 2,
+              "observed_picks": 2,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 184,
+              "average": "92.00",
+              "rank": null
+            },
+            {
+              "hero_id": 3,
+              "name": "莉莉丝（舞女）",
+              "sample_picks": 30,
+              "observed_picks": 30,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2023,
+              "average": "67.43",
+              "rank": null
+            },
+            {
+              "hero_id": 4,
+              "name": "托兰（士兵）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 26,
+              "average": "26.00",
+              "rank": null
+            },
+            {
+              "hero_id": 9,
+              "name": "亨特（猎人）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 28,
+              "average": "28.00",
+              "rank": null
+            },
+            {
+              "hero_id": 10,
+              "name": "苏（爆破师）",
+              "sample_picks": 60,
+              "observed_picks": 60,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 4932,
+              "average": "82.20",
+              "rank": null
+            },
+            {
+              "hero_id": 12,
+              "name": "伊文（水鬼）",
+              "sample_picks": 2,
+              "observed_picks": 2,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 77,
+              "average": "38.50",
+              "rank": null
+            },
+            {
+              "hero_id": 13,
+              "name": "劳埃德（管家）",
+              "sample_picks": 10,
+              "observed_picks": 10,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1289,
+              "average": "128.90",
+              "rank": null
+            },
+            {
+              "hero_id": 18,
+              "name": "蓝慈（主教）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 3665,
+              "average": "93.97",
+              "rank": null
+            },
+            {
+              "hero_id": 19,
+              "name": "赫拉（炼金师）",
+              "sample_picks": 7,
+              "observed_picks": 7,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 570,
+              "average": "81.43",
+              "rank": null
+            },
+            {
+              "hero_id": 22,
+              "name": "伊拉拉（学生会长）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1,
+              "average": "1.00",
+              "rank": null
+            },
+            {
+              "hero_id": 23,
+              "name": "小阿娇（歌女）",
+              "sample_picks": 3,
+              "observed_picks": 3,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 374,
+              "average": "124.67",
+              "rank": null
+            },
+            {
+              "hero_id": 24,
+              "name": "陈横（车夫）",
+              "sample_picks": 8,
+              "observed_picks": 8,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 943,
+              "average": "117.88",
+              "rank": null
+            }
+          ],
+          "leader": {
+            "hero_id": 20,
+            "name": "比努斯（行刑官）",
+            "sample_picks": 2014,
+            "observed_picks": 2014,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 281465,
+            "average": "139.75",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 20,
+              "name": "比努斯（行刑官）",
+              "sample_picks": 2014,
+              "observed_picks": 2014,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 281465,
+              "average": "139.75",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "每个角色该项至少有 100 人次有效记录才参评。按未取整的均值降序，同均值并列，后续名次跳位。",
+          "total": 741714,
+          "average": "98.46"
+        },
+        "rescue": {
+          "label": "场均救援",
+          "source_field": "rescue_count",
+          "unit": "次/人次",
+          "unit_confirmed": true,
+          "unit_note": "使用rescue_count，不以救援评分或事件时间替代。",
+          "definition": "rescue_count合计 / 有返回数值的该角色出场人次。",
+          "sample_picks": 7533,
+          "observed_picks": 7533,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 16,
+              "name": "歌萝佩（船长）",
+              "sample_picks": 1103,
+              "observed_picks": 1103,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 5149,
+              "average": "4.67",
+              "rank": 1
+            },
+            {
+              "hero_id": 20,
+              "name": "比努斯（行刑官）",
+              "sample_picks": 2014,
+              "observed_picks": 2014,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 5412,
+              "average": "2.69",
+              "rank": 2
+            },
+            {
+              "hero_id": 15,
+              "name": "瓦格纳（黑拳）",
+              "sample_picks": 344,
+              "observed_picks": 344,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 547,
+              "average": "1.59",
+              "rank": 3
+            },
+            {
+              "hero_id": 17,
+              "name": "曦（灵媒）",
+              "sample_picks": 948,
+              "observed_picks": 948,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1273,
+              "average": "1.34",
+              "rank": 4
+            },
+            {
+              "hero_id": 6,
+              "name": "桑吉斯（医生）",
+              "sample_picks": 502,
+              "observed_picks": 502,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 672,
+              "average": "1.34",
+              "rank": 5
+            },
+            {
+              "hero_id": 11,
+              "name": "米隆（报童）",
+              "sample_picks": 1173,
+              "observed_picks": 1173,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1228,
+              "average": "1.05",
+              "rank": 6
+            },
+            {
+              "hero_id": 7,
+              "name": "克莱蕾（魔术师）",
+              "sample_picks": 406,
+              "observed_picks": 406,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 376,
+              "average": "0.93",
+              "rank": 7
+            },
+            {
+              "hero_id": 5,
+              "name": "卢修斯（矿工）",
+              "sample_picks": 879,
+              "observed_picks": 879,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 248,
+              "average": "0.28",
+              "rank": 8
+            },
+            {
+              "hero_id": 2,
+              "name": "美狄亚（驯兽师）",
+              "sample_picks": 2,
+              "observed_picks": 2,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 12,
+              "average": "6.00",
+              "rank": null
+            },
+            {
+              "hero_id": 3,
+              "name": "莉莉丝（舞女）",
+              "sample_picks": 30,
+              "observed_picks": 30,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 36,
+              "average": "1.20",
+              "rank": null
+            },
+            {
+              "hero_id": 4,
+              "name": "托兰（士兵）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 0,
+              "average": "0.00",
+              "rank": null
+            },
+            {
+              "hero_id": 9,
+              "name": "亨特（猎人）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2,
+              "average": "2.00",
+              "rank": null
+            },
+            {
+              "hero_id": 10,
+              "name": "苏（爆破师）",
+              "sample_picks": 60,
+              "observed_picks": 60,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 119,
+              "average": "1.98",
+              "rank": null
+            },
+            {
+              "hero_id": 12,
+              "name": "伊文（水鬼）",
+              "sample_picks": 2,
+              "observed_picks": 2,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 6,
+              "average": "3.00",
+              "rank": null
+            },
+            {
+              "hero_id": 13,
+              "name": "劳埃德（管家）",
+              "sample_picks": 10,
+              "observed_picks": 10,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 26,
+              "average": "2.60",
+              "rank": null
+            },
+            {
+              "hero_id": 18,
+              "name": "蓝慈（主教）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 54,
+              "average": "1.38",
+              "rank": null
+            },
+            {
+              "hero_id": 19,
+              "name": "赫拉（炼金师）",
+              "sample_picks": 7,
+              "observed_picks": 7,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 3,
+              "average": "0.43",
+              "rank": null
+            },
+            {
+              "hero_id": 22,
+              "name": "伊拉拉（学生会长）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1,
+              "average": "1.00",
+              "rank": null
+            },
+            {
+              "hero_id": 23,
+              "name": "小阿娇（歌女）",
+              "sample_picks": 3,
+              "observed_picks": 3,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 3,
+              "average": "1.00",
+              "rank": null
+            },
+            {
+              "hero_id": 24,
+              "name": "陈横（车夫）",
+              "sample_picks": 8,
+              "observed_picks": 8,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 18,
+              "average": "2.25",
+              "rank": null
+            }
+          ],
+          "leader": {
+            "hero_id": 16,
+            "name": "歌萝佩（船长）",
+            "sample_picks": 1103,
+            "observed_picks": 1103,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 5149,
+            "average": "4.67",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 16,
+              "name": "歌萝佩（船长）",
+              "sample_picks": 1103,
+              "observed_picks": 1103,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 5149,
+              "average": "4.67",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "每个角色该项至少有 100 人次有效记录才参评。按未取整的均值降序，同均值并列，后续名次跳位。",
+          "total": 15185,
+          "average": "2.02"
+        },
+        "control": {
+          "label": "场均控制计数",
+          "source_field": "add_stun_count",
+          "unit": "次/人次",
+          "unit_confirmed": true,
+          "unit_note": "使用专用计数字段add_stun_count；本期逐人与board_hit相同并对应眩晕评分，不以事件列表长度或time代替，不推断控制持续时长；尚未与游戏面板逐场对照。",
+          "definition": "add_stun_count原始计数合计 / 有返回数值的该角色出场人次。",
+          "sample_picks": 7533,
+          "observed_picks": 7533,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 20,
+              "name": "比努斯（行刑官）",
+              "sample_picks": 2014,
+              "observed_picks": 2014,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 39005,
+              "average": "19.37",
+              "rank": 1
+            },
+            {
+              "hero_id": 11,
+              "name": "米隆（报童）",
+              "sample_picks": 1173,
+              "observed_picks": 1173,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 7171,
+              "average": "6.11",
+              "rank": 2
+            },
+            {
+              "hero_id": 16,
+              "name": "歌萝佩（船长）",
+              "sample_picks": 1103,
+              "observed_picks": 1103,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2400,
+              "average": "2.18",
+              "rank": 3
+            },
+            {
+              "hero_id": 15,
+              "name": "瓦格纳（黑拳）",
+              "sample_picks": 344,
+              "observed_picks": 344,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 682,
+              "average": "1.98",
+              "rank": 4
+            },
+            {
+              "hero_id": 17,
+              "name": "曦（灵媒）",
+              "sample_picks": 948,
+              "observed_picks": 948,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1320,
+              "average": "1.39",
+              "rank": 5
+            },
+            {
+              "hero_id": 5,
+              "name": "卢修斯（矿工）",
+              "sample_picks": 879,
+              "observed_picks": 879,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 753,
+              "average": "0.86",
+              "rank": 6
+            },
+            {
+              "hero_id": 6,
+              "name": "桑吉斯（医生）",
+              "sample_picks": 502,
+              "observed_picks": 502,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 393,
+              "average": "0.78",
+              "rank": 7
+            },
+            {
+              "hero_id": 7,
+              "name": "克莱蕾（魔术师）",
+              "sample_picks": 406,
+              "observed_picks": 406,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 242,
+              "average": "0.60",
+              "rank": 8
+            },
+            {
+              "hero_id": 2,
+              "name": "美狄亚（驯兽师）",
+              "sample_picks": 2,
+              "observed_picks": 2,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 9,
+              "average": "4.50",
+              "rank": null
+            },
+            {
+              "hero_id": 3,
+              "name": "莉莉丝（舞女）",
+              "sample_picks": 30,
+              "observed_picks": 30,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 29,
+              "average": "0.97",
+              "rank": null
+            },
+            {
+              "hero_id": 4,
+              "name": "托兰（士兵）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2,
+              "average": "2.00",
+              "rank": null
+            },
+            {
+              "hero_id": 9,
+              "name": "亨特（猎人）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2,
+              "average": "2.00",
+              "rank": null
+            },
+            {
+              "hero_id": 10,
+              "name": "苏（爆破师）",
+              "sample_picks": 60,
+              "observed_picks": 60,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 226,
+              "average": "3.77",
+              "rank": null
+            },
+            {
+              "hero_id": 12,
+              "name": "伊文（水鬼）",
+              "sample_picks": 2,
+              "observed_picks": 2,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2,
+              "average": "1.00",
+              "rank": null
+            },
+            {
+              "hero_id": 13,
+              "name": "劳埃德（管家）",
+              "sample_picks": 10,
+              "observed_picks": 10,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 22,
+              "average": "2.20",
+              "rank": null
+            },
+            {
+              "hero_id": 18,
+              "name": "蓝慈（主教）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 111,
+              "average": "2.85",
+              "rank": null
+            },
+            {
+              "hero_id": 19,
+              "name": "赫拉（炼金师）",
+              "sample_picks": 7,
+              "observed_picks": 7,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 5,
+              "average": "0.71",
+              "rank": null
+            },
+            {
+              "hero_id": 22,
+              "name": "伊拉拉（学生会长）",
+              "sample_picks": 1,
+              "observed_picks": 1,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1,
+              "average": "1.00",
+              "rank": null
+            },
+            {
+              "hero_id": 23,
+              "name": "小阿娇（歌女）",
+              "sample_picks": 3,
+              "observed_picks": 3,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 7,
+              "average": "2.33",
+              "rank": null
+            },
+            {
+              "hero_id": 24,
+              "name": "陈横（车夫）",
+              "sample_picks": 8,
+              "observed_picks": 8,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 17,
+              "average": "2.13",
+              "rank": null
+            }
+          ],
+          "leader": {
+            "hero_id": 20,
+            "name": "比努斯（行刑官）",
+            "sample_picks": 2014,
+            "observed_picks": 2014,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 39005,
+            "average": "19.37",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 20,
+              "name": "比努斯（行刑官）",
+              "sample_picks": 2014,
+              "observed_picks": 2014,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 39005,
+              "average": "19.37",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "每个角色该项至少有 100 人次有效记录才参评。按未取整的均值降序，同均值并列，后续名次跳位。",
+          "total": 52399,
+          "average": "6.96"
+        }
+      }
+    }
+  },
+  "source_file": "outputs/weekly_images/2026-11-20/20261120_123210_周报十五图_表现样本修订/数据归档/周报全员发布原始汇总.json",
+  "source_sha256": "1639b4ebb59bb8b571deba75dfe75b69b89aed61c225726e1564e53b055e3ba9",
+  "layout": {
+    "aspect_ratio": "3:4",
+    "size": [
+      1080,
+      1440
+    ],
+    "safe_box": [
+      64,
+      140,
+      900,
+      1216
+    ]
+  },
+  "art": {
+    "source": "installed com.netease.party game art via cc.FileUtils",
+    "avatar_roles": 34,
+    "manifest_sha256": "bdee3788291416768335b63b8676f970eb3224816b9726723cb8d175bd716ed1"
+  },
+  "images": [
+    {
+      "name": "01_封面_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "12f46cdcf19202782ac759da67ab0f509b07481964d3402b0bec41caac04b38d",
+      "critical_elements_checked": 5,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": [
+        {
+          "camp": "hunter",
+          "hero_id": 8
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 10
+        }
+      ]
+    },
+    {
+      "name": "02_本周信息速览_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "a9025393d70efed757a6717121b3c83cc73d5ff2bb0d778d13b00ff92c9b7927",
+      "critical_elements_checked": 32,
+      "briefing_checks": [
+        {
+          "section": "data_changes",
+          "layout_version": "illustrated-editorial-v2",
+          "subtitle": "11.16 → 11.20 采集快照对比",
+          "sample_text": "有效对局 3,044 → 3,066 场",
+          "sample_box": [
+            619,
+            363,
+            889,
+            387
+          ],
+          "role_checks": [
+            {
+              "camp": "hunter",
+              "hero_id": 8,
+              "name": "礼温",
+              "change_pp": "1.00",
+              "direction": "↑",
+              "displayed_change": "↑ 1.00",
+              "previous_rate_percent": "30.95",
+              "current_rate_percent": "31.95",
+              "portrait_box": [
+                79,
+                414,
+                206,
+                545
+              ],
+              "change_box": [
+                219,
+                446,
+                420,
+                501
+              ],
+              "bar_lengths": [
+                218,
+                225
+              ],
+              "bar_max_width": 225
+            },
+            {
+              "camp": "survivor",
+              "hero_id": 7,
+              "name": "克莱蕾",
+              "change_pp": "0.36",
+              "direction": "↑",
+              "displayed_change": "↑ 0.36",
+              "previous_rate_percent": "4.85",
+              "current_rate_percent": "5.21",
+              "portrait_box": [
+                496,
+                407,
+                616,
+                553
+              ],
+              "change_box": [
+                633,
+                446,
+                834,
+                501
+              ],
+              "bar_lengths": [
+                209,
+                225
+              ],
+              "bar_max_width": 225
+            }
+          ]
+        },
+        {
+          "section": "game_updates",
+          "layout_version": "illustrated-editorial-v2",
+          "rendered_fragments": [
+            "执笔者·石英",
+            "11.27",
+            "上线",
+            "剧情预告《闺中字，人间声》",
+            "《蛋仔派对》剧情预告 · 11.19",
+            "石英早期官方预告画面"
+          ],
+          "asset_checks": [
+            {
+              "file": "素材/周报简报/shiying_brush_square.png",
+              "sha256": "c61acf78b92d7a9a5bee5becda45766973bd0e9db17318949d410a7f182d2525",
+              "crop": [
+                36,
+                49,
+                326,
+                339
+              ],
+              "shape": "circle",
+              "box": [
+                594,
+                654,
+                864,
+                924
+              ]
+            }
+          ]
+        },
+        {
+          "section": "personal",
+          "layout_version": "illustrated-editorial-v2",
+          "rendered_lines": [
+            "本期新增四张地图胜率",
+            "每图列出榜前追捕选角前五"
+          ],
+          "asset_checks": [
+            {
+              "file": "素材/周报简报/weekly_journal_v1.png",
+              "sha256": "22e9e2172dc536bac1edd687cd1444339b3931ad2e89c9b9b38ca938707a311d",
+              "crop": null,
+              "shape": null,
+              "box": [
+                607,
+                985,
+                886,
+                1165
+              ]
+            }
+          ]
+        }
+      ],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    },
+    {
+      "name": "03_追捕出场率_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "964491dddea2f82b6cb1188ba6507c35ea7a318585b3a8fd39676bfe9454ca19",
+      "critical_elements_checked": 79,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    },
+    {
+      "name": "04_逃生出场率_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "7effefc0a870e09e918e5a6689b842d1d89b95218b7fddd44aeac36d2f4aaa97",
+      "critical_elements_checked": 127,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    },
+    {
+      "name": "05_追捕组合_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "ae3f9d36e06898c0b427bcc6b1ad9d6b7fb53dcfa1e470594242d35631736aa8",
+      "critical_elements_checked": 39,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    },
+    {
+      "name": "06_逃生表现_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "3c9924d21675a2540a7d91322b38ad6339df5f61f2b33e9a6959487a9d6f40e9",
+      "critical_elements_checked": 33,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    },
+    {
+      "name": "07_追捕表现_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "5bd3b345cf12c774b9b8c6e75bb309cd04838596f0c1a469cab1eba216378e45",
+      "critical_elements_checked": 27,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    },
+    {
+      "name": "08_榜前追捕使用量_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "4d278054c0f37337563c556578f72d8946c10c3878df8fab07d13c43671b4899",
+      "critical_elements_checked": 78,
+      "briefing_checks": [],
+      "usage_layout_checks": [
+        {
+          "hero_id": 8,
+          "picks": 891,
+          "usage_rate_percent": "24.64",
+          "avatar_box": [
+            120,
+            472,
+            167,
+            520
+          ],
+          "rank_box": [
+            82,
+            488.5,
+            108,
+            505.5
+          ],
+          "name_box": [
+            180,
+            483.5,
+            396,
+            511.5
+          ]
+        },
+        {
+          "hero_id": 9,
+          "picks": 647,
+          "usage_rate_percent": "17.89",
+          "avatar_box": [
+            125,
+            529,
+            163,
+            577
+          ],
+          "rank_box": [
+            82,
+            545.5,
+            108,
+            562.5
+          ],
+          "name_box": [
+            180,
+            540.5,
+            383,
+            569.5
+          ]
+        },
+        {
+          "hero_id": 7,
+          "picks": 501,
+          "usage_rate_percent": "13.86",
+          "avatar_box": [
+            125,
+            586,
+            163,
+            634
+          ],
+          "rank_box": [
+            82,
+            602.5,
+            108,
+            619.5
+          ],
+          "name_box": [
+            180,
+            597.5,
+            396,
+            625.5
+          ]
+        },
+        {
+          "hero_id": 12,
+          "picks": 326,
+          "usage_rate_percent": "9.02",
+          "avatar_box": [
+            120,
+            644,
+            168,
+            690
+          ],
+          "rank_box": [
+            82,
+            659.5,
+            109,
+            676.5
+          ],
+          "name_box": [
+            180,
+            654.5,
+            383,
+            682.5
+          ]
+        },
+        {
+          "hero_id": 5,
+          "picks": 293,
+          "usage_rate_percent": "8.10",
+          "avatar_box": [
+            127,
+            700,
+            160,
+            748
+          ],
+          "rank_box": [
+            82,
+            716.5,
+            108,
+            733.5
+          ],
+          "name_box": [
+            180,
+            710.5,
+            383,
+            739.5
+          ]
+        },
+        {
+          "hero_id": 4,
+          "picks": 258,
+          "usage_rate_percent": "7.13",
+          "avatar_box": [
+            120,
+            761,
+            168,
+            801
+          ],
+          "rank_box": [
+            82,
+            773.5,
+            108,
+            790.5
+          ],
+          "name_box": [
+            180,
+            768.5,
+            354,
+            796.5
+          ]
+        },
+        {
+          "hero_id": 11,
+          "picks": 253,
+          "usage_rate_percent": "7.00",
+          "avatar_box": [
+            120,
+            814,
+            167,
+            862
+          ],
+          "rank_box": [
+            82,
+            830.5,
+            108,
+            847.5
+          ],
+          "name_box": [
+            180,
+            827.5,
+            396,
+            851.5
+          ]
+        },
+        {
+          "hero_id": 10,
+          "picks": 213,
+          "usage_rate_percent": "5.89",
+          "avatar_box": [
+            126,
+            871,
+            162,
+            919
+          ],
+          "rank_box": [
+            82,
+            887.5,
+            108,
+            904.5
+          ],
+          "name_box": [
+            180,
+            882.5,
+            396,
+            909.5
+          ]
+        },
+        {
+          "hero_id": 6,
+          "picks": 122,
+          "usage_rate_percent": "3.37",
+          "avatar_box": [
+            128,
+            928,
+            160,
+            976
+          ],
+          "rank_box": [
+            82,
+            944.5,
+            108,
+            961.5
+          ],
+          "name_box": [
+            180,
+            938.5,
+            354,
+            967.5
+          ]
+        },
+        {
+          "hero_id": 2,
+          "picks": 64,
+          "usage_rate_percent": "1.77",
+          "avatar_box": [
+            120,
+            987,
+            168,
+            1030
+          ],
+          "rank_box": [
+            82,
+            1001.5,
+            108,
+            1018.5
+          ],
+          "name_box": [
+            180,
+            996.5,
+            396,
+            1023.5
+          ]
+        },
+        {
+          "hero_id": 3,
+          "picks": 41,
+          "usage_rate_percent": "1.13",
+          "avatar_box": [
+            120,
+            1044,
+            168,
+            1087
+          ],
+          "rank_box": [
+            82,
+            1058.5,
+            108,
+            1075.5
+          ],
+          "name_box": [
+            180,
+            1053.5,
+            354,
+            1081.5
+          ]
+        },
+        {
+          "hero_id": 1,
+          "picks": 7,
+          "usage_rate_percent": "0.19",
+          "avatar_box": [
+            120,
+            1103,
+            168,
+            1143
+          ],
+          "rank_box": [
+            82,
+            1115.5,
+            108,
+            1132.5
+          ],
+          "name_box": [
+            180,
+            1110.5,
+            383,
+            1138.5
+          ]
+        }
+      ],
+      "usage_visible_roles": [
+        8,
+        9,
+        7,
+        12,
+        5,
+        4,
+        11,
+        10,
+        6,
+        2,
+        3,
+        1
+      ],
+      "cover_character_checks": []
+    },
+    {
+      "name": "09_榜前逃生使用量_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "e033c9ee7b4c4f441e31a10c1469fe1999cc027a45855c0555e1e571d735034d",
+      "critical_elements_checked": 116,
+      "briefing_checks": [],
+      "usage_layout_checks": [
+        {
+          "hero_id": 20,
+          "picks": 2014,
+          "usage_rate_percent": "26.74",
+          "avatar_box": [
+            121,
+            460,
+            166,
+            497
+          ],
+          "rank_box": [
+            83,
+            471.7,
+            107,
+            486.7
+          ],
+          "name_box": [
+            180,
+            466.7,
+            380,
+            491.7
+          ]
+        },
+        {
+          "hero_id": 11,
+          "picks": 1173,
+          "usage_rate_percent": "15.57",
+          "avatar_box": [
+            123,
+            497,
+            164,
+            534
+          ],
+          "rank_box": [
+            83,
+            509.1,
+            107,
+            524.1
+          ],
+          "name_box": [
+            180,
+            504.1,
+            330,
+            529.1
+          ]
+        },
+        {
+          "hero_id": 16,
+          "picks": 1103,
+          "usage_rate_percent": "14.64",
+          "avatar_box": [
+            121,
+            535,
+            166,
+            572
+          ],
+          "rank_box": [
+            83,
+            546.5,
+            107,
+            561.5
+          ],
+          "name_box": [
+            180,
+            541.5,
+            355,
+            566.5
+          ]
+        },
+        {
+          "hero_id": 17,
+          "picks": 948,
+          "usage_rate_percent": "12.58",
+          "avatar_box": [
+            123,
+            572,
+            165,
+            609
+          ],
+          "rank_box": [
+            83,
+            583.9000000000001,
+            107,
+            598.9000000000001
+          ],
+          "name_box": [
+            180,
+            578.9000000000001,
+            305,
+            603.9000000000001
+          ]
+        },
+        {
+          "hero_id": 5,
+          "picks": 879,
+          "usage_rate_percent": "11.67",
+          "avatar_box": [
+            126,
+            609,
+            162,
+            646
+          ],
+          "rank_box": [
+            83,
+            621.3000000000001,
+            107,
+            636.3000000000001
+          ],
+          "name_box": [
+            180,
+            616.3000000000001,
+            355,
+            641.3000000000001
+          ]
+        },
+        {
+          "hero_id": 6,
+          "picks": 502,
+          "usage_rate_percent": "6.66",
+          "avatar_box": [
+            126,
+            647,
+            161,
+            684
+          ],
+          "rank_box": [
+            83,
+            658.7,
+            107,
+            673.7
+          ],
+          "name_box": [
+            180,
+            653.7,
+            355,
+            678.7
+          ]
+        },
+        {
+          "hero_id": 7,
+          "picks": 406,
+          "usage_rate_percent": "5.39",
+          "avatar_box": [
+            129,
+            684,
+            159,
+            721
+          ],
+          "rank_box": [
+            83,
+            696.1,
+            107,
+            711.1
+          ],
+          "name_box": [
+            180,
+            691.1,
+            380,
+            716.1
+          ]
+        },
+        {
+          "hero_id": 15,
+          "picks": 344,
+          "usage_rate_percent": "4.57",
+          "avatar_box": [
+            122,
+            722,
+            166,
+            759
+          ],
+          "rank_box": [
+            83,
+            733.5,
+            107,
+            748.5
+          ],
+          "name_box": [
+            180,
+            728.5,
+            355,
+            753.5
+          ]
+        },
+        {
+          "hero_id": 10,
+          "picks": 60,
+          "usage_rate_percent": "0.80",
+          "avatar_box": [
+            122,
+            759,
+            166,
+            796
+          ],
+          "rank_box": [
+            83,
+            770.9000000000001,
+            107,
+            785.9000000000001
+          ],
+          "name_box": [
+            180,
+            765.9000000000001,
+            330,
+            790.9000000000001
+          ]
+        },
+        {
+          "hero_id": 18,
+          "picks": 39,
+          "usage_rate_percent": "0.52",
+          "avatar_box": [
+            123,
+            796,
+            165,
+            833
+          ],
+          "rank_box": [
+            83,
+            808.3,
+            107,
+            823.3
+          ],
+          "name_box": [
+            180,
+            803.3,
+            330,
+            828.3
+          ]
+        },
+        {
+          "hero_id": 3,
+          "picks": 30,
+          "usage_rate_percent": "0.40",
+          "avatar_box": [
+            125,
+            834,
+            163,
+            871
+          ],
+          "rank_box": [
+            83,
+            845.7,
+            107,
+            860.7
+          ],
+          "name_box": [
+            180,
+            840.7,
+            355,
+            865.7
+          ]
+        },
+        {
+          "hero_id": 13,
+          "picks": 10,
+          "usage_rate_percent": "0.13",
+          "avatar_box": [
+            126,
+            871,
+            162,
+            908
+          ],
+          "rank_box": [
+            83,
+            883.1,
+            107,
+            898.1
+          ],
+          "name_box": [
+            180,
+            878.1,
+            355,
+            903.1
+          ]
+        },
+        {
+          "hero_id": 24,
+          "picks": 8,
+          "usage_rate_percent": "0.11",
+          "avatar_box": [
+            124,
+            909,
+            163,
+            946
+          ],
+          "rank_box": [
+            83,
+            920.5,
+            107,
+            935.5
+          ],
+          "name_box": [
+            180,
+            915.5,
+            330,
+            940.5
+          ]
+        },
+        {
+          "hero_id": 19,
+          "picks": 7,
+          "usage_rate_percent": "0.09",
+          "avatar_box": [
+            122,
+            946,
+            165,
+            983
+          ],
+          "rank_box": [
+            83,
+            957.9000000000001,
+            107,
+            972.9000000000001
+          ],
+          "name_box": [
+            180,
+            952.9000000000001,
+            355,
+            977.9000000000001
+          ]
+        },
+        {
+          "hero_id": 23,
+          "picks": 3,
+          "usage_rate_percent": "0.04",
+          "avatar_box": [
+            126,
+            983,
+            162,
+            1020
+          ],
+          "rank_box": [
+            83,
+            995.3000000000001,
+            107,
+            1010.3000000000001
+          ],
+          "name_box": [
+            180,
+            990.3000000000001,
+            355,
+            1015.3000000000001
+          ]
+        },
+        {
+          "hero_id": 2,
+          "picks": 2,
+          "usage_rate_percent": "0.03",
+          "avatar_box": [
+            124,
+            1021,
+            163,
+            1058
+          ],
+          "rank_box": [
+            83,
+            1032.7,
+            107,
+            1047.7
+          ],
+          "name_box": [
+            180,
+            1027.7,
+            380,
+            1052.7
+          ]
+        },
+        {
+          "hero_id": 12,
+          "picks": 2,
+          "usage_rate_percent": "0.03",
+          "avatar_box": [
+            125,
+            1058,
+            162,
+            1095
+          ],
+          "rank_box": [
+            83,
+            1070.1000000000001,
+            107,
+            1085.1000000000001
+          ],
+          "name_box": [
+            180,
+            1065.1000000000001,
+            330,
+            1090.1000000000001
+          ]
+        },
+        {
+          "hero_id": 4,
+          "picks": 1,
+          "usage_rate_percent": "0.01",
+          "avatar_box": [
+            128,
+            1096,
+            160,
+            1133
+          ],
+          "rank_box": [
+            83,
+            1107.5,
+            107,
+            1122.5
+          ],
+          "name_box": [
+            180,
+            1102.5,
+            330,
+            1127.5
+          ]
+        },
+        {
+          "hero_id": 9,
+          "picks": 1,
+          "usage_rate_percent": "0.01",
+          "avatar_box": [
+            125,
+            1133,
+            162,
+            1170
+          ],
+          "rank_box": [
+            83,
+            1144.8999999999999,
+            107,
+            1159.8999999999999
+          ],
+          "name_box": [
+            180,
+            1139.8999999999999,
+            330,
+            1164.8999999999999
+          ]
+        },
+        {
+          "hero_id": 22,
+          "picks": 1,
+          "usage_rate_percent": "0.01",
+          "avatar_box": [
+            124,
+            1170,
+            164,
+            1207
+          ],
+          "rank_box": [
+            83,
+            1182.3,
+            107,
+            1197.3
+          ],
+          "name_box": [
+            180,
+            1178.3,
+            396,
+            1202.3
+          ]
+        }
+      ],
+      "usage_visible_roles": [
+        20,
+        11,
+        16,
+        17,
+        5,
+        6,
+        7,
+        15,
+        10,
+        18,
+        3,
+        13,
+        24,
+        19,
+        23,
+        2,
+        12,
+        4,
+        9,
+        22
+      ],
+      "cover_character_checks": []
+    },
+    {
+      "name": "10_总体追逃胜率_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "368af5174faf405e192cd066fc682bdfd1038c2fb61ddf52156f80e514fb6f5f",
+      "critical_elements_checked": 30,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    },
+    {
+      "name": "11_惊魂马戏团_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "dfd2612c5062b20b620d545571ddf82906ed7985e7a5fca5f4193218a2125e53",
+      "critical_elements_checked": 54,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    },
+    {
+      "name": "12_惊魂火车站_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "e8f2c6c30d8f6e75ae3d41d3918f58da992eee6de970e4cf19819cec620e38f4",
+      "critical_elements_checked": 54,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    },
+    {
+      "name": "13_惊魂码头_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "f511c7023465bde30db524a9fd86ab1eb6b4c33b221b120dbe9556c8e22d923b",
+      "critical_elements_checked": 54,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    },
+    {
+      "name": "14_惊魂不夜楼_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "5347a33ec351ce05de8154eab4d67a757f2e2a9fde58edef6a3189f350be427a",
+      "critical_elements_checked": 54,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    },
+    {
+      "name": "15_统计口径说明_2026-11-20.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "d759bf0c00fb63a264b03f4620f92d745c4bd14b78305dce0b7811b9047b0b77",
+      "critical_elements_checked": 24,
+      "briefing_checks": [],
+      "usage_layout_checks": [],
+      "usage_visible_roles": [],
+      "cover_character_checks": []
+    }
+  ]
+}

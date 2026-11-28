@@ -1,0 +1,977 @@
+{
+  "schema_version": 1,
+  "source": "image_gen",
+  "asset_type": "three production sprite atlases with profession-specific frame ornaments",
+  "preparation": "Copy original atlases; crop equal grid cells and trim transparent margins. No prop drawing or creative repainting.",
+  "atlases": [
+    {
+      "file": "atlas_hunter_v1.png",
+      "sha256": "c283f3d01f8f0fb30978ee4778e038ec381ca294d7a1cfa0c199fa2ff898b85e",
+      "size": [
+        1448,
+        1086
+      ],
+      "columns": 4,
+      "rows": 3,
+      "used_cells": 12,
+      "transparent_pixel_fraction": 0.36556042245352705
+    },
+    {
+      "file": "atlas_survivor_a_v1.png",
+      "sha256": "47e7826fd0276233fed63312ff1e7491e12d407ab08dba18de3266b0bde37206",
+      "size": [
+        1254,
+        1254
+      ],
+      "columns": 4,
+      "rows": 4,
+      "used_cells": 13,
+      "transparent_pixel_fraction": 0.5080679624245477
+    },
+    {
+      "file": "atlas_survivor_b_v1.png",
+      "sha256": "1835c8e4340d5e3368e6a7870e212c107c84e76bdd3b1eba0db0827cfe8768f6",
+      "size": [
+        1254,
+        1254
+      ],
+      "columns": 4,
+      "rows": 4,
+      "used_cells": 13,
+      "transparent_pixel_fraction": 0.46605249167576035
+    }
+  ],
+  "roles": {
+    "hunter:1": {
+      "file": "hunter_1.png",
+      "sha256": "1799e8e1127db12aa02e5f3eb8ddf15dd65babee3d509d615dc8cb923ae92f0f",
+      "name": "斯黛拉（哑女）",
+      "profession": "哑女",
+      "motif": "缝线面具与破铃",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 1,
+      "crop_box": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "transparent_trim_box": [
+        21,
+        12,
+        335,
+        329
+      ],
+      "size": [
+        314,
+        317
+      ]
+    },
+    "hunter:2": {
+      "file": "hunter_2.png",
+      "sha256": "6126a6e4ac95a1edf4ade8fdaa1bc348082adb5ff6bf8d7db4848284f8a9a4d4",
+      "name": "阿巴（怨灵小丑）",
+      "profession": "怨灵小丑",
+      "motif": "小丑帽与菱形铃铛",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 2,
+      "crop_box": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "transparent_trim_box": [
+        24,
+        12,
+        339,
+        339
+      ],
+      "size": [
+        315,
+        327
+      ]
+    },
+    "hunter:3": {
+      "file": "hunter_3.png",
+      "sha256": "206f0eadcc94aeeda756775c12949c2bcfe1caff0740be1d572cfcb5ab6a4354",
+      "name": "莫比（疯象）",
+      "profession": "疯象",
+      "motif": "象耳象鼻与獠牙",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 3,
+      "crop_box": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "transparent_trim_box": [
+        14,
+        21,
+        347,
+        339
+      ],
+      "size": [
+        333,
+        318
+      ]
+    },
+    "hunter:4": {
+      "file": "hunter_4.png",
+      "sha256": "f493eda2b648bfb09c7958d4f3186403c1e90d4c303fbfdc8c65184a852a2d80",
+      "name": "艾琳（魔警）",
+      "profession": "魔警",
+      "motif": "警徽与锁链手铐",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 4,
+      "crop_box": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "transparent_trim_box": [
+        21,
+        16,
+        332,
+        313
+      ],
+      "size": [
+        311,
+        297
+      ]
+    },
+    "hunter:5": {
+      "file": "hunter_5.png",
+      "sha256": "46a21283788a4f9efde4be9f0a99f93d77a63adf466569f7a3e6174613006110",
+      "name": "雷蒙德（困兽）",
+      "profession": "困兽",
+      "motif": "兽夹与铁链",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 5,
+      "crop_box": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "transparent_trim_box": [
+        15,
+        13,
+        343,
+        332
+      ],
+      "size": [
+        328,
+        319
+      ]
+    },
+    "hunter:6": {
+      "file": "hunter_6.png",
+      "sha256": "b07a8357a6d861f41cc432387f04ff8c476b8ce577a38568f8b8b67b75494997",
+      "name": "佩姬（冥蛇）",
+      "profession": "冥蛇",
+      "motif": "盘蛇与分叉蛇信",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 6,
+      "crop_box": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "transparent_trim_box": [
+        12,
+        10,
+        340,
+        327
+      ],
+      "size": [
+        328,
+        317
+      ]
+    },
+    "hunter:7": {
+      "file": "hunter_7.png",
+      "sha256": "1350a0f914674a692dc564705d60200030c022ecbbcb8b28a2640af753212c6f",
+      "name": "海瑟（丧心护士）",
+      "profession": "丧心护士",
+      "motif": "刻度针筒与卷纱绷带",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 7,
+      "crop_box": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "transparent_trim_box": [
+        18,
+        13,
+        351,
+        342
+      ],
+      "size": [
+        333,
+        329
+      ]
+    },
+    "hunter:8": {
+      "file": "hunter_8.png",
+      "sha256": "f3d627c7b9d4482da562a6da11b967ef170e35377fca3e9f4baf1a285070835a",
+      "name": "礼温（血衣教师）",
+      "profession": "血衣教师",
+      "motif": "滴血课本与刻度戒尺",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 8,
+      "crop_box": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "transparent_trim_box": [
+        22,
+        9,
+        350,
+        325
+      ],
+      "size": [
+        328,
+        316
+      ]
+    },
+    "hunter:9": {
+      "file": "hunter_9.png",
+      "sha256": "d3fb370dcde8f4425d0841fc6d2806bcbddd918d1e8931cae4b6f471cb47cc86",
+      "name": "梵蒂娅（影爪）",
+      "profession": "影爪",
+      "motif": "黑猫眼耳、卷尾与切面珠宝",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 9,
+      "crop_box": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "transparent_trim_box": [
+        13,
+        9,
+        349,
+        343
+      ],
+      "size": [
+        336,
+        334
+      ]
+    },
+    "hunter:10": {
+      "file": "hunter_10.png",
+      "sha256": "a6bc19825e831f8e86c988b36f4cc7db0cd625a01639ef700112ec64b1ee1def",
+      "name": "桃乐丝（转校生）",
+      "profession": "转校生",
+      "motif": "兔子玩偶",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 10,
+      "crop_box": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "transparent_trim_box": [
+        19,
+        15,
+        338,
+        337
+      ],
+      "size": [
+        319,
+        322
+      ]
+    },
+    "hunter:11": {
+      "file": "hunter_11.png",
+      "sha256": "b2465a4b09d3915ba2aac4759cb8eb073f4a394eccba26459bfb6ea7e0b3401b",
+      "name": "贝琳达（画中女郎）",
+      "profession": "画中女郎",
+      "motif": "雕框肖像与画笔",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 11,
+      "crop_box": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "transparent_trim_box": [
+        12,
+        6,
+        350,
+        342
+      ],
+      "size": [
+        338,
+        336
+      ]
+    },
+    "hunter:12": {
+      "file": "hunter_12.png",
+      "sha256": "c59f3c2b0d22603eec24579941a1f2e8cc3735d1d4ec82a32e4f6a5dbe6dfc0d",
+      "name": "沈昭（少盟主）",
+      "profession": "少盟主",
+      "motif": "刀刃、长枪与烈焰",
+      "atlas": "atlas_hunter_v1.png",
+      "cell_index": 12,
+      "crop_box": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "transparent_trim_box": [
+        17,
+        2,
+        342,
+        340
+      ],
+      "size": [
+        325,
+        338
+      ]
+    },
+    "survivor:2": {
+      "file": "survivor_2.png",
+      "sha256": "634c6081337e5d08f50c72c8b59cbf2078f60d4a45d5a1806650b35672f261e5",
+      "name": "美狄亚（驯兽师）",
+      "profession": "驯兽师",
+      "motif": "驯兽鞭与火圈",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 2,
+      "crop_box": [
+        314,
+        0,
+        627,
+        314
+      ],
+      "transparent_trim_box": [
+        11,
+        35,
+        313,
+        288
+      ],
+      "size": [
+        302,
+        253
+      ]
+    },
+    "survivor:3": {
+      "file": "survivor_3.png",
+      "sha256": "e48988e55126f53ff837d58ad25dfa0ac747ecba10f6e1d13e7f33ac00f4c676",
+      "name": "莉莉丝（舞女）",
+      "profession": "舞女",
+      "motif": "欧式羽毛蕾丝扇与舞绸",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 3,
+      "crop_box": [
+        627,
+        0,
+        940,
+        314
+      ],
+      "transparent_trim_box": [
+        0,
+        21,
+        300,
+        306
+      ],
+      "size": [
+        300,
+        285
+      ]
+    },
+    "survivor:4": {
+      "file": "survivor_4.png",
+      "sha256": "3c9018729dce1d1fb7d3501dee46a5e34a6b635fcbdab35287212ede1aaa2830",
+      "name": "托兰（士兵）",
+      "profession": "士兵",
+      "motif": "军盾与刺刀",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 4,
+      "crop_box": [
+        940,
+        0,
+        1254,
+        314
+      ],
+      "transparent_trim_box": [
+        18,
+        17,
+        297,
+        305
+      ],
+      "size": [
+        279,
+        288
+      ]
+    },
+    "survivor:5": {
+      "file": "survivor_5.png",
+      "sha256": "750a2fa5702354bf5de6aa45e95b1094752fd11ec598fb00887867509f4364d7",
+      "name": "卢修斯（矿工）",
+      "profession": "矿工",
+      "motif": "矿镐与提灯",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 5,
+      "crop_box": [
+        0,
+        314,
+        314,
+        627
+      ],
+      "transparent_trim_box": [
+        5,
+        18,
+        296,
+        295
+      ],
+      "size": [
+        291,
+        277
+      ]
+    },
+    "survivor:6": {
+      "file": "survivor_6.png",
+      "sha256": "1e4ab6271610a4dfb75434b63d573ed3264ce6e0c16922a8c29af4e668ffb25c",
+      "name": "桑吉斯（医生）",
+      "profession": "医生",
+      "motif": "药箱与医疗十字",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 6,
+      "crop_box": [
+        314,
+        314,
+        627,
+        627
+      ],
+      "transparent_trim_box": [
+        8,
+        17,
+        313,
+        295
+      ],
+      "size": [
+        305,
+        278
+      ]
+    },
+    "survivor:7": {
+      "file": "survivor_7.png",
+      "sha256": "148bcc9df9ee7a3b52349678391b0d3d8ec9ac40c3475df55eddb6c2e19150a4",
+      "name": "克莱蕾（魔术师）",
+      "profession": "魔术师",
+      "motif": "高礼帽、纸牌与魔杖",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 7,
+      "crop_box": [
+        627,
+        314,
+        940,
+        627
+      ],
+      "transparent_trim_box": [
+        0,
+        15,
+        298,
+        304
+      ],
+      "size": [
+        298,
+        289
+      ]
+    },
+    "survivor:8": {
+      "file": "survivor_8.png",
+      "sha256": "3e6cd30e01e3f35eb9672bf9177605ae5e26b61a45d63a6f32708b799a5fc015",
+      "name": "多萝西娅（贵族）",
+      "profession": "贵族",
+      "motif": "王冠与宝石花边",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 8,
+      "crop_box": [
+        940,
+        314,
+        1254,
+        627
+      ],
+      "transparent_trim_box": [
+        5,
+        2,
+        301,
+        305
+      ],
+      "size": [
+        296,
+        303
+      ]
+    },
+    "survivor:9": {
+      "file": "survivor_9.png",
+      "sha256": "c1296653a6ec03602f421b68a29ea5f39ccd8ec4ccaf5a917e59c7ae871c907b",
+      "name": "亨特（猎人）",
+      "profession": "猎人",
+      "motif": "猎枪",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 9,
+      "crop_box": [
+        0,
+        627,
+        314,
+        940
+      ],
+      "transparent_trim_box": [
+        14,
+        14,
+        300,
+        313
+      ],
+      "size": [
+        286,
+        299
+      ]
+    },
+    "survivor:10": {
+      "file": "survivor_10.png",
+      "sha256": "b91b289092505ec9458e073b15998bc02c9831fc1a94e1f1953323212652d0a4",
+      "name": "苏（爆破师）",
+      "profession": "爆破师",
+      "motif": "捆束炸药与引线",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 10,
+      "crop_box": [
+        314,
+        627,
+        627,
+        940
+      ],
+      "transparent_trim_box": [
+        13,
+        7,
+        313,
+        288
+      ],
+      "size": [
+        300,
+        281
+      ]
+    },
+    "survivor:11": {
+      "file": "survivor_11.png",
+      "sha256": "e13727d26acddfbcbea136def8cee365aad4fcb1df18daa048004d0cfa68a9e1",
+      "name": "米隆（报童）",
+      "profession": "报童",
+      "motif": "相机与报纸",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 11,
+      "crop_box": [
+        627,
+        627,
+        940,
+        940
+      ],
+      "transparent_trim_box": [
+        0,
+        5,
+        300,
+        291
+      ],
+      "size": [
+        300,
+        286
+      ]
+    },
+    "survivor:12": {
+      "file": "survivor_12.png",
+      "sha256": "c4b62db524be480a1afd04c32f479f4276b689d5560da27091b95e0fcc3fd31b",
+      "name": "伊文（水鬼）",
+      "profession": "水鬼",
+      "motif": "鱼叉与海浪",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 12,
+      "crop_box": [
+        940,
+        627,
+        1254,
+        940
+      ],
+      "transparent_trim_box": [
+        13,
+        3,
+        299,
+        289
+      ],
+      "size": [
+        286,
+        286
+      ]
+    },
+    "survivor:13": {
+      "file": "survivor_13.png",
+      "sha256": "95658182d0d869a98f2f9f09a1d8eb02b0d0ecf1d5a40775cfd41a83f378c410",
+      "name": "劳埃德（管家）",
+      "profession": "管家",
+      "motif": "茶杯与钥匙",
+      "atlas": "atlas_survivor_a_v1.png",
+      "cell_index": 13,
+      "crop_box": [
+        0,
+        940,
+        314,
+        1254
+      ],
+      "transparent_trim_box": [
+        0,
+        0,
+        300,
+        296
+      ],
+      "size": [
+        300,
+        296
+      ]
+    },
+    "survivor:14": {
+      "file": "survivor_14.png",
+      "sha256": "cd7bd7e959df176a62da5e3c4231e7b104a67528ba7ac78baa21a20dc1c683d3",
+      "name": "伊万德（科学家）",
+      "profession": "科学家",
+      "motif": "原子轨道与粒子",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 1,
+      "crop_box": [
+        0,
+        0,
+        314,
+        314
+      ],
+      "transparent_trim_box": [
+        11,
+        18,
+        306,
+        291
+      ],
+      "size": [
+        295,
+        273
+      ]
+    },
+    "survivor:15": {
+      "file": "survivor_15.png",
+      "sha256": "175a34782cdec310ab224c8ee1354e3a7f289d7a3152da16e8e74407310661ae",
+      "name": "瓦格纳（黑拳）",
+      "profession": "黑拳",
+      "motif": "拳套与缠手带",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 2,
+      "crop_box": [
+        314,
+        0,
+        627,
+        314
+      ],
+      "transparent_trim_box": [
+        23,
+        20,
+        280,
+        301
+      ],
+      "size": [
+        257,
+        281
+      ]
+    },
+    "survivor:16": {
+      "file": "survivor_16.png",
+      "sha256": "3c70a8da0544851f004e38fa40410250fdf23bc7e1ed2b4c8f01ed504ee95a4c",
+      "name": "歌萝佩（船长）",
+      "profession": "船长",
+      "motif": "双帆船、旗帜、罗盘与海浪",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 3,
+      "crop_box": [
+        627,
+        0,
+        940,
+        314
+      ],
+      "transparent_trim_box": [
+        8,
+        7,
+        304,
+        299
+      ],
+      "size": [
+        296,
+        292
+      ]
+    },
+    "survivor:17": {
+      "file": "survivor_17.png",
+      "sha256": "cf79e7b069ac21f5dfafc775513f1320dd6f8db6d02996defb5e655dd4eb0654",
+      "name": "曦（灵媒）",
+      "profession": "灵媒",
+      "motif": "水晶球与灵视之眼",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 4,
+      "crop_box": [
+        940,
+        0,
+        1254,
+        314
+      ],
+      "transparent_trim_box": [
+        12,
+        22,
+        309,
+        303
+      ],
+      "size": [
+        297,
+        281
+      ]
+    },
+    "survivor:18": {
+      "file": "survivor_18.png",
+      "sha256": "420db744b51f1b2f4f4f0853ede622e1ae4d3c0153747c5d83449c064b02f5e3",
+      "name": "蓝慈（主教）",
+      "profession": "主教",
+      "motif": "主教冠与圣十字",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 5,
+      "crop_box": [
+        0,
+        314,
+        314,
+        627
+      ],
+      "transparent_trim_box": [
+        12,
+        5,
+        308,
+        303
+      ],
+      "size": [
+        296,
+        298
+      ]
+    },
+    "survivor:19": {
+      "file": "survivor_19.png",
+      "sha256": "7d3d2272a2d7cfe63dbe911b1231312d17e9ff2a92217380bda926a6cd255ed4",
+      "name": "赫拉（炼金师）",
+      "profession": "炼金师",
+      "motif": "炼金烧瓶与气泡",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 6,
+      "crop_box": [
+        314,
+        314,
+        627,
+        627
+      ],
+      "transparent_trim_box": [
+        11,
+        8,
+        301,
+        299
+      ],
+      "size": [
+        290,
+        291
+      ]
+    },
+    "survivor:20": {
+      "file": "survivor_20.png",
+      "sha256": "a12b23a4d80b6e150612f20d7106d22605baa601b9e7d90b1bc81b05f7291565",
+      "name": "比努斯（行刑官）",
+      "profession": "行刑官",
+      "motif": "弯月长镰、缠握柄与垂链",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 7,
+      "crop_box": [
+        627,
+        314,
+        940,
+        627
+      ],
+      "transparent_trim_box": [
+        9,
+        7,
+        301,
+        302
+      ],
+      "size": [
+        292,
+        295
+      ]
+    },
+    "survivor:21": {
+      "file": "survivor_21.png",
+      "sha256": "08f07bab77b6b60a9310c560f99a5fd56102c5ad47c0388b84976a9b5503545f",
+      "name": "弥野（吟游诗人）",
+      "profession": "吟游诗人",
+      "motif": "鲁特琴与琴弦",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 8,
+      "crop_box": [
+        940,
+        314,
+        1254,
+        627
+      ],
+      "transparent_trim_box": [
+        15,
+        9,
+        303,
+        302
+      ],
+      "size": [
+        288,
+        293
+      ]
+    },
+    "survivor:22": {
+      "file": "survivor_22.png",
+      "sha256": "830ea9b0cc83d2acdf8873c90fc05a1749e5b8430c4f4668ad952d9ecf522a40",
+      "name": "伊拉拉（学生会长）",
+      "profession": "学生会长",
+      "motif": "学生徽章与签到夹板",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 9,
+      "crop_box": [
+        0,
+        627,
+        314,
+        940
+      ],
+      "transparent_trim_box": [
+        13,
+        9,
+        300,
+        297
+      ],
+      "size": [
+        287,
+        288
+      ]
+    },
+    "survivor:23": {
+      "file": "survivor_23.png",
+      "sha256": "9177f44b8c441b204ccd38eb4864918c876d343c09727ff7e8dd0ab972af7fc0",
+      "name": "小阿娇（歌女）",
+      "profession": "歌女",
+      "motif": "复古麦克风与音符",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 10,
+      "crop_box": [
+        314,
+        627,
+        627,
+        940
+      ],
+      "transparent_trim_box": [
+        10,
+        4,
+        307,
+        306
+      ],
+      "size": [
+        297,
+        302
+      ]
+    },
+    "survivor:24": {
+      "file": "survivor_24.png",
+      "sha256": "ab19b9e12fe08b193ebee61eb508aaa7ddacde801b83600337c02f682914a017",
+      "name": "陈横（车夫）",
+      "profession": "车夫",
+      "motif": "辐条车轮与车辕",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 11,
+      "crop_box": [
+        627,
+        627,
+        940,
+        940
+      ],
+      "transparent_trim_box": [
+        9,
+        13,
+        305,
+        296
+      ],
+      "size": [
+        296,
+        283
+      ]
+    },
+    "survivor:25": {
+      "file": "survivor_25.png",
+      "sha256": "fbc8c365c43cedb430f6846a30acc7ab43b828a8c8509167e8099fe9ad867d33",
+      "name": "怜星（公子）",
+      "profession": "公子",
+      "motif": "折扇与花枝",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 12,
+      "crop_box": [
+        940,
+        627,
+        1254,
+        940
+      ],
+      "transparent_trim_box": [
+        6,
+        15,
+        304,
+        307
+      ],
+      "size": [
+        298,
+        292
+      ]
+    },
+    "survivor:26": {
+      "file": "survivor_26.png",
+      "sha256": "6e222ee72bc723bd5dc6808d53bfa68f53ff35e61ec05eddec5efed08f1ff68e",
+      "name": "来福（乞丐）",
+      "profession": "乞丐",
+      "motif": "乞讨碗与木杖",
+      "atlas": "atlas_survivor_b_v1.png",
+      "cell_index": 13,
+      "crop_box": [
+        0,
+        940,
+        314,
+        1254
+      ],
+      "transparent_trim_box": [
+        10,
+        11,
+        309,
+        305
+      ],
+      "size": [
+        299,
+        294
+      ]
+    }
+  },
+  "excluded_placeholders": [
+    "survivor:1"
+  ],
+  "placeholder_note": "The original naming table contains survivor:1 (小矮人); user confirmed it is a placeholder, not a real role.",
+  "prompts_file": "prompts.json",
+  "prompts_sha256": "9be8b8dde8aef38e1a9313b5141a8ed899ef704ec1323c3d6dcd05d864d5ae87"
+}

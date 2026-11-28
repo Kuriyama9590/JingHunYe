@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-11-07",
+  "policy_version": "all-participants-no-ai-1347-v2",
+  "top_each": 300,
+  "match_count": 3199,
+  "origin": "完整发布图片逐行转录；人次、名次、百分比均已交叉核对",
+  "sides": {
+    "hunter": {
+      "sample_picks": 6398,
+      "roles": [
+        {
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "picks": 2078,
+          "pick_rate_percent": "32.48",
+          "rank": 1
+        },
+        {
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "picks": 1456,
+          "pick_rate_percent": "22.76",
+          "rank": 2
+        },
+        {
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "picks": 848,
+          "pick_rate_percent": "13.25",
+          "rank": 3
+        },
+        {
+          "hero_id": 10,
+          "name": "桃乐丝（转校生）",
+          "picks": 442,
+          "pick_rate_percent": "6.91",
+          "rank": 4
+        },
+        {
+          "hero_id": 5,
+          "name": "雷蒙德（困兽）",
+          "picks": 335,
+          "pick_rate_percent": "5.24",
+          "rank": 5
+        },
+        {
+          "hero_id": 11,
+          "name": "贝琳达（画中女郎）",
+          "picks": 302,
+          "pick_rate_percent": "4.72",
+          "rank": 6
+        },
+        {
+          "hero_id": 12,
+          "name": "沈昭（少盟主）",
+          "picks": 270,
+          "pick_rate_percent": "4.22",
+          "rank": 7
+        },
+        {
+          "hero_id": 4,
+          "name": "艾琳（魔警）",
+          "picks": 241,
+          "pick_rate_percent": "3.77",
+          "rank": 8
+        },
+        {
+          "hero_id": 6,
+          "name": "佩姬（冥蛇）",
+          "picks": 223,
+          "pick_rate_percent": "3.49",
+          "rank": 9
+        },
+        {
+          "hero_id": 3,
+          "name": "莫比（疯象）",
+          "picks": 90,
+          "pick_rate_percent": "1.41",
+          "rank": 10
+        },
+        {
+          "hero_id": 2,
+          "name": "阿巴（怨灵小丑）",
+          "picks": 84,
+          "pick_rate_percent": "1.31",
+          "rank": 11
+        },
+        {
+          "hero_id": 1,
+          "name": "斯黛拉（哑女）",
+          "picks": 29,
+          "pick_rate_percent": "0.45",
+          "rank": 12
+        }
+      ]
+    },
+    "survivor": {
+      "sample_picks": 25592,
+      "roles": [
+        {
+          "hero_id": 5,
+          "name": "卢修斯（矿工）",
+          "picks": 5785,
+          "pick_rate_percent": "22.60",
+          "rank": 1
+        },
+        {
+          "hero_id": 11,
+          "name": "米隆（报童）",
+          "picks": 3183,
+          "pick_rate_percent": "12.44",
+          "rank": 2
+        },
+        {
+          "hero_id": 20,
+          "name": "比努斯（行刑官）",
+          "picks": 3175,
+          "pick_rate_percent": "12.41",
+          "rank": 3
+        },
+        {
+          "hero_id": 17,
+          "name": "曦（灵媒）",
+          "picks": 3136,
+          "pick_rate_percent": "12.25",
+          "rank": 4
+        },
+        {
+          "hero_id": 6,
+          "name": "桑吉斯（医生）",
+          "picks": 3117,
+          "pick_rate_percent": "12.18",
+          "rank": 5
+        },
+        {
+          "hero_id": 16,
+          "name": "歌萝佩（船长）",
+          "picks": 3023,
+          "pick_rate_percent": "11.81",
+          "rank": 6
+        },
+        {
+          "hero_id": 7,
+          "name": "克莱蕾（魔术师）",
+          "picks": 1400,
+          "pick_rate_percent": "5.47",
+          "rank": 7
+        },
+        {
+          "hero_id": 15,
+          "name": "瓦格纳（黑拳）",
+          "picks": 922,
+          "pick_rate_percent": "3.60",
+          "rank": 8
+        },
+        {
+          "hero_id": 10,
+          "name": "苏（爆破师）",
+          "picks": 499,
+          "pick_rate_percent": "1.95",
+          "rank": 9
+        },
+        {
+          "hero_id": 3,
+          "name": "莉莉丝（舞女）",
+          "picks": 465,
+          "pick_rate_percent": "1.82",
+          "rank": 10
+        },
+        {
+          "hero_id": 23,
+          "name": "小阿娇（歌女）",
+          "picks": 232,
+          "pick_rate_percent": "0.91",
+          "rank": 11
+        },
+        {
+          "hero_id": 24,
+          "name": "陈横（车夫）",
+          "picks": 163,
+          "pick_rate_percent": "0.64",
+          "rank": 12
+        },
+        {
+          "hero_id": 13,
+          "name": "劳埃德（管家）",
+          "picks": 126,
+          "pick_rate_percent": "0.49",
+          "rank": 13
+        },
+        {
+          "hero_id": 19,
+          "name": "赫拉（炼金师）",
+          "picks": 85,
+          "pick_rate_percent": "0.33",
+          "rank": 14
+        },
+        {
+          "hero_id": 18,
+          "name": "蓝慈（主教）",
+          "picks": 80,
+          "pick_rate_percent": "0.31",
+          "rank": 15
+        },
+        {
+          "hero_id": 22,
+          "name": "伊拉拉（学生会长）",
+          "picks": 41,
+          "pick_rate_percent": "0.16",
+          "rank": 16
+        },
+        {
+          "hero_id": 12,
+          "name": "伊文（水鬼）",
+          "picks": 40,
+          "pick_rate_percent": "0.16",
+          "rank": 17
+        },
+        {
+          "hero_id": 9,
+          "name": "亨特（猎人）",
+          "picks": 35,
+          "pick_rate_percent": "0.14",
+          "rank": 18
+        },
+        {
+          "hero_id": 4,
+          "name": "托兰（士兵）",
+          "picks": 31,
+          "pick_rate_percent": "0.12",
+          "rank": 19
+        },
+        {
+          "hero_id": 8,
+          "name": "多萝西娅（贵族）",
+          "picks": 27,
+          "pick_rate_percent": "0.11",
+          "rank": 20
+        },
+        {
+          "hero_id": 14,
+          "name": "伊万德（科学家）",
+          "picks": 19,
+          "pick_rate_percent": "0.07",
+          "rank": 21
+        },
+        {
+          "hero_id": 2,
+          "name": "美狄亚（驯兽师）",
+          "picks": 8,
+          "pick_rate_percent": "0.03",
+          "rank": 22
+        }
+      ]
+    }
+  },
+  "source_images": [
+    {
+      "file": "outputs/11-07/微信图片_20261109081940_304_24.png",
+      "sha256": "17b68b5198d3352b41c2aa879995b022851e72126d63ea8353dd65c6c7b5c152"
+    },
+    {
+      "file": "outputs/11-07/微信图片_20261109081941_305_24.png",
+      "sha256": "99c08c366766f66ae93e5a252a65bee4fe758c108028cc402329d287c4d87f98"
+    },
+    {
+      "file": "outputs/11-07/微信图片_20261109081942_306_24.png",
+      "sha256": "368e4d309bb10e0be45f158fb6bf81ab101183a0698ba5cfe7a1f6b7ac2b4473"
+    }
+  ]
+}

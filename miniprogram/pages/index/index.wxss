@@ -1,0 +1,122 @@
+/* 首页：头部总览 */
+.head-row {
+  display: flex;
+  justify-content: space-around;
+}
+.head-item { text-align: center; }
+.head-num {
+  font-size: 44rpx;
+  font-weight: 700;
+  color: #4de2c2;
+}
+.head-label {
+  font-size: 22rpx;
+  color: #7a8199;
+  margin-top: 4rpx;
+}
+.head-meta {
+  margin-top: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16rpx;
+  flex-wrap: wrap;
+}
+.head-card > .muted { margin-top: 12rpx; line-height: 1.6; }
+.head-card > .tag { margin-top: 12rpx; }
+.muted { color: #7a8199; font-size: 22rpx; }
+
+/* 阵营切换 */
+.side-tabs {
+  display: flex;
+  margin: 8rpx 24rpx 0;
+  background: #1b1f2d;
+  border-radius: 16rpx;
+  padding: 8rpx;
+}
+.side-tab {
+  flex: 1;
+  text-align: center;
+  padding: 18rpx 0;
+  font-size: 30rpx;
+  border-radius: 12rpx;
+  color: #7a8199;
+  transition: all 0.2s;
+}
+.side-tab.active.survivor { background: #123a31; color: #4de2c2; }
+.side-tab.active.hunter { background: #3a1712; color: #ff7a5c; }
+
+/* 排序切换 */
+.sort-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 20rpx 32rpx 4rpx;
+  gap: 24rpx;
+}
+.sort-item {
+  font-size: 26rpx;
+  color: #7a8199;
+  padding: 6rpx 20rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid #2a3040;
+}
+.sort-item.on {
+  color: #e8eaf2;
+  background: #2a3040;
+  border-color: #2a3040;
+}
+.sort-tip {
+  width: 100%;
+  font-size: 20rpx;
+  color: #565d75;
+}
+
+/* 角色卡 */
+.role-list { padding-bottom: 40rpx; }
+.role-head {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+.role-rank {
+  width: 44rpx;
+  height: 44rpx;
+  border-radius: 10rpx;
+  background: #2a3040;
+  color: #9aa3bd;
+  font-size: 24rpx;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+}
+.rank-1 { background: #4a3a10; color: #ffd75e; }
+.rank-2 { background: #3d4350; color: #d7dce8; }
+.rank-3 { background: #4a2f1a; color: #e8a06a; }
+.role-name {
+  min-width: 0;
+  word-break: break-all;
+  padding-right: 16rpx;
+  font-size: 32rpx;
+  font-weight: 600;
+  flex: 1;
+}
+.role-picks {
+  font-size: 24rpx;
+  color: #7a8199;
+}
+
+.stat-row {
+  display: flex;
+  align-items: center;
+  margin-top: 14rpx;
+  gap: 20rpx;
+}
+.stat-label {
+  width: 220rpx;
+  font-size: 22rpx;
+  color: #9aa3bd;
+  text-align: right;
+}

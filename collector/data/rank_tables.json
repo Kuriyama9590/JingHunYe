@@ -1,0 +1,356 @@
+{
+  "survivor": [
+    {
+      "no": 0,
+      "accumulate_base_star": 0,
+      "full_star": 3,
+      "accumulate_base_score": 0,
+      "full_score": 25
+    },
+    {
+      "no": 1,
+      "accumulate_base_star": 3,
+      "full_star": 3,
+      "accumulate_base_score": 75,
+      "full_score": 25
+    },
+    {
+      "no": 2,
+      "accumulate_base_star": 6,
+      "full_star": 3,
+      "accumulate_base_score": 150,
+      "full_score": 25
+    },
+    {
+      "no": 3,
+      "accumulate_base_star": 9,
+      "full_star": 3,
+      "accumulate_base_score": 225,
+      "full_score": 25
+    },
+    {
+      "no": 4,
+      "accumulate_base_star": 12,
+      "full_star": 3,
+      "accumulate_base_score": 300,
+      "full_score": 25
+    },
+    {
+      "no": 5,
+      "accumulate_base_star": 15,
+      "full_star": 3,
+      "accumulate_base_score": 375,
+      "full_score": 25
+    },
+    {
+      "no": 6,
+      "accumulate_base_star": 18,
+      "full_star": 4,
+      "accumulate_base_score": 450,
+      "full_score": 25
+    },
+    {
+      "no": 7,
+      "accumulate_base_star": 22,
+      "full_star": 4,
+      "accumulate_base_score": 550,
+      "full_score": 25
+    },
+    {
+      "no": 8,
+      "accumulate_base_star": 26,
+      "full_star": 4,
+      "accumulate_base_score": 650,
+      "full_score": 25
+    },
+    {
+      "no": 9,
+      "accumulate_base_star": 30,
+      "full_star": 4,
+      "accumulate_base_score": 750,
+      "full_score": 25
+    },
+    {
+      "no": 10,
+      "accumulate_base_star": 34,
+      "full_star": 4,
+      "accumulate_base_score": 850,
+      "full_score": 25
+    },
+    {
+      "no": 11,
+      "accumulate_base_star": 38,
+      "full_star": 4,
+      "accumulate_base_score": 950,
+      "full_score": 25
+    },
+    {
+      "no": 12,
+      "accumulate_base_star": 42,
+      "full_star": 4,
+      "accumulate_base_score": 1050,
+      "full_score": 25
+    },
+    {
+      "no": 13,
+      "accumulate_base_star": 46,
+      "full_star": 4,
+      "accumulate_base_score": 1150,
+      "full_score": 25
+    },
+    {
+      "no": 14,
+      "accumulate_base_star": 50,
+      "full_star": 5,
+      "accumulate_base_score": 1250,
+      "full_score": 25
+    },
+    {
+      "no": 15,
+      "accumulate_base_star": 55,
+      "full_star": 5,
+      "accumulate_base_score": 1375,
+      "full_score": 25
+    },
+    {
+      "no": 16,
+      "accumulate_base_star": 60,
+      "full_star": 5,
+      "accumulate_base_score": 1500,
+      "full_score": 25
+    },
+    {
+      "no": 17,
+      "accumulate_base_star": 65,
+      "full_star": 5,
+      "accumulate_base_score": 1625,
+      "full_score": 25
+    },
+    {
+      "no": 18,
+      "accumulate_base_star": 70,
+      "full_star": 5,
+      "accumulate_base_score": 1750,
+      "full_score": 25
+    },
+    {
+      "no": 19,
+      "accumulate_base_star": 75,
+      "full_star": 5,
+      "accumulate_base_score": 1875,
+      "full_score": 25
+    },
+    {
+      "no": 20,
+      "accumulate_base_star": 80,
+      "full_star": 5,
+      "accumulate_base_score": 2000,
+      "full_score": 25
+    },
+    {
+      "no": 21,
+      "accumulate_base_star": 85,
+      "full_star": 5,
+      "accumulate_base_score": 2125,
+      "full_score": 25
+    },
+    {
+      "no": 22,
+      "accumulate_base_star": 90,
+      "full_star": 5,
+      "accumulate_base_score": 2250,
+      "full_score": 25
+    },
+    {
+      "no": 23,
+      "accumulate_base_star": 95,
+      "full_star": 5,
+      "accumulate_base_score": 2375,
+      "full_score": 25
+    },
+    {
+      "no": 24,
+      "accumulate_base_star": 100,
+      "full_star": 0,
+      "accumulate_base_score": 2500,
+      "full_score": 25
+    }
+  ],
+  "hunter": [
+    {
+      "no": 0,
+      "accumulate_base_star": 0,
+      "full_star": 3,
+      "accumulate_base_score": 0,
+      "full_score": 25
+    },
+    {
+      "no": 1,
+      "accumulate_base_star": 3,
+      "full_star": 3,
+      "accumulate_base_score": 75,
+      "full_score": 25
+    },
+    {
+      "no": 2,
+      "accumulate_base_star": 6,
+      "full_star": 3,
+      "accumulate_base_score": 150,
+      "full_score": 25
+    },
+    {
+      "no": 3,
+      "accumulate_base_star": 9,
+      "full_star": 3,
+      "accumulate_base_score": 225,
+      "full_score": 25
+    },
+    {
+      "no": 4,
+      "accumulate_base_star": 12,
+      "full_star": 3,
+      "accumulate_base_score": 300,
+      "full_score": 25
+    },
+    {
+      "no": 5,
+      "accumulate_base_star": 15,
+      "full_star": 3,
+      "accumulate_base_score": 375,
+      "full_score": 25
+    },
+    {
+      "no": 6,
+      "accumulate_base_star": 18,
+      "full_star": 4,
+      "accumulate_base_score": 450,
+      "full_score": 25
+    },
+    {
+      "no": 7,
+      "accumulate_base_star": 22,
+      "full_star": 4,
+      "accumulate_base_score": 550,
+      "full_score": 25
+    },
+    {
+      "no": 8,
+      "accumulate_base_star": 26,
+      "full_star": 4,
+      "accumulate_base_score": 650,
+      "full_score": 25
+    },
+    {
+      "no": 9,
+      "accumulate_base_star": 30,
+      "full_star": 4,
+      "accumulate_base_score": 750,
+      "full_score": 25
+    },
+    {
+      "no": 10,
+      "accumulate_base_star": 34,
+      "full_star": 4,
+      "accumulate_base_score": 850,
+      "full_score": 25
+    },
+    {
+      "no": 11,
+      "accumulate_base_star": 38,
+      "full_star": 4,
+      "accumulate_base_score": 950,
+      "full_score": 25
+    },
+    {
+      "no": 12,
+      "accumulate_base_star": 42,
+      "full_star": 4,
+      "accumulate_base_score": 1050,
+      "full_score": 25
+    },
+    {
+      "no": 13,
+      "accumulate_base_star": 46,
+      "full_star": 4,
+      "accumulate_base_score": 1150,
+      "full_score": 25
+    },
+    {
+      "no": 14,
+      "accumulate_base_star": 50,
+      "full_star": 5,
+      "accumulate_base_score": 1250,
+      "full_score": 25
+    },
+    {
+      "no": 15,
+      "accumulate_base_star": 55,
+      "full_star": 5,
+      "accumulate_base_score": 1375,
+      "full_score": 25
+    },
+    {
+      "no": 16,
+      "accumulate_base_star": 60,
+      "full_star": 5,
+      "accumulate_base_score": 1500,
+      "full_score": 25
+    },
+    {
+      "no": 17,
+      "accumulate_base_star": 65,
+      "full_star": 5,
+      "accumulate_base_score": 1625,
+      "full_score": 25
+    },
+    {
+      "no": 18,
+      "accumulate_base_star": 70,
+      "full_star": 5,
+      "accumulate_base_score": 1750,
+      "full_score": 25
+    },
+    {
+      "no": 19,
+      "accumulate_base_star": 75,
+      "full_star": 5,
+      "accumulate_base_score": 1875,
+      "full_score": 25
+    },
+    {
+      "no": 20,
+      "accumulate_base_star": 80,
+      "full_star": 5,
+      "accumulate_base_score": 2000,
+      "full_score": 25
+    },
+    {
+      "no": 21,
+      "accumulate_base_star": 85,
+      "full_star": 5,
+      "accumulate_base_score": 2125,
+      "full_score": 25
+    },
+    {
+      "no": 22,
+      "accumulate_base_star": 90,
+      "full_star": 5,
+      "accumulate_base_score": 2250,
+      "full_score": 25
+    },
+    {
+      "no": 23,
+      "accumulate_base_star": 95,
+      "full_star": 5,
+      "accumulate_base_score": 2375,
+      "full_score": 25
+    },
+    {
+      "no": 24,
+      "accumulate_base_star": 100,
+      "full_star": 0,
+      "accumulate_base_score": 2500,
+      "full_score": 25
+    }
+  ]
+}

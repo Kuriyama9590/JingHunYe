@@ -1,0 +1,512 @@
+{
+  "as_of": "2026-11-20",
+  "week_start": "2026-11-16",
+  "collection_first_date": "2026-11-16",
+  "collection_last_date": "2026-11-20",
+  "actual_first_start": "2026-11-02T19:38:44+08:00",
+  "actual_last_start": "2026-11-19T23:00:12+08:00",
+  "sources": [
+    {
+      "batch": "20261116_144035",
+      "collection_date": "2026-11-16",
+      "status": "archived_with_missing_details",
+      "valid_games": 3044,
+      "new_games": 3044,
+      "hunter_board_size": 300,
+      "unavailable_details": 2,
+      "board_hunter_picks": 1151,
+      "new_board_hunter_picks": 1151
+    },
+    {
+      "batch": "20261117_155012",
+      "collection_date": "2026-11-17",
+      "status": "complete",
+      "valid_games": 3128,
+      "new_games": 1788,
+      "hunter_board_size": 300,
+      "unavailable_details": 0,
+      "board_hunter_picks": 1290,
+      "new_board_hunter_picks": 729
+    },
+    {
+      "batch": "20261118_162047",
+      "collection_date": "2026-11-18",
+      "status": "complete",
+      "valid_games": 3008,
+      "new_games": 1659,
+      "hunter_board_size": 300,
+      "unavailable_details": 0,
+      "board_hunter_picks": 1254,
+      "new_board_hunter_picks": 632
+    },
+    {
+      "batch": "20261120_123210",
+      "collection_date": "2026-11-20",
+      "status": "complete",
+      "valid_games": 3066,
+      "new_games": 2326,
+      "hunter_board_size": 300,
+      "unavailable_details": 0,
+      "board_hunter_picks": 1264,
+      "new_board_hunter_picks": 1104
+    }
+  ],
+  "overall": {
+    "games": 8817,
+    "hunter_win": {
+      "count": 3757,
+      "percent": "42.61"
+    },
+    "draw": {
+      "count": 738,
+      "percent": "8.37"
+    },
+    "escape_win": {
+      "count": 4322,
+      "percent": "49.02"
+    }
+  },
+  "maps": [
+    {
+      "map_id": 5000110,
+      "name": "惊魂马戏团",
+      "games": 2200,
+      "hunter_win": {
+        "count": 1038,
+        "percent": "47.18"
+      },
+      "draw": {
+        "count": 185,
+        "percent": "8.41"
+      },
+      "escape_win": {
+        "count": 977,
+        "percent": "44.41"
+      },
+      "hunter_picks": 936,
+      "hunter_roles": [
+        {
+          "rank": 1,
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "picks": 270,
+          "percent": "28.85"
+        },
+        {
+          "rank": 2,
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "picks": 152,
+          "percent": "16.24"
+        },
+        {
+          "rank": 3,
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "picks": 127,
+          "percent": "13.57"
+        },
+        {
+          "rank": 4,
+          "hero_id": 12,
+          "name": "沈昭（少盟主）",
+          "picks": 83,
+          "percent": "8.87"
+        },
+        {
+          "rank": 5,
+          "hero_id": 4,
+          "name": "艾琳（魔警）",
+          "picks": 70,
+          "percent": "7.48"
+        },
+        {
+          "rank": 6,
+          "hero_id": 11,
+          "name": "贝琳达（画中女郎）",
+          "picks": 62,
+          "percent": "6.62"
+        },
+        {
+          "rank": 7,
+          "hero_id": 5,
+          "name": "雷蒙德（困兽）",
+          "picks": 58,
+          "percent": "6.20"
+        },
+        {
+          "rank": 8,
+          "hero_id": 10,
+          "name": "桃乐丝（转校生）",
+          "picks": 52,
+          "percent": "5.56"
+        },
+        {
+          "rank": 9,
+          "hero_id": 6,
+          "name": "佩姬（冥蛇）",
+          "picks": 38,
+          "percent": "4.06"
+        },
+        {
+          "rank": 10,
+          "hero_id": 2,
+          "name": "阿巴（怨灵小丑）",
+          "picks": 16,
+          "percent": "1.71"
+        },
+        {
+          "rank": 11,
+          "hero_id": 3,
+          "name": "莫比（疯象）",
+          "picks": 8,
+          "percent": "0.85"
+        }
+      ],
+      "players_with_hunter_picks": 204,
+      "games_with_hunter_picks": 727
+    },
+    {
+      "map_id": 5000210,
+      "name": "惊魂火车站",
+      "games": 2198,
+      "hunter_win": {
+        "count": 788,
+        "percent": "35.85"
+      },
+      "draw": {
+        "count": 180,
+        "percent": "8.19"
+      },
+      "escape_win": {
+        "count": 1230,
+        "percent": "55.96"
+      },
+      "hunter_picks": 852,
+      "hunter_roles": [
+        {
+          "rank": 1,
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "picks": 175,
+          "percent": "20.54"
+        },
+        {
+          "rank": 2,
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "picks": 173,
+          "percent": "20.31"
+        },
+        {
+          "rank": 3,
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "picks": 101,
+          "percent": "11.85"
+        },
+        {
+          "rank": 4,
+          "hero_id": 12,
+          "name": "沈昭（少盟主）",
+          "picks": 92,
+          "percent": "10.80"
+        },
+        {
+          "rank": 5,
+          "hero_id": 5,
+          "name": "雷蒙德（困兽）",
+          "picks": 73,
+          "percent": "8.57"
+        },
+        {
+          "rank": 6,
+          "hero_id": 11,
+          "name": "贝琳达（画中女郎）",
+          "picks": 64,
+          "percent": "7.51"
+        },
+        {
+          "rank": 7,
+          "hero_id": 4,
+          "name": "艾琳（魔警）",
+          "picks": 59,
+          "percent": "6.92"
+        },
+        {
+          "rank": 8,
+          "hero_id": 10,
+          "name": "桃乐丝（转校生）",
+          "picks": 50,
+          "percent": "5.87"
+        },
+        {
+          "rank": 9,
+          "hero_id": 6,
+          "name": "佩姬（冥蛇）",
+          "picks": 31,
+          "percent": "3.64"
+        },
+        {
+          "rank": 10,
+          "hero_id": 3,
+          "name": "莫比（疯象）",
+          "picks": 21,
+          "percent": "2.46"
+        },
+        {
+          "rank": 11,
+          "hero_id": 2,
+          "name": "阿巴（怨灵小丑）",
+          "picks": 10,
+          "percent": "1.17"
+        },
+        {
+          "rank": 12,
+          "hero_id": 1,
+          "name": "斯黛拉（哑女）",
+          "picks": 3,
+          "percent": "0.35"
+        }
+      ],
+      "players_with_hunter_picks": 201,
+      "games_with_hunter_picks": 666
+    },
+    {
+      "map_id": 5000310,
+      "name": "惊魂码头",
+      "games": 2250,
+      "hunter_win": {
+        "count": 938,
+        "percent": "41.69"
+      },
+      "draw": {
+        "count": 189,
+        "percent": "8.40"
+      },
+      "escape_win": {
+        "count": 1123,
+        "percent": "49.91"
+      },
+      "hunter_picks": 976,
+      "hunter_roles": [
+        {
+          "rank": 1,
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "picks": 235,
+          "percent": "24.08"
+        },
+        {
+          "rank": 2,
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "picks": 172,
+          "percent": "17.62"
+        },
+        {
+          "rank": 3,
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "picks": 143,
+          "percent": "14.65"
+        },
+        {
+          "rank": 4,
+          "hero_id": 5,
+          "name": "雷蒙德（困兽）",
+          "picks": 93,
+          "percent": "9.53"
+        },
+        {
+          "rank": 5,
+          "hero_id": 12,
+          "name": "沈昭（少盟主）",
+          "picks": 80,
+          "percent": "8.20"
+        },
+        {
+          "rank": 6,
+          "hero_id": 4,
+          "name": "艾琳（魔警）",
+          "picks": 71,
+          "percent": "7.27"
+        },
+        {
+          "rank": 7,
+          "hero_id": 10,
+          "name": "桃乐丝（转校生）",
+          "picks": 62,
+          "percent": "6.35"
+        },
+        {
+          "rank": 7,
+          "hero_id": 11,
+          "name": "贝琳达（画中女郎）",
+          "picks": 62,
+          "percent": "6.35"
+        },
+        {
+          "rank": 9,
+          "hero_id": 2,
+          "name": "阿巴（怨灵小丑）",
+          "picks": 27,
+          "percent": "2.77"
+        },
+        {
+          "rank": 10,
+          "hero_id": 6,
+          "name": "佩姬（冥蛇）",
+          "picks": 22,
+          "percent": "2.25"
+        },
+        {
+          "rank": 11,
+          "hero_id": 3,
+          "name": "莫比（疯象）",
+          "picks": 6,
+          "percent": "0.61"
+        },
+        {
+          "rank": 12,
+          "hero_id": 1,
+          "name": "斯黛拉（哑女）",
+          "picks": 3,
+          "percent": "0.31"
+        }
+      ],
+      "players_with_hunter_picks": 197,
+      "games_with_hunter_picks": 761
+    },
+    {
+      "map_id": 5000410,
+      "name": "惊魂不夜楼",
+      "games": 2169,
+      "hunter_win": {
+        "count": 993,
+        "percent": "45.78"
+      },
+      "draw": {
+        "count": 184,
+        "percent": "8.48"
+      },
+      "escape_win": {
+        "count": 992,
+        "percent": "45.74"
+      },
+      "hunter_picks": 852,
+      "hunter_roles": [
+        {
+          "rank": 1,
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "picks": 211,
+          "percent": "24.77"
+        },
+        {
+          "rank": 2,
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "picks": 150,
+          "percent": "17.61"
+        },
+        {
+          "rank": 3,
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "picks": 130,
+          "percent": "15.26"
+        },
+        {
+          "rank": 4,
+          "hero_id": 12,
+          "name": "沈昭（少盟主）",
+          "picks": 71,
+          "percent": "8.33"
+        },
+        {
+          "rank": 5,
+          "hero_id": 5,
+          "name": "雷蒙德（困兽）",
+          "picks": 69,
+          "percent": "8.10"
+        },
+        {
+          "rank": 6,
+          "hero_id": 11,
+          "name": "贝琳达（画中女郎）",
+          "picks": 65,
+          "percent": "7.63"
+        },
+        {
+          "rank": 7,
+          "hero_id": 4,
+          "name": "艾琳（魔警）",
+          "picks": 58,
+          "percent": "6.81"
+        },
+        {
+          "rank": 8,
+          "hero_id": 10,
+          "name": "桃乐丝（转校生）",
+          "picks": 49,
+          "percent": "5.75"
+        },
+        {
+          "rank": 9,
+          "hero_id": 6,
+          "name": "佩姬（冥蛇）",
+          "picks": 31,
+          "percent": "3.64"
+        },
+        {
+          "rank": 10,
+          "hero_id": 2,
+          "name": "阿巴（怨灵小丑）",
+          "picks": 11,
+          "percent": "1.29"
+        },
+        {
+          "rank": 11,
+          "hero_id": 3,
+          "name": "莫比（疯象）",
+          "picks": 6,
+          "percent": "0.70"
+        },
+        {
+          "rank": 12,
+          "hero_id": 1,
+          "name": "斯黛拉（哑女）",
+          "picks": 1,
+          "percent": "0.12"
+        }
+      ],
+      "players_with_hunter_picks": 198,
+      "games_with_hunter_picks": 670
+    }
+  ],
+  "board_hunter_sample": {
+    "board_players": 329,
+    "public_players": 218,
+    "players_with_picks": 209,
+    "games_with_picks": 2824,
+    "picks": 3616,
+    "deduplication_key": [
+      "battle_id",
+      "avatar_id"
+    ]
+  },
+  "game_scope": "按北京时间采集日期选取本周各验收批次，纳入其中所有已核验的完整真人巅峰 2v8。样本来自两榜公开战绩，包括早于本周开局的对局，按对局 ID 跨批去重。",
+  "partial_batch_definition": "对验收标记为缺失部分详情的批次，仅纳入有完整记录且通过核验的有效对局。",
+  "outcome_definition": "追捕胜、平局、逃生胜各自除以同一范围的有效局数。总体按全部有效局计算。",
+  "difference_definition": "胜率差以未取整的原始比例之差计算，最后显示到小数点后两位。",
+  "pick_definition": "逐批核对采集时的追捕榜与同批本人公开战绩，只计本人担任追捕的有效选角。同一玩家同一场跨批只计一次，两个符合条件的玩家同场各计一次。选用占比＝角色在本图的选用次数÷本图所有符合条件的选角次数，同次数并列。",
+  "displayed_hunter_rank_limit": 5,
+  "images": {
+    "01_总体追逃胜率.png": "32c723b0fe78ac44fddef50767d99416e6cc11a813bc9c31b458f3f4f39e6314",
+    "02_惊魂马戏团.png": "a29d5a8cffedadaa8ddc1b9b2ef48cce3e1b115fabe84a682d210bd5bd6a5d58",
+    "03_惊魂火车站.png": "8cfc3c4fabfe7770b91a63fc24b9c8f8f23357d537d2fac7cd3d1bd547e23db6",
+    "04_惊魂码头.png": "58f40fff1c303fbaa36b585d342fe1a934f7f20ddb97cd7511912122288b3e52",
+    "05_惊魂不夜楼.png": "af91607539821a15a51bb9104d506f21f7159edf9f12d36ba0d3678c6aa7346f"
+  }
+}

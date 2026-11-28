@@ -1,0 +1,23 @@
+{
+  "creation_method": "built-in image generation and image editing",
+  "steps": [
+    {
+      "output": "hero_new_hunters_v1.png",
+      "tool": "built-in image generation",
+      "sha256": "ff9effc2a4c69b8cc3149a24a9893446a6616988021917b97fc5b8cf8eaff675",
+      "prompt_summary": "Edit the previous cover into a new portrait 3:4 cinematic game cover. Replace the three large hunters with Belinda / Lady in the Painting, Shen Zhao and Dorothy using their original game cards as identity references. Belinda is central with blue-gray skin, galaxy witch hat and black-gold dress. Shen Zhao wears a black-gold military cap and uniform with a fiery eye accent. Dorothy has white hair, red rabbit ears, red-and-white outfit and a white rabbit doll. Rebuild the background as a vast haunted Victorian portrait gallery with broken stained glass, gilt frames, chandeliers, velvet and violet/emerald mist. Keep the three existing chibi survivors at the lower foreground for this intermediate step. Reserve the upper 34 percent for title and date. Polished painted 3D game illustration, no text or logos."
+    },
+    {
+      "output": "hero_three_survivors_v2.png",
+      "tool": "built-in image generation edit",
+      "sha256": "5f1cd8f2db0c67d91bb0ef460222c9fb2cad72e0c476d6a17d68f375d99e5597",
+      "prompt_summary": "Precisely edit the new haunted gallery cover. Replace only the three small lower foreground chibi survivors with Newsboy, Medium and Black Fist in left-to-right order, using the supplied original game icons. Newsboy has pink-brown hair, brown cap, round glasses, camera and satchel. Medium has a purple-gold ceremonial hat, closed eyes, luminous orb and cyan spirit flames. Black Fist has mint-yellow hair and dark purple-gold fighter outfit. Preserve all three new hunters, their identities, faces, hats, costumes, poses and positions, the haunted gallery background, lighting, palette and upper title-ready negative space. No additional people, text or frames."
+    },
+    {
+      "output": "hero_eight_characters_v3.png",
+      "tool": "built-in image generation edit",
+      "prompt": "Edit image 1 with one specific change to the lower foreground character lineup. It currently has three small chibi survivors, Newsboy on the left, Medium in the center and Black Fist on the right. Keep all three of these exact characters and add two more supplied chibi characters so there are exactly FIVE small survivors in one gently arched row. Use this exact left-to-right order: Newsboy, Medium, Black Fist, Miner, Magician. Rebalance and slightly reduce the small characters to fit all five across the lower foreground with even spacing, all faces, heads and distinctive props clearly visible and comfortably within the left and right edges. They should look equally important and retain the original cute compact chibi proportions, distinct from the large hunters. Image 2 is the Miner: short brown hair, bronze goggles perched on head, white shirt collar, dark mining outfit, holding a square dark hammer/pick tool. Image 3 is the Magician: purple hair, oversized high purple top hat with playing-card band and little white rabbit/skull-like ornament, pale face with one narrowed purple eye, dark violet cloak, holding playing cards. Match their reference colors, silhouettes, accessories and face design closely. Keep the existing Newsboy's pink-brown hair, brown cap, round glasses, camera and satchel. Keep the existing Medium's broad purple-gold ceremonial hat, closed eyes, luminous orb and cyan spirit flames. Keep the existing Black Fist's mint-yellow hair and purple-gold fighter outfit. Preserve the three large hunter characters, their faces, poses, costumes, framing and scale exactly as image 1. Preserve the haunted portrait gallery background, new location, chandeliers, stained glass, gilded frames, velvet, blue-green and purple atmosphere, upper title-ready negative space, overall composition and lighting. Portrait 3:4 high-resolution polished fantasy game cover artwork. Exactly three large hunters plus exactly five small survivor characters. No additional people, lettering, numbers, logos, watermark, character labels or frames.",
+      "sha256": "d8dacaac0fdd4cdfa9467bac4e5bec2992057b00139b592ac9c70e9c9e4858e2"
+    }
+  ]
+}

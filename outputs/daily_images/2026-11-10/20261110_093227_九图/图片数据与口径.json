@@ -1,0 +1,8382 @@
+{
+  "schema_version": 1,
+  "run_id": "20261110_093227",
+  "snapshot_date": "2026-11-10",
+  "collection_started_at": "2026-11-10T09:35:46.694214+08:00",
+  "collected_at": "2026-11-10T11:28:02.585856+08:00",
+  "policy_version": "all-participants-no-ai-1347-v2",
+  "scope": "当天单批采集的最近可查公开战绩涉及对局，去重后统计全部参赛者",
+  "date_definition": "北京时间采集日期，不是对局发生日期；不合并往日快照",
+  "pick_rate_definition": "角色出场人次 / 本阵营总人次；同局重复角色逐人累计",
+  "match_count": 3150,
+  "participant_picks": 31500,
+  "daily_roster_audit": {
+    "file": "每日榜单核验.json",
+    "sha256": "9dc97b52a02754280583c4ddd62b2a8a8c5d4132e95a49da6c7d75c5badbc08e"
+  },
+  "full_response_archive": {
+    "file": "rank_battles_full.jsonl",
+    "sha256": "12b7f4b9a3df300f2d3ab746a4e1c442b02bf367098c84706b7fb910cac9e23e",
+    "unique_battles": 4564,
+    "player_records": 45640,
+    "field_paths": 196
+  },
+  "top_each": 300,
+  "leaderboard_players": 599,
+  "public_players": 305,
+  "unavailable_players": 294,
+  "battle_time_min": "2026-10-27T21:45:04+08:00",
+  "battle_time_max": "2026-11-09T23:00:14+08:00",
+  "sides": {
+    "hunter": {
+      "sample_picks": 6300,
+      "roles": [
+        {
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "picks": 2041,
+          "pick_rate_percent": "32.40",
+          "rank": 1,
+          "change_status": "compared",
+          "previous_rank": 1,
+          "previous_pick_rate_percent": "32.48",
+          "rank_change": 0,
+          "rate_change_pp": "-0.08"
+        },
+        {
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "picks": 1437,
+          "pick_rate_percent": "22.81",
+          "rank": 2,
+          "change_status": "compared",
+          "previous_rank": 2,
+          "previous_pick_rate_percent": "23.12",
+          "rank_change": 0,
+          "rate_change_pp": "-0.31"
+        },
+        {
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "picks": 871,
+          "pick_rate_percent": "13.83",
+          "rank": 3,
+          "change_status": "compared",
+          "previous_rank": 3,
+          "previous_pick_rate_percent": "14.27",
+          "rank_change": 0,
+          "rate_change_pp": "-0.44"
+        },
+        {
+          "hero_id": 10,
+          "name": "桃乐丝（转校生）",
+          "picks": 395,
+          "pick_rate_percent": "6.27",
+          "rank": 4,
+          "change_status": "compared",
+          "previous_rank": 4,
+          "previous_pick_rate_percent": "6.48",
+          "rank_change": 0,
+          "rate_change_pp": "-0.21"
+        },
+        {
+          "hero_id": 11,
+          "name": "贝琳达（画中女郎）",
+          "picks": 351,
+          "pick_rate_percent": "5.57",
+          "rank": 5,
+          "change_status": "compared",
+          "previous_rank": 5,
+          "previous_pick_rate_percent": "5.03",
+          "rank_change": 0,
+          "rate_change_pp": "0.54"
+        },
+        {
+          "hero_id": 5,
+          "name": "雷蒙德（困兽）",
+          "picks": 279,
+          "pick_rate_percent": "4.43",
+          "rank": 6,
+          "change_status": "compared",
+          "previous_rank": 6,
+          "previous_pick_rate_percent": "4.81",
+          "rank_change": 0,
+          "rate_change_pp": "-0.38"
+        },
+        {
+          "hero_id": 12,
+          "name": "沈昭（少盟主）",
+          "picks": 268,
+          "pick_rate_percent": "4.25",
+          "rank": 7,
+          "change_status": "compared",
+          "previous_rank": 8,
+          "previous_pick_rate_percent": "3.59",
+          "rank_change": 1,
+          "rate_change_pp": "0.66"
+        },
+        {
+          "hero_id": 4,
+          "name": "艾琳（魔警）",
+          "picks": 229,
+          "pick_rate_percent": "3.63",
+          "rank": 8,
+          "change_status": "compared",
+          "previous_rank": 7,
+          "previous_pick_rate_percent": "3.69",
+          "rank_change": -1,
+          "rate_change_pp": "-0.06"
+        },
+        {
+          "hero_id": 6,
+          "name": "佩姬（冥蛇）",
+          "picks": 226,
+          "pick_rate_percent": "3.59",
+          "rank": 9,
+          "change_status": "compared",
+          "previous_rank": 9,
+          "previous_pick_rate_percent": "3.31",
+          "rank_change": 0,
+          "rate_change_pp": "0.28"
+        },
+        {
+          "hero_id": 2,
+          "name": "阿巴（怨灵小丑）",
+          "picks": 91,
+          "pick_rate_percent": "1.44",
+          "rank": 10,
+          "change_status": "compared",
+          "previous_rank": 10,
+          "previous_pick_rate_percent": "1.58",
+          "rank_change": 0,
+          "rate_change_pp": "-0.14"
+        },
+        {
+          "hero_id": 3,
+          "name": "莫比（疯象）",
+          "picks": 72,
+          "pick_rate_percent": "1.14",
+          "rank": 11,
+          "change_status": "compared",
+          "previous_rank": 11,
+          "previous_pick_rate_percent": "1.01",
+          "rank_change": 0,
+          "rate_change_pp": "0.13"
+        },
+        {
+          "hero_id": 1,
+          "name": "斯黛拉（哑女）",
+          "picks": 40,
+          "pick_rate_percent": "0.63",
+          "rank": 12,
+          "change_status": "compared",
+          "previous_rank": 12,
+          "previous_pick_rate_percent": "0.63",
+          "rank_change": 0,
+          "rate_change_pp": "0.00"
+        }
+      ]
+    },
+    "survivor": {
+      "sample_picks": 25200,
+      "roles": [
+        {
+          "hero_id": 5,
+          "name": "卢修斯（矿工）",
+          "picks": 5714,
+          "pick_rate_percent": "22.67",
+          "rank": 1,
+          "change_status": "compared",
+          "previous_rank": 1,
+          "previous_pick_rate_percent": "22.63",
+          "rank_change": 0,
+          "rate_change_pp": "0.04"
+        },
+        {
+          "hero_id": 11,
+          "name": "米隆（报童）",
+          "picks": 3141,
+          "pick_rate_percent": "12.46",
+          "rank": 2,
+          "change_status": "compared",
+          "previous_rank": 2,
+          "previous_pick_rate_percent": "12.51",
+          "rank_change": 0,
+          "rate_change_pp": "-0.05"
+        },
+        {
+          "hero_id": 20,
+          "name": "比努斯（行刑官）",
+          "picks": 3127,
+          "pick_rate_percent": "12.41",
+          "rank": 3,
+          "change_status": "compared",
+          "previous_rank": 3,
+          "previous_pick_rate_percent": "12.42",
+          "rank_change": 0,
+          "rate_change_pp": "-0.01"
+        },
+        {
+          "hero_id": 17,
+          "name": "曦（灵媒）",
+          "picks": 3097,
+          "pick_rate_percent": "12.29",
+          "rank": 4,
+          "change_status": "compared",
+          "previous_rank": 4,
+          "previous_pick_rate_percent": "12.26",
+          "rank_change": 0,
+          "rate_change_pp": "0.03"
+        },
+        {
+          "hero_id": 6,
+          "name": "桑吉斯（医生）",
+          "picks": 3089,
+          "pick_rate_percent": "12.26",
+          "rank": 5,
+          "change_status": "compared",
+          "previous_rank": 5,
+          "previous_pick_rate_percent": "12.20",
+          "rank_change": 0,
+          "rate_change_pp": "0.06"
+        },
+        {
+          "hero_id": 16,
+          "name": "歌萝佩（船长）",
+          "picks": 2975,
+          "pick_rate_percent": "11.81",
+          "rank": 6,
+          "change_status": "compared",
+          "previous_rank": 6,
+          "previous_pick_rate_percent": "11.83",
+          "rank_change": 0,
+          "rate_change_pp": "-0.02"
+        },
+        {
+          "hero_id": 7,
+          "name": "克莱蕾（魔术师）",
+          "picks": 1422,
+          "pick_rate_percent": "5.64",
+          "rank": 7,
+          "change_status": "compared",
+          "previous_rank": 7,
+          "previous_pick_rate_percent": "5.47",
+          "rank_change": 0,
+          "rate_change_pp": "0.17"
+        },
+        {
+          "hero_id": 15,
+          "name": "瓦格纳（黑拳）",
+          "picks": 884,
+          "pick_rate_percent": "3.51",
+          "rank": 8,
+          "change_status": "compared",
+          "previous_rank": 8,
+          "previous_pick_rate_percent": "3.88",
+          "rank_change": 0,
+          "rate_change_pp": "-0.37"
+        },
+        {
+          "hero_id": 3,
+          "name": "莉莉丝（舞女）",
+          "picks": 458,
+          "pick_rate_percent": "1.82",
+          "rank": 9,
+          "change_status": "compared",
+          "previous_rank": 10,
+          "previous_pick_rate_percent": "1.80",
+          "rank_change": 1,
+          "rate_change_pp": "0.02"
+        },
+        {
+          "hero_id": 10,
+          "name": "苏（爆破师）",
+          "picks": 447,
+          "pick_rate_percent": "1.77",
+          "rank": 10,
+          "change_status": "compared",
+          "previous_rank": 9,
+          "previous_pick_rate_percent": "1.83",
+          "rank_change": -1,
+          "rate_change_pp": "-0.06"
+        },
+        {
+          "hero_id": 23,
+          "name": "小阿娇（歌女）",
+          "picks": 221,
+          "pick_rate_percent": "0.88",
+          "rank": 11,
+          "change_status": "compared",
+          "previous_rank": 11,
+          "previous_pick_rate_percent": "0.80",
+          "rank_change": 0,
+          "rate_change_pp": "0.08"
+        },
+        {
+          "hero_id": 13,
+          "name": "劳埃德（管家）",
+          "picks": 142,
+          "pick_rate_percent": "0.56",
+          "rank": 12,
+          "change_status": "compared",
+          "previous_rank": 13,
+          "previous_pick_rate_percent": "0.49",
+          "rank_change": 1,
+          "rate_change_pp": "0.07"
+        },
+        {
+          "hero_id": 24,
+          "name": "陈横（车夫）",
+          "picks": 116,
+          "pick_rate_percent": "0.46",
+          "rank": 13,
+          "change_status": "compared",
+          "previous_rank": 12,
+          "previous_pick_rate_percent": "0.56",
+          "rank_change": -1,
+          "rate_change_pp": "-0.10"
+        },
+        {
+          "hero_id": 18,
+          "name": "蓝慈（主教）",
+          "picks": 74,
+          "pick_rate_percent": "0.29",
+          "rank": 14,
+          "change_status": "compared",
+          "previous_rank": 14,
+          "previous_pick_rate_percent": "0.31",
+          "rank_change": 0,
+          "rate_change_pp": "-0.02"
+        },
+        {
+          "hero_id": 19,
+          "name": "赫拉（炼金师）",
+          "picks": 72,
+          "pick_rate_percent": "0.29",
+          "rank": 15,
+          "change_status": "compared",
+          "previous_rank": 15,
+          "previous_pick_rate_percent": "0.22",
+          "rank_change": 0,
+          "rate_change_pp": "0.07"
+        },
+        {
+          "hero_id": 22,
+          "name": "伊拉拉（学生会长）",
+          "picks": 51,
+          "pick_rate_percent": "0.20",
+          "rank": 16,
+          "change_status": "compared",
+          "previous_rank": 16,
+          "previous_pick_rate_percent": "0.19",
+          "rank_change": 0,
+          "rate_change_pp": "0.01"
+        },
+        {
+          "hero_id": 9,
+          "name": "亨特（猎人）",
+          "picks": 44,
+          "pick_rate_percent": "0.17",
+          "rank": 17,
+          "change_status": "compared",
+          "previous_rank": 17,
+          "previous_pick_rate_percent": "0.17",
+          "rank_change": 0,
+          "rate_change_pp": "0.00"
+        },
+        {
+          "hero_id": 4,
+          "name": "托兰（士兵）",
+          "picks": 39,
+          "pick_rate_percent": "0.15",
+          "rank": 18,
+          "change_status": "compared",
+          "previous_rank": 19,
+          "previous_pick_rate_percent": "0.13",
+          "rank_change": 1,
+          "rate_change_pp": "0.02"
+        },
+        {
+          "hero_id": 12,
+          "name": "伊文（水鬼）",
+          "picks": 39,
+          "pick_rate_percent": "0.15",
+          "rank": 18,
+          "change_status": "compared",
+          "previous_rank": 18,
+          "previous_pick_rate_percent": "0.14",
+          "rank_change": 0,
+          "rate_change_pp": "0.01"
+        },
+        {
+          "hero_id": 14,
+          "name": "伊万德（科学家）",
+          "picks": 21,
+          "pick_rate_percent": "0.08",
+          "rank": 20,
+          "change_status": "compared",
+          "previous_rank": 20,
+          "previous_pick_rate_percent": "0.07",
+          "rank_change": 0,
+          "rate_change_pp": "0.01"
+        },
+        {
+          "hero_id": 8,
+          "name": "多萝西娅（贵族）",
+          "picks": 17,
+          "pick_rate_percent": "0.07",
+          "rank": 21,
+          "change_status": "compared",
+          "previous_rank": 21,
+          "previous_pick_rate_percent": "0.06",
+          "rank_change": 0,
+          "rate_change_pp": "0.01"
+        },
+        {
+          "hero_id": 2,
+          "name": "美狄亚（驯兽师）",
+          "picks": 10,
+          "pick_rate_percent": "0.04",
+          "rank": 22,
+          "change_status": "compared",
+          "previous_rank": 22,
+          "previous_pick_rate_percent": "0.05",
+          "rank_change": 0,
+          "rate_change_pp": "-0.01"
+        }
+      ]
+    }
+  },
+  "supplemental_statistics": {
+    "schema_version": 1,
+    "metric_semantics_version": "full-response-per-pick-v3",
+    "run_id": "20261110_093227",
+    "match_count": 3150,
+    "participant_picks": 31500,
+    "archive_provenance": {
+      "file": "rank_battles_full.jsonl",
+      "sha256": "12b7f4b9a3df300f2d3ab746a4e1c442b02bf367098c84706b7fb910cac9e23e",
+      "source_file": "全员发布原始汇总.json",
+      "source_sha256": "49c91242f3db04cf263ae87e46bcf3f4292dc7ac81930d91f5b4ca3f31ba10f0",
+      "index_file": "rank_battles.json",
+      "index_sha256": "6bba6837340d7dd2ac128300664759a44d7b4bab89c6962e9b7c395e9bcf4c32",
+      "records_retained": 4564,
+      "unique_battles": 4564,
+      "player_records": 45640,
+      "indexed_lines_verified": 4564,
+      "effective_records_verified": 31500
+    },
+    "hunter_pairs": {
+      "sample_matches": 3150,
+      "definition": "每个有效对局按两名追捕角色的无序组合计一次；同角色组合保留两次角色ID。",
+      "ranking_definition": "按同场局数降序；相同局数并列，后续跳位；前三展示三种组合。",
+      "rate_definition": "该组合同场局数 / 全部有效对局数。",
+      "pairs": [
+        {
+          "rank": 1,
+          "hero_ids": [
+            8,
+            9
+          ],
+          "names": [
+            "礼温（血衣教师）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 797,
+          "match_rate_percent": "25.30"
+        },
+        {
+          "rank": 2,
+          "hero_ids": [
+            7,
+            8
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 404,
+          "match_rate_percent": "12.83"
+        },
+        {
+          "rank": 3,
+          "hero_ids": [
+            7,
+            9
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 249,
+          "match_rate_percent": "7.90"
+        },
+        {
+          "rank": 4,
+          "hero_ids": [
+            8,
+            10
+          ],
+          "names": [
+            "礼温（血衣教师）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 189,
+          "match_rate_percent": "6.00"
+        },
+        {
+          "rank": 5,
+          "hero_ids": [
+            8,
+            11
+          ],
+          "names": [
+            "礼温（血衣教师）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 156,
+          "match_rate_percent": "4.95"
+        },
+        {
+          "rank": 6,
+          "hero_ids": [
+            5,
+            8
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 127,
+          "match_rate_percent": "4.03"
+        },
+        {
+          "rank": 7,
+          "hero_ids": [
+            6,
+            8
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 108,
+          "match_rate_percent": "3.43"
+        },
+        {
+          "rank": 8,
+          "hero_ids": [
+            8,
+            12
+          ],
+          "names": [
+            "礼温（血衣教师）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 105,
+          "match_rate_percent": "3.33"
+        },
+        {
+          "rank": 9,
+          "hero_ids": [
+            9,
+            10
+          ],
+          "names": [
+            "梵蒂娅（影爪）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 84,
+          "match_rate_percent": "2.67"
+        },
+        {
+          "rank": 10,
+          "hero_ids": [
+            4,
+            8
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 82,
+          "match_rate_percent": "2.60"
+        },
+        {
+          "rank": 11,
+          "hero_ids": [
+            9,
+            11
+          ],
+          "names": [
+            "梵蒂娅（影爪）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 76,
+          "match_rate_percent": "2.41"
+        },
+        {
+          "rank": 12,
+          "hero_ids": [
+            5,
+            9
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 67,
+          "match_rate_percent": "2.13"
+        },
+        {
+          "rank": 13,
+          "hero_ids": [
+            7,
+            10
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 55,
+          "match_rate_percent": "1.75"
+        },
+        {
+          "rank": 14,
+          "hero_ids": [
+            4,
+            9
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 48,
+          "match_rate_percent": "1.52"
+        },
+        {
+          "rank": 15,
+          "hero_ids": [
+            6,
+            9
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 41,
+          "match_rate_percent": "1.30"
+        },
+        {
+          "rank": 16,
+          "hero_ids": [
+            9,
+            12
+          ],
+          "names": [
+            "梵蒂娅（影爪）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 34,
+          "match_rate_percent": "1.08"
+        },
+        {
+          "rank": 17,
+          "hero_ids": [
+            2,
+            8
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 32,
+          "match_rate_percent": "1.02"
+        },
+        {
+          "rank": 17,
+          "hero_ids": [
+            7,
+            11
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 32,
+          "match_rate_percent": "1.02"
+        },
+        {
+          "rank": 17,
+          "hero_ids": [
+            7,
+            12
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 32,
+          "match_rate_percent": "1.02"
+        },
+        {
+          "rank": 20,
+          "hero_ids": [
+            6,
+            7
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 31,
+          "match_rate_percent": "0.98"
+        },
+        {
+          "rank": 21,
+          "hero_ids": [
+            3,
+            8
+          ],
+          "names": [
+            "莫比（疯象）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 30,
+          "match_rate_percent": "0.95"
+        },
+        {
+          "rank": 22,
+          "hero_ids": [
+            4,
+            7
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 29,
+          "match_rate_percent": "0.92"
+        },
+        {
+          "rank": 22,
+          "hero_ids": [
+            11,
+            12
+          ],
+          "names": [
+            "贝琳达（画中女郎）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 29,
+          "match_rate_percent": "0.92"
+        },
+        {
+          "rank": 24,
+          "hero_ids": [
+            4,
+            11
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 20,
+          "match_rate_percent": "0.63"
+        },
+        {
+          "rank": 25,
+          "hero_ids": [
+            10,
+            12
+          ],
+          "names": [
+            "桃乐丝（转校生）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 19,
+          "match_rate_percent": "0.60"
+        },
+        {
+          "rank": 26,
+          "hero_ids": [
+            2,
+            9
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 17,
+          "match_rate_percent": "0.54"
+        },
+        {
+          "rank": 26,
+          "hero_ids": [
+            3,
+            9
+          ],
+          "names": [
+            "莫比（疯象）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 17,
+          "match_rate_percent": "0.54"
+        },
+        {
+          "rank": 26,
+          "hero_ids": [
+            5,
+            7
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 17,
+          "match_rate_percent": "0.54"
+        },
+        {
+          "rank": 26,
+          "hero_ids": [
+            5,
+            12
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 17,
+          "match_rate_percent": "0.54"
+        },
+        {
+          "rank": 30,
+          "hero_ids": [
+            5,
+            10
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 16,
+          "match_rate_percent": "0.51"
+        },
+        {
+          "rank": 31,
+          "hero_ids": [
+            4,
+            12
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 14,
+          "match_rate_percent": "0.44"
+        },
+        {
+          "rank": 31,
+          "hero_ids": [
+            5,
+            11
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 14,
+          "match_rate_percent": "0.44"
+        },
+        {
+          "rank": 33,
+          "hero_ids": [
+            4,
+            5
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "雷蒙德（困兽）"
+          ],
+          "matches": 12,
+          "match_rate_percent": "0.38"
+        },
+        {
+          "rank": 34,
+          "hero_ids": [
+            1,
+            8
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 11,
+          "match_rate_percent": "0.35"
+        },
+        {
+          "rank": 34,
+          "hero_ids": [
+            2,
+            12
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 11,
+          "match_rate_percent": "0.35"
+        },
+        {
+          "rank": 34,
+          "hero_ids": [
+            4,
+            6
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "佩姬（冥蛇）"
+          ],
+          "matches": 11,
+          "match_rate_percent": "0.35"
+        },
+        {
+          "rank": 37,
+          "hero_ids": [
+            6,
+            10
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 9,
+          "match_rate_percent": "0.29"
+        },
+        {
+          "rank": 37,
+          "hero_ids": [
+            10,
+            11
+          ],
+          "names": [
+            "桃乐丝（转校生）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 9,
+          "match_rate_percent": "0.29"
+        },
+        {
+          "rank": 39,
+          "hero_ids": [
+            1,
+            2
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "阿巴（怨灵小丑）"
+          ],
+          "matches": 8,
+          "match_rate_percent": "0.25"
+        },
+        {
+          "rank": 39,
+          "hero_ids": [
+            1,
+            7
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 8,
+          "match_rate_percent": "0.25"
+        },
+        {
+          "rank": 39,
+          "hero_ids": [
+            4,
+            10
+          ],
+          "names": [
+            "艾琳（魔警）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 8,
+          "match_rate_percent": "0.25"
+        },
+        {
+          "rank": 39,
+          "hero_ids": [
+            6,
+            11
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 8,
+          "match_rate_percent": "0.25"
+        },
+        {
+          "rank": 43,
+          "hero_ids": [
+            1,
+            9
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 7,
+          "match_rate_percent": "0.22"
+        },
+        {
+          "rank": 43,
+          "hero_ids": [
+            2,
+            7
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 7,
+          "match_rate_percent": "0.22"
+        },
+        {
+          "rank": 43,
+          "hero_ids": [
+            3,
+            7
+          ],
+          "names": [
+            "莫比（疯象）",
+            "海瑟（丧心护士）"
+          ],
+          "matches": 7,
+          "match_rate_percent": "0.22"
+        },
+        {
+          "rank": 46,
+          "hero_ids": [
+            5,
+            6
+          ],
+          "names": [
+            "雷蒙德（困兽）",
+            "佩姬（冥蛇）"
+          ],
+          "matches": 6,
+          "match_rate_percent": "0.19"
+        },
+        {
+          "rank": 47,
+          "hero_ids": [
+            6,
+            12
+          ],
+          "names": [
+            "佩姬（冥蛇）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 5,
+          "match_rate_percent": "0.16"
+        },
+        {
+          "rank": 48,
+          "hero_ids": [
+            2,
+            3
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "莫比（疯象）"
+          ],
+          "matches": 4,
+          "match_rate_percent": "0.13"
+        },
+        {
+          "rank": 48,
+          "hero_ids": [
+            3,
+            11
+          ],
+          "names": [
+            "莫比（疯象）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 4,
+          "match_rate_percent": "0.13"
+        },
+        {
+          "rank": 50,
+          "hero_ids": [
+            2,
+            6
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "佩姬（冥蛇）"
+          ],
+          "matches": 3,
+          "match_rate_percent": "0.10"
+        },
+        {
+          "rank": 50,
+          "hero_ids": [
+            2,
+            11
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "贝琳达（画中女郎）"
+          ],
+          "matches": 3,
+          "match_rate_percent": "0.10"
+        },
+        {
+          "rank": 50,
+          "hero_ids": [
+            3,
+            6
+          ],
+          "names": [
+            "莫比（疯象）",
+            "佩姬（冥蛇）"
+          ],
+          "matches": 3,
+          "match_rate_percent": "0.10"
+        },
+        {
+          "rank": 50,
+          "hero_ids": [
+            3,
+            10
+          ],
+          "names": [
+            "莫比（疯象）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 3,
+          "match_rate_percent": "0.10"
+        },
+        {
+          "rank": 54,
+          "hero_ids": [
+            2,
+            4
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "艾琳（魔警）"
+          ],
+          "matches": 2,
+          "match_rate_percent": "0.06"
+        },
+        {
+          "rank": 54,
+          "hero_ids": [
+            2,
+            5
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "雷蒙德（困兽）"
+          ],
+          "matches": 2,
+          "match_rate_percent": "0.06"
+        },
+        {
+          "rank": 54,
+          "hero_ids": [
+            2,
+            10
+          ],
+          "names": [
+            "阿巴（怨灵小丑）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 2,
+          "match_rate_percent": "0.06"
+        },
+        {
+          "rank": 54,
+          "hero_ids": [
+            3,
+            4
+          ],
+          "names": [
+            "莫比（疯象）",
+            "艾琳（魔警）"
+          ],
+          "matches": 2,
+          "match_rate_percent": "0.06"
+        },
+        {
+          "rank": 58,
+          "hero_ids": [
+            1,
+            3
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "莫比（疯象）"
+          ],
+          "matches": 1,
+          "match_rate_percent": "0.03"
+        },
+        {
+          "rank": 58,
+          "hero_ids": [
+            1,
+            4
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "艾琳（魔警）"
+          ],
+          "matches": 1,
+          "match_rate_percent": "0.03"
+        },
+        {
+          "rank": 58,
+          "hero_ids": [
+            1,
+            5
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "雷蒙德（困兽）"
+          ],
+          "matches": 1,
+          "match_rate_percent": "0.03"
+        },
+        {
+          "rank": 58,
+          "hero_ids": [
+            1,
+            6
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "佩姬（冥蛇）"
+          ],
+          "matches": 1,
+          "match_rate_percent": "0.03"
+        },
+        {
+          "rank": 58,
+          "hero_ids": [
+            1,
+            10
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "桃乐丝（转校生）"
+          ],
+          "matches": 1,
+          "match_rate_percent": "0.03"
+        },
+        {
+          "rank": 58,
+          "hero_ids": [
+            1,
+            12
+          ],
+          "names": [
+            "斯黛拉（哑女）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 1,
+          "match_rate_percent": "0.03"
+        },
+        {
+          "rank": 58,
+          "hero_ids": [
+            3,
+            12
+          ],
+          "names": [
+            "莫比（疯象）",
+            "沈昭（少盟主）"
+          ],
+          "matches": 1,
+          "match_rate_percent": "0.03"
+        }
+      ],
+      "top_three": [
+        {
+          "rank": 1,
+          "hero_ids": [
+            8,
+            9
+          ],
+          "names": [
+            "礼温（血衣教师）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 797,
+          "match_rate_percent": "25.30"
+        },
+        {
+          "rank": 2,
+          "hero_ids": [
+            7,
+            8
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "礼温（血衣教师）"
+          ],
+          "matches": 404,
+          "match_rate_percent": "12.83"
+        },
+        {
+          "rank": 3,
+          "hero_ids": [
+            7,
+            9
+          ],
+          "names": [
+            "海瑟（丧心护士）",
+            "梵蒂娅（影爪）"
+          ],
+          "matches": 249,
+          "match_rate_percent": "7.90"
+        }
+      ]
+    },
+    "survivor_metrics": {
+      "sample_picks": 25200,
+      "average_definition": "按角色出场人次平均；同局同角色逐人累计；零参与均值，缺失和null不补零。",
+      "comparison_note": "各角色样本量不同，最高均值不代表因果或强度；未设最低样本门槛。",
+      "metrics": {
+        "charge": {
+          "label": "场均充能进度",
+          "source_field": "decryption_progress",
+          "unit": "进度点/人次",
+          "unit_confirmed": true,
+          "unit_note": "原始进度值；不将100点解释为一台装置或补成百分比。",
+          "definition": "decryption_progress原始值合计 / 有返回数值的该角色出场人次。",
+          "sample_picks": 25200,
+          "observed_picks": 25200,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 19,
+              "name": "赫拉（炼金师）",
+              "sample_picks": 72,
+              "observed_picks": 72,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 20232,
+              "average": "281.00",
+              "rank": 1
+            },
+            {
+              "hero_id": 5,
+              "name": "卢修斯（矿工）",
+              "sample_picks": 5714,
+              "observed_picks": 5714,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 998343,
+              "average": "174.72",
+              "rank": 2
+            },
+            {
+              "hero_id": 3,
+              "name": "莉莉丝（舞女）",
+              "sample_picks": 458,
+              "observed_picks": 458,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 66328,
+              "average": "144.82",
+              "rank": 3
+            },
+            {
+              "hero_id": 7,
+              "name": "克莱蕾（魔术师）",
+              "sample_picks": 1422,
+              "observed_picks": 1422,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 196573,
+              "average": "138.24",
+              "rank": 4
+            },
+            {
+              "hero_id": 11,
+              "name": "米隆（报童）",
+              "sample_picks": 3141,
+              "observed_picks": 3141,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 422440,
+              "average": "134.49",
+              "rank": 5
+            },
+            {
+              "hero_id": 8,
+              "name": "多萝西娅（贵族）",
+              "sample_picks": 17,
+              "observed_picks": 17,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2285,
+              "average": "134.41",
+              "rank": 6
+            },
+            {
+              "hero_id": 14,
+              "name": "伊万德（科学家）",
+              "sample_picks": 21,
+              "observed_picks": 21,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2606,
+              "average": "124.10",
+              "rank": 7
+            },
+            {
+              "hero_id": 12,
+              "name": "伊文（水鬼）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 4338,
+              "average": "111.23",
+              "rank": 8
+            },
+            {
+              "hero_id": 4,
+              "name": "托兰（士兵）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 3776,
+              "average": "96.82",
+              "rank": 9
+            },
+            {
+              "hero_id": 15,
+              "name": "瓦格纳（黑拳）",
+              "sample_picks": 884,
+              "observed_picks": 884,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 81626,
+              "average": "92.34",
+              "rank": 10
+            },
+            {
+              "hero_id": 17,
+              "name": "曦（灵媒）",
+              "sample_picks": 3097,
+              "observed_picks": 3097,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 249187,
+              "average": "80.46",
+              "rank": 11
+            },
+            {
+              "hero_id": 18,
+              "name": "蓝慈（主教）",
+              "sample_picks": 74,
+              "observed_picks": 74,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 5721,
+              "average": "77.31",
+              "rank": 12
+            },
+            {
+              "hero_id": 10,
+              "name": "苏（爆破师）",
+              "sample_picks": 447,
+              "observed_picks": 447,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 33022,
+              "average": "73.87",
+              "rank": 13
+            },
+            {
+              "hero_id": 6,
+              "name": "桑吉斯（医生）",
+              "sample_picks": 3089,
+              "observed_picks": 3089,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 185946,
+              "average": "60.20",
+              "rank": 14
+            },
+            {
+              "hero_id": 9,
+              "name": "亨特（猎人）",
+              "sample_picks": 44,
+              "observed_picks": 44,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2477,
+              "average": "56.30",
+              "rank": 15
+            },
+            {
+              "hero_id": 23,
+              "name": "小阿娇（歌女）",
+              "sample_picks": 221,
+              "observed_picks": 221,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 12194,
+              "average": "55.18",
+              "rank": 16
+            },
+            {
+              "hero_id": 13,
+              "name": "劳埃德（管家）",
+              "sample_picks": 142,
+              "observed_picks": 142,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 6178,
+              "average": "43.51",
+              "rank": 17
+            },
+            {
+              "hero_id": 22,
+              "name": "伊拉拉（学生会长）",
+              "sample_picks": 51,
+              "observed_picks": 51,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2201,
+              "average": "43.16",
+              "rank": 18
+            },
+            {
+              "hero_id": 24,
+              "name": "陈横（车夫）",
+              "sample_picks": 116,
+              "observed_picks": 116,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 4459,
+              "average": "38.44",
+              "rank": 19
+            },
+            {
+              "hero_id": 2,
+              "name": "美狄亚（驯兽师）",
+              "sample_picks": 10,
+              "observed_picks": 10,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 383,
+              "average": "38.30",
+              "rank": 20
+            },
+            {
+              "hero_id": 16,
+              "name": "歌萝佩（船长）",
+              "sample_picks": 2975,
+              "observed_picks": 2975,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 79593,
+              "average": "26.75",
+              "rank": 21
+            },
+            {
+              "hero_id": 20,
+              "name": "比努斯（行刑官）",
+              "sample_picks": 3127,
+              "observed_picks": 3127,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 65368,
+              "average": "20.90",
+              "rank": 22
+            }
+          ],
+          "leader": {
+            "hero_id": 19,
+            "name": "赫拉（炼金师）",
+            "sample_picks": 72,
+            "observed_picks": 72,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 20232,
+            "average": "281.00",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 19,
+              "name": "赫拉（炼金师）",
+              "sample_picks": 72,
+              "observed_picks": 72,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 20232,
+              "average": "281.00",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "按未四舍五入的均值降序；相同均值并列，后续跳位；无可用值不排名。",
+          "total": 2445276,
+          "average": "97.03"
+        },
+        "kite": {
+          "label": "场均牵制值",
+          "source_field": "duration_restraint",
+          "unit": "原始值/人次",
+          "unit_confirmed": false,
+          "unit_note": "保存并平均原始时长字段；本地归档未能核实显示换算，不声明为秒。",
+          "definition": "duration_restraint原始值合计 / 有返回数值的该角色出场人次。",
+          "sample_picks": 25200,
+          "observed_picks": 25200,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 23,
+              "name": "小阿娇（歌女）",
+              "sample_picks": 221,
+              "observed_picks": 221,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 31375,
+              "average": "141.97",
+              "rank": 1
+            },
+            {
+              "hero_id": 20,
+              "name": "比努斯（行刑官）",
+              "sample_picks": 3127,
+              "observed_picks": 3127,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 381494,
+              "average": "122.00",
+              "rank": 2
+            },
+            {
+              "hero_id": 16,
+              "name": "歌萝佩（船长）",
+              "sample_picks": 2975,
+              "observed_picks": 2975,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 322299,
+              "average": "108.34",
+              "rank": 3
+            },
+            {
+              "hero_id": 15,
+              "name": "瓦格纳（黑拳）",
+              "sample_picks": 884,
+              "observed_picks": 884,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 92945,
+              "average": "105.14",
+              "rank": 4
+            },
+            {
+              "hero_id": 22,
+              "name": "伊拉拉（学生会长）",
+              "sample_picks": 51,
+              "observed_picks": 51,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 4873,
+              "average": "95.55",
+              "rank": 5
+            },
+            {
+              "hero_id": 13,
+              "name": "劳埃德（管家）",
+              "sample_picks": 142,
+              "observed_picks": 142,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 12963,
+              "average": "91.29",
+              "rank": 6
+            },
+            {
+              "hero_id": 24,
+              "name": "陈横（车夫）",
+              "sample_picks": 116,
+              "observed_picks": 116,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 10579,
+              "average": "91.20",
+              "rank": 7
+            },
+            {
+              "hero_id": 18,
+              "name": "蓝慈（主教）",
+              "sample_picks": 74,
+              "observed_picks": 74,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 6578,
+              "average": "88.89",
+              "rank": 8
+            },
+            {
+              "hero_id": 10,
+              "name": "苏（爆破师）",
+              "sample_picks": 447,
+              "observed_picks": 447,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 39298,
+              "average": "87.91",
+              "rank": 9
+            },
+            {
+              "hero_id": 6,
+              "name": "桑吉斯（医生）",
+              "sample_picks": 3089,
+              "observed_picks": 3089,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 258373,
+              "average": "83.64",
+              "rank": 10
+            },
+            {
+              "hero_id": 2,
+              "name": "美狄亚（驯兽师）",
+              "sample_picks": 10,
+              "observed_picks": 10,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 784,
+              "average": "78.40",
+              "rank": 11
+            },
+            {
+              "hero_id": 9,
+              "name": "亨特（猎人）",
+              "sample_picks": 44,
+              "observed_picks": 44,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 3375,
+              "average": "76.70",
+              "rank": 12
+            },
+            {
+              "hero_id": 11,
+              "name": "米隆（报童）",
+              "sample_picks": 3141,
+              "observed_picks": 3141,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 216088,
+              "average": "68.80",
+              "rank": 13
+            },
+            {
+              "hero_id": 7,
+              "name": "克莱蕾（魔术师）",
+              "sample_picks": 1422,
+              "observed_picks": 1422,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 95899,
+              "average": "67.44",
+              "rank": 14
+            },
+            {
+              "hero_id": 3,
+              "name": "莉莉丝（舞女）",
+              "sample_picks": 458,
+              "observed_picks": 458,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 29727,
+              "average": "64.91",
+              "rank": 15
+            },
+            {
+              "hero_id": 4,
+              "name": "托兰（士兵）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2398,
+              "average": "61.49",
+              "rank": 16
+            },
+            {
+              "hero_id": 14,
+              "name": "伊万德（科学家）",
+              "sample_picks": 21,
+              "observed_picks": 21,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1274,
+              "average": "60.67",
+              "rank": 17
+            },
+            {
+              "hero_id": 8,
+              "name": "多萝西娅（贵族）",
+              "sample_picks": 17,
+              "observed_picks": 17,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 994,
+              "average": "58.47",
+              "rank": 18
+            },
+            {
+              "hero_id": 12,
+              "name": "伊文（水鬼）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2111,
+              "average": "54.13",
+              "rank": 19
+            },
+            {
+              "hero_id": 17,
+              "name": "曦（灵媒）",
+              "sample_picks": 3097,
+              "observed_picks": 3097,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 161911,
+              "average": "52.28",
+              "rank": 20
+            },
+            {
+              "hero_id": 5,
+              "name": "卢修斯（矿工）",
+              "sample_picks": 5714,
+              "observed_picks": 5714,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 275616,
+              "average": "48.24",
+              "rank": 21
+            },
+            {
+              "hero_id": 19,
+              "name": "赫拉（炼金师）",
+              "sample_picks": 72,
+              "observed_picks": 72,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 3466,
+              "average": "48.14",
+              "rank": 22
+            }
+          ],
+          "leader": {
+            "hero_id": 23,
+            "name": "小阿娇（歌女）",
+            "sample_picks": 221,
+            "observed_picks": 221,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 31375,
+            "average": "141.97",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 23,
+              "name": "小阿娇（歌女）",
+              "sample_picks": 221,
+              "observed_picks": 221,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 31375,
+              "average": "141.97",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "按未四舍五入的均值降序；相同均值并列，后续跳位；无可用值不排名。",
+          "total": 1954420,
+          "average": "77.56"
+        },
+        "rescue": {
+          "label": "场均救援",
+          "source_field": "rescue_count",
+          "unit": "次/人次",
+          "unit_confirmed": true,
+          "unit_note": "使用rescue_count，不以救援评分或事件时间替代。",
+          "definition": "rescue_count合计 / 有返回数值的该角色出场人次。",
+          "sample_picks": 25200,
+          "observed_picks": 25200,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 16,
+              "name": "歌萝佩（船长）",
+              "sample_picks": 2975,
+              "observed_picks": 2975,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 12132,
+              "average": "4.08",
+              "rank": 1
+            },
+            {
+              "hero_id": 24,
+              "name": "陈横（车夫）",
+              "sample_picks": 116,
+              "observed_picks": 116,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 401,
+              "average": "3.46",
+              "rank": 2
+            },
+            {
+              "hero_id": 20,
+              "name": "比努斯（行刑官）",
+              "sample_picks": 3127,
+              "observed_picks": 3127,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 7065,
+              "average": "2.26",
+              "rank": 3
+            },
+            {
+              "hero_id": 2,
+              "name": "美狄亚（驯兽师）",
+              "sample_picks": 10,
+              "observed_picks": 10,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 21,
+              "average": "2.10",
+              "rank": 4
+            },
+            {
+              "hero_id": 13,
+              "name": "劳埃德（管家）",
+              "sample_picks": 142,
+              "observed_picks": 142,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 292,
+              "average": "2.06",
+              "rank": 5
+            },
+            {
+              "hero_id": 10,
+              "name": "苏（爆破师）",
+              "sample_picks": 447,
+              "observed_picks": 447,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 874,
+              "average": "1.96",
+              "rank": 6
+            },
+            {
+              "hero_id": 22,
+              "name": "伊拉拉（学生会长）",
+              "sample_picks": 51,
+              "observed_picks": 51,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 81,
+              "average": "1.59",
+              "rank": 7
+            },
+            {
+              "hero_id": 4,
+              "name": "托兰（士兵）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 57,
+              "average": "1.46",
+              "rank": 8
+            },
+            {
+              "hero_id": 15,
+              "name": "瓦格纳（黑拳）",
+              "sample_picks": 884,
+              "observed_picks": 884,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1251,
+              "average": "1.42",
+              "rank": 9
+            },
+            {
+              "hero_id": 18,
+              "name": "蓝慈（主教）",
+              "sample_picks": 74,
+              "observed_picks": 74,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 99,
+              "average": "1.34",
+              "rank": 10
+            },
+            {
+              "hero_id": 9,
+              "name": "亨特（猎人）",
+              "sample_picks": 44,
+              "observed_picks": 44,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 57,
+              "average": "1.30",
+              "rank": 11
+            },
+            {
+              "hero_id": 6,
+              "name": "桑吉斯（医生）",
+              "sample_picks": 3089,
+              "observed_picks": 3089,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 3956,
+              "average": "1.28",
+              "rank": 12
+            },
+            {
+              "hero_id": 12,
+              "name": "伊文（水鬼）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 47,
+              "average": "1.21",
+              "rank": 13
+            },
+            {
+              "hero_id": 17,
+              "name": "曦（灵媒）",
+              "sample_picks": 3097,
+              "observed_picks": 3097,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 3311,
+              "average": "1.07",
+              "rank": 14
+            },
+            {
+              "hero_id": 3,
+              "name": "莉莉丝（舞女）",
+              "sample_picks": 458,
+              "observed_picks": 458,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 437,
+              "average": "0.95",
+              "rank": 15
+            },
+            {
+              "hero_id": 7,
+              "name": "克莱蕾（魔术师）",
+              "sample_picks": 1422,
+              "observed_picks": 1422,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1324,
+              "average": "0.93",
+              "rank": 16
+            },
+            {
+              "hero_id": 23,
+              "name": "小阿娇（歌女）",
+              "sample_picks": 221,
+              "observed_picks": 221,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 192,
+              "average": "0.87",
+              "rank": 17
+            },
+            {
+              "hero_id": 11,
+              "name": "米隆（报童）",
+              "sample_picks": 3141,
+              "observed_picks": 3141,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2701,
+              "average": "0.86",
+              "rank": 18
+            },
+            {
+              "hero_id": 8,
+              "name": "多萝西娅（贵族）",
+              "sample_picks": 17,
+              "observed_picks": 17,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 11,
+              "average": "0.65",
+              "rank": 19
+            },
+            {
+              "hero_id": 14,
+              "name": "伊万德（科学家）",
+              "sample_picks": 21,
+              "observed_picks": 21,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 12,
+              "average": "0.57",
+              "rank": 20
+            },
+            {
+              "hero_id": 19,
+              "name": "赫拉（炼金师）",
+              "sample_picks": 72,
+              "observed_picks": 72,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 26,
+              "average": "0.36",
+              "rank": 21
+            },
+            {
+              "hero_id": 5,
+              "name": "卢修斯（矿工）",
+              "sample_picks": 5714,
+              "observed_picks": 5714,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1485,
+              "average": "0.26",
+              "rank": 22
+            }
+          ],
+          "leader": {
+            "hero_id": 16,
+            "name": "歌萝佩（船长）",
+            "sample_picks": 2975,
+            "observed_picks": 2975,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 12132,
+            "average": "4.08",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 16,
+              "name": "歌萝佩（船长）",
+              "sample_picks": 2975,
+              "observed_picks": 2975,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 12132,
+              "average": "4.08",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "按未四舍五入的均值降序；相同均值并列，后续跳位；无可用值不排名。",
+          "total": 35832,
+          "average": "1.42"
+        },
+        "control": {
+          "label": "场均控制计数",
+          "source_field": "add_stun_count",
+          "unit": "次/人次",
+          "unit_confirmed": true,
+          "unit_note": "使用专用计数字段add_stun_count；本期逐人与board_hit相同并对应眩晕评分，不以事件列表长度或time代替，不推断控制持续时长；尚未与游戏面板逐场对照。",
+          "definition": "add_stun_count原始计数合计 / 有返回数值的该角色出场人次。",
+          "sample_picks": 25200,
+          "observed_picks": 25200,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 20,
+              "name": "比努斯（行刑官）",
+              "sample_picks": 3127,
+              "observed_picks": 3127,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 51712,
+              "average": "16.54",
+              "rank": 1
+            },
+            {
+              "hero_id": 22,
+              "name": "伊拉拉（学生会长）",
+              "sample_picks": 51,
+              "observed_picks": 51,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 566,
+              "average": "11.10",
+              "rank": 2
+            },
+            {
+              "hero_id": 11,
+              "name": "米隆（报童）",
+              "sample_picks": 3141,
+              "observed_picks": 3141,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 15355,
+              "average": "4.89",
+              "rank": 3
+            },
+            {
+              "hero_id": 9,
+              "name": "亨特（猎人）",
+              "sample_picks": 44,
+              "observed_picks": 44,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 165,
+              "average": "3.75",
+              "rank": 4
+            },
+            {
+              "hero_id": 10,
+              "name": "苏（爆破师）",
+              "sample_picks": 447,
+              "observed_picks": 447,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1510,
+              "average": "3.38",
+              "rank": 5
+            },
+            {
+              "hero_id": 23,
+              "name": "小阿娇（歌女）",
+              "sample_picks": 221,
+              "observed_picks": 221,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 597,
+              "average": "2.70",
+              "rank": 6
+            },
+            {
+              "hero_id": 18,
+              "name": "蓝慈（主教）",
+              "sample_picks": 74,
+              "observed_picks": 74,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 197,
+              "average": "2.66",
+              "rank": 7
+            },
+            {
+              "hero_id": 2,
+              "name": "美狄亚（驯兽师）",
+              "sample_picks": 10,
+              "observed_picks": 10,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 26,
+              "average": "2.60",
+              "rank": 8
+            },
+            {
+              "hero_id": 14,
+              "name": "伊万德（科学家）",
+              "sample_picks": 21,
+              "observed_picks": 21,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 46,
+              "average": "2.19",
+              "rank": 9
+            },
+            {
+              "hero_id": 16,
+              "name": "歌萝佩（船长）",
+              "sample_picks": 2975,
+              "observed_picks": 2975,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 5656,
+              "average": "1.90",
+              "rank": 10
+            },
+            {
+              "hero_id": 24,
+              "name": "陈横（车夫）",
+              "sample_picks": 116,
+              "observed_picks": 116,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 215,
+              "average": "1.85",
+              "rank": 11
+            },
+            {
+              "hero_id": 15,
+              "name": "瓦格纳（黑拳）",
+              "sample_picks": 884,
+              "observed_picks": 884,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1629,
+              "average": "1.84",
+              "rank": 12
+            },
+            {
+              "hero_id": 13,
+              "name": "劳埃德（管家）",
+              "sample_picks": 142,
+              "observed_picks": 142,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 254,
+              "average": "1.79",
+              "rank": 13
+            },
+            {
+              "hero_id": 17,
+              "name": "曦（灵媒）",
+              "sample_picks": 3097,
+              "observed_picks": 3097,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 3053,
+              "average": "0.99",
+              "rank": 14
+            },
+            {
+              "hero_id": 5,
+              "name": "卢修斯（矿工）",
+              "sample_picks": 5714,
+              "observed_picks": 5714,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 4362,
+              "average": "0.76",
+              "rank": 15
+            },
+            {
+              "hero_id": 3,
+              "name": "莉莉丝（舞女）",
+              "sample_picks": 458,
+              "observed_picks": 458,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 293,
+              "average": "0.64",
+              "rank": 16
+            },
+            {
+              "hero_id": 6,
+              "name": "桑吉斯（医生）",
+              "sample_picks": 3089,
+              "observed_picks": 3089,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1958,
+              "average": "0.63",
+              "rank": 17
+            },
+            {
+              "hero_id": 7,
+              "name": "克莱蕾（魔术师）",
+              "sample_picks": 1422,
+              "observed_picks": 1422,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 730,
+              "average": "0.51",
+              "rank": 18
+            },
+            {
+              "hero_id": 12,
+              "name": "伊文（水鬼）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 20,
+              "average": "0.51",
+              "rank": 19
+            },
+            {
+              "hero_id": 19,
+              "name": "赫拉（炼金师）",
+              "sample_picks": 72,
+              "observed_picks": 72,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 36,
+              "average": "0.50",
+              "rank": 20
+            },
+            {
+              "hero_id": 4,
+              "name": "托兰（士兵）",
+              "sample_picks": 39,
+              "observed_picks": 39,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 12,
+              "average": "0.31",
+              "rank": 21
+            },
+            {
+              "hero_id": 8,
+              "name": "多萝西娅（贵族）",
+              "sample_picks": 17,
+              "observed_picks": 17,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 4,
+              "average": "0.24",
+              "rank": 22
+            }
+          ],
+          "leader": {
+            "hero_id": 20,
+            "name": "比努斯（行刑官）",
+            "sample_picks": 3127,
+            "observed_picks": 3127,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 51712,
+            "average": "16.54",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 20,
+              "name": "比努斯（行刑官）",
+              "sample_picks": 3127,
+              "observed_picks": 3127,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 51712,
+              "average": "16.54",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "按未四舍五入的均值降序；相同均值并列，后续跳位；无可用值不排名。",
+          "total": 88396,
+          "average": "3.51"
+        }
+      }
+    },
+    "hunter_metrics": {
+      "sample_picks": 6300,
+      "average_definition": "按追捕角色出场人次平均；同局同角色逐人累计；零参与均值，缺失和null不补零。",
+      "comparison_note": "按场均计数排名，不是总次数排名；各角色样本量不同，最高均值不代表因果或强度；未设最低样本门槛。",
+      "metrics": {
+        "hit": {
+          "label": "场均命中",
+          "source_field": "hit_count",
+          "unit": "次/人次",
+          "unit_confirmed": true,
+          "unit_note": "使用hit_count专用计数；不以hit_records条数、命中评分或伤害替代。不同角色的事件列表与计数可能不同，沿用游戏原始计数规则。",
+          "definition": "hit_count原始计数合计 / 有返回数值的该追捕角色出场人次。",
+          "sample_picks": 6300,
+          "observed_picks": 6300,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 8,
+              "name": "礼温（血衣教师）",
+              "sample_picks": 2041,
+              "observed_picks": 2041,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 61115,
+              "average": "29.94",
+              "rank": 1
+            },
+            {
+              "hero_id": 3,
+              "name": "莫比（疯象）",
+              "sample_picks": 72,
+              "observed_picks": 72,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2057,
+              "average": "28.57",
+              "rank": 2
+            },
+            {
+              "hero_id": 2,
+              "name": "阿巴（怨灵小丑）",
+              "sample_picks": 91,
+              "observed_picks": 91,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2555,
+              "average": "28.08",
+              "rank": 3
+            },
+            {
+              "hero_id": 4,
+              "name": "艾琳（魔警）",
+              "sample_picks": 229,
+              "observed_picks": 229,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 6029,
+              "average": "26.33",
+              "rank": 4
+            },
+            {
+              "hero_id": 5,
+              "name": "雷蒙德（困兽）",
+              "sample_picks": 279,
+              "observed_picks": 279,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 7170,
+              "average": "25.70",
+              "rank": 5
+            },
+            {
+              "hero_id": 10,
+              "name": "桃乐丝（转校生）",
+              "sample_picks": 395,
+              "observed_picks": 395,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 9836,
+              "average": "24.90",
+              "rank": 6
+            },
+            {
+              "hero_id": 9,
+              "name": "梵蒂娅（影爪）",
+              "sample_picks": 1437,
+              "observed_picks": 1437,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 35400,
+              "average": "24.63",
+              "rank": 7
+            },
+            {
+              "hero_id": 7,
+              "name": "海瑟（丧心护士）",
+              "sample_picks": 871,
+              "observed_picks": 871,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 20512,
+              "average": "23.55",
+              "rank": 8
+            },
+            {
+              "hero_id": 11,
+              "name": "贝琳达（画中女郎）",
+              "sample_picks": 351,
+              "observed_picks": 351,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 8118,
+              "average": "23.13",
+              "rank": 9
+            },
+            {
+              "hero_id": 12,
+              "name": "沈昭（少盟主）",
+              "sample_picks": 268,
+              "observed_picks": 268,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 6114,
+              "average": "22.81",
+              "rank": 10
+            },
+            {
+              "hero_id": 6,
+              "name": "佩姬（冥蛇）",
+              "sample_picks": 226,
+              "observed_picks": 226,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 5089,
+              "average": "22.52",
+              "rank": 11
+            },
+            {
+              "hero_id": 1,
+              "name": "斯黛拉（哑女）",
+              "sample_picks": 40,
+              "observed_picks": 40,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 614,
+              "average": "15.35",
+              "rank": 12
+            }
+          ],
+          "leader": {
+            "hero_id": 8,
+            "name": "礼温（血衣教师）",
+            "sample_picks": 2041,
+            "observed_picks": 2041,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 61115,
+            "average": "29.94",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 8,
+              "name": "礼温（血衣教师）",
+              "sample_picks": 2041,
+              "observed_picks": 2041,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 61115,
+              "average": "29.94",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "按未四舍五入的均值降序；相同均值并列，后续跳位；无可用值不排名。",
+          "total": 164609,
+          "average": "26.13"
+        },
+        "knockdown": {
+          "label": "场均击倒",
+          "source_field": "knockdown_count",
+          "unit": "次/人次",
+          "unit_confirmed": true,
+          "unit_note": "使用knockdown_count专用总击倒计数；不使用knock_down_when_*条件计数、击倒评分或事件时间；同一逃生者重复被击倒可多次计入，不是击倒人数。",
+          "definition": "knockdown_count原始计数合计 / 有返回数值的该追捕角色出场人次。",
+          "sample_picks": 6300,
+          "observed_picks": 6300,
+          "missing_picks": 0,
+          "null_picks": 0,
+          "unavailable_picks": 0,
+          "roles": [
+            {
+              "hero_id": 8,
+              "name": "礼温（血衣教师）",
+              "sample_picks": 2041,
+              "observed_picks": 2041,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 19507,
+              "average": "9.56",
+              "rank": 1
+            },
+            {
+              "hero_id": 2,
+              "name": "阿巴（怨灵小丑）",
+              "sample_picks": 91,
+              "observed_picks": 91,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 859,
+              "average": "9.44",
+              "rank": 2
+            },
+            {
+              "hero_id": 5,
+              "name": "雷蒙德（困兽）",
+              "sample_picks": 279,
+              "observed_picks": 279,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2585,
+              "average": "9.27",
+              "rank": 3
+            },
+            {
+              "hero_id": 4,
+              "name": "艾琳（魔警）",
+              "sample_picks": 229,
+              "observed_picks": 229,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2117,
+              "average": "9.24",
+              "rank": 4
+            },
+            {
+              "hero_id": 11,
+              "name": "贝琳达（画中女郎）",
+              "sample_picks": 351,
+              "observed_picks": 351,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 3062,
+              "average": "8.72",
+              "rank": 5
+            },
+            {
+              "hero_id": 9,
+              "name": "梵蒂娅（影爪）",
+              "sample_picks": 1437,
+              "observed_picks": 1437,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 12425,
+              "average": "8.65",
+              "rank": 6
+            },
+            {
+              "hero_id": 7,
+              "name": "海瑟（丧心护士）",
+              "sample_picks": 871,
+              "observed_picks": 871,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 7529,
+              "average": "8.64",
+              "rank": 7
+            },
+            {
+              "hero_id": 3,
+              "name": "莫比（疯象）",
+              "sample_picks": 72,
+              "observed_picks": 72,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 618,
+              "average": "8.58",
+              "rank": 8
+            },
+            {
+              "hero_id": 12,
+              "name": "沈昭（少盟主）",
+              "sample_picks": 268,
+              "observed_picks": 268,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 2234,
+              "average": "8.34",
+              "rank": 9
+            },
+            {
+              "hero_id": 10,
+              "name": "桃乐丝（转校生）",
+              "sample_picks": 395,
+              "observed_picks": 395,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 3247,
+              "average": "8.22",
+              "rank": 10
+            },
+            {
+              "hero_id": 6,
+              "name": "佩姬（冥蛇）",
+              "sample_picks": 226,
+              "observed_picks": 226,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 1759,
+              "average": "7.78",
+              "rank": 11
+            },
+            {
+              "hero_id": 1,
+              "name": "斯黛拉（哑女）",
+              "sample_picks": 40,
+              "observed_picks": 40,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 171,
+              "average": "4.28",
+              "rank": 12
+            }
+          ],
+          "leader": {
+            "hero_id": 8,
+            "name": "礼温（血衣教师）",
+            "sample_picks": 2041,
+            "observed_picks": 2041,
+            "missing_picks": 0,
+            "null_picks": 0,
+            "unavailable_picks": 0,
+            "total": 19507,
+            "average": "9.56",
+            "rank": 1
+          },
+          "leaders": [
+            {
+              "hero_id": 8,
+              "name": "礼温（血衣教师）",
+              "sample_picks": 2041,
+              "observed_picks": 2041,
+              "missing_picks": 0,
+              "null_picks": 0,
+              "unavailable_picks": 0,
+              "total": 19507,
+              "average": "9.56",
+              "rank": 1
+            }
+          ],
+          "ranking_definition": "按未四舍五入的均值降序；相同均值并列，后续跳位；无可用值不排名。",
+          "total": 56113,
+          "average": "8.91"
+        }
+      }
+    }
+  },
+  "player_preferences": {
+    "schema_version": 1,
+    "semantics_version": "personal-common-role-v1",
+    "run_id": "20261110_093227",
+    "snapshot_date": "2026-11-10",
+    "minimum_matches": 5,
+    "definitions": {
+      "scope": "分别统计当天追捕榜和逃生榜前N名玩家本人公开主页返回的本阵营有效战绩，不补入他人主页发现的路人记录。",
+      "eligibility": "至少minimum_matches场有效本人本阵营记录；未公开和样本不足者不投票，不补零。",
+      "vote": "每位达标玩家合计1票，投给个人有效样本中出场最多的角色；k个角色并列最多时各获1/k票。",
+      "rate": "角色精确票数 / 达标玩家人数；这是最近公开样本的常用角色票占比，不是逐局出场率。",
+      "ranking": "Fraction精确票数降序，同票并列并跳位，hero_id只决定并列展示顺序；显示两位小数。",
+      "sample": "只使用该玩家自己的ranked_battle_ids；(battle_id,avatar_id)去重；模式1347、完整2追捕8逃生、无AI或未知标志、角色与结果核验一致。"
+    },
+    "source_provenance": {
+      "source_file": "全员发布原始汇总.json",
+      "source_sha256": "49c91242f3db04cf263ae87e46bcf3f4292dc7ac81930d91f5b4ca3f31ba10f0",
+      "rank_lists_file": "rank_lists.json",
+      "rank_lists_sha256": "e0ffb54b44c741dc154f7888486eb4da0b6b7cb788a6b34ca60134b524b7cbb2",
+      "rank_battles_file": "rank_battles.json",
+      "rank_battles_sha256": "6bba6837340d7dd2ac128300664759a44d7b4bab89c6962e9b7c395e9bcf4c32",
+      "role_names_sha256": "897142c78762caff62cdc6fe17f8fdd93b3ccacb28c7828b2df7a5ae4784d4e9",
+      "daily_roster_passed": true,
+      "effective_matches_verified": 3150,
+      "effective_participants_verified": 31500
+    },
+    "limitations": [
+      "榜前玩家公开程度和有效场数不同；不能代表未公开玩家、赛季全部选择或全服偏好。",
+      "最低场数是栏目规则，不保证每个人偏好已稳定；0票仅表示本期达标样本中没有获得最多角色票。"
+    ],
+    "hunter": {
+      "camp": "hunter",
+      "board_players": 300,
+      "public_players": 178,
+      "private_players": 122,
+      "eligible_players": 154,
+      "insufficient_players": 24,
+      "zero_effective_players": 10,
+      "low_sample_players": 14,
+      "players_with_at_least_one_valid_match": 168,
+      "public_coverage_percent": "59.33",
+      "eligible_coverage_percent": "51.33",
+      "eligible_among_public_percent": "86.52",
+      "own_effective_picks": 1415,
+      "unique_effective_matches": 1145,
+      "eligible_picks": 1378,
+      "eligible_unique_matches": 1120,
+      "total_votes": 154,
+      "players_with_tied_most_used_roles": 5,
+      "roles": [
+        {
+          "rank": 1,
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "exact_votes": {
+            "numerator": 91,
+            "denominator": 2
+          },
+          "display_votes": "45.50",
+          "vote_rate_percent": "29.55",
+          "supporting_players": 47
+        },
+        {
+          "rank": 2,
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "exact_votes": {
+            "numerator": 59,
+            "denominator": 2
+          },
+          "display_votes": "29.50",
+          "vote_rate_percent": "19.16",
+          "supporting_players": 30
+        },
+        {
+          "rank": 3,
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "exact_votes": {
+            "numerator": 41,
+            "denominator": 2
+          },
+          "display_votes": "20.50",
+          "vote_rate_percent": "13.31",
+          "supporting_players": 21
+        },
+        {
+          "rank": 4,
+          "hero_id": 12,
+          "name": "沈昭（少盟主）",
+          "exact_votes": {
+            "numerator": 15,
+            "denominator": 1
+          },
+          "display_votes": "15.00",
+          "vote_rate_percent": "9.74",
+          "supporting_players": 15
+        },
+        {
+          "rank": 5,
+          "hero_id": 5,
+          "name": "雷蒙德（困兽）",
+          "exact_votes": {
+            "numerator": 10,
+            "denominator": 1
+          },
+          "display_votes": "10.00",
+          "vote_rate_percent": "6.49",
+          "supporting_players": 11
+        },
+        {
+          "rank": 5,
+          "hero_id": 11,
+          "name": "贝琳达（画中女郎）",
+          "exact_votes": {
+            "numerator": 10,
+            "denominator": 1
+          },
+          "display_votes": "10.00",
+          "vote_rate_percent": "6.49",
+          "supporting_players": 10
+        },
+        {
+          "rank": 7,
+          "hero_id": 10,
+          "name": "桃乐丝（转校生）",
+          "exact_votes": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "display_votes": "8.00",
+          "vote_rate_percent": "5.19",
+          "supporting_players": 8
+        },
+        {
+          "rank": 8,
+          "hero_id": 4,
+          "name": "艾琳（魔警）",
+          "exact_votes": {
+            "numerator": 6,
+            "denominator": 1
+          },
+          "display_votes": "6.00",
+          "vote_rate_percent": "3.90",
+          "supporting_players": 6
+        },
+        {
+          "rank": 9,
+          "hero_id": 6,
+          "name": "佩姬（冥蛇）",
+          "exact_votes": {
+            "numerator": 9,
+            "denominator": 2
+          },
+          "display_votes": "4.50",
+          "vote_rate_percent": "2.92",
+          "supporting_players": 5
+        },
+        {
+          "rank": 10,
+          "hero_id": 2,
+          "name": "阿巴（怨灵小丑）",
+          "exact_votes": {
+            "numerator": 7,
+            "denominator": 2
+          },
+          "display_votes": "3.50",
+          "vote_rate_percent": "2.27",
+          "supporting_players": 4
+        },
+        {
+          "rank": 11,
+          "hero_id": 3,
+          "name": "莫比（疯象）",
+          "exact_votes": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "display_votes": "1.50",
+          "vote_rate_percent": "0.97",
+          "supporting_players": 2
+        },
+        {
+          "rank": 12,
+          "hero_id": 1,
+          "name": "斯黛拉（哑女）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        }
+      ],
+      "top_three": [
+        {
+          "rank": 1,
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "exact_votes": {
+            "numerator": 91,
+            "denominator": 2
+          },
+          "display_votes": "45.50",
+          "vote_rate_percent": "29.55",
+          "supporting_players": 47
+        },
+        {
+          "rank": 2,
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "exact_votes": {
+            "numerator": 59,
+            "denominator": 2
+          },
+          "display_votes": "29.50",
+          "vote_rate_percent": "19.16",
+          "supporting_players": 30
+        },
+        {
+          "rank": 3,
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "exact_votes": {
+            "numerator": 41,
+            "denominator": 2
+          },
+          "display_votes": "20.50",
+          "vote_rate_percent": "13.31",
+          "supporting_players": 21
+        }
+      ]
+    },
+    "survivor": {
+      "camp": "survivor",
+      "board_players": 300,
+      "public_players": 127,
+      "private_players": 173,
+      "eligible_players": 123,
+      "insufficient_players": 4,
+      "zero_effective_players": 3,
+      "low_sample_players": 1,
+      "players_with_at_least_one_valid_match": 124,
+      "public_coverage_percent": "42.33",
+      "eligible_coverage_percent": "41.00",
+      "eligible_among_public_percent": "96.85",
+      "own_effective_picks": 2359,
+      "unique_effective_matches": 1838,
+      "eligible_picks": 2355,
+      "eligible_unique_matches": 1834,
+      "total_votes": 123,
+      "players_with_tied_most_used_roles": 5,
+      "roles": [
+        {
+          "rank": 1,
+          "hero_id": 20,
+          "name": "比努斯（行刑官）",
+          "exact_votes": {
+            "numerator": 142,
+            "denominator": 3
+          },
+          "display_votes": "47.33",
+          "vote_rate_percent": "38.48",
+          "supporting_players": 49
+        },
+        {
+          "rank": 2,
+          "hero_id": 16,
+          "name": "歌萝佩（船长）",
+          "exact_votes": {
+            "numerator": 73,
+            "denominator": 3
+          },
+          "display_votes": "24.33",
+          "vote_rate_percent": "19.78",
+          "supporting_players": 26
+        },
+        {
+          "rank": 3,
+          "hero_id": 17,
+          "name": "曦（灵媒）",
+          "exact_votes": {
+            "numerator": 16,
+            "denominator": 1
+          },
+          "display_votes": "16.00",
+          "vote_rate_percent": "13.01",
+          "supporting_players": 17
+        },
+        {
+          "rank": 4,
+          "hero_id": 11,
+          "name": "米隆（报童）",
+          "exact_votes": {
+            "numerator": 31,
+            "denominator": 2
+          },
+          "display_votes": "15.50",
+          "vote_rate_percent": "12.60",
+          "supporting_players": 16
+        },
+        {
+          "rank": 5,
+          "hero_id": 5,
+          "name": "卢修斯（矿工）",
+          "exact_votes": {
+            "numerator": 34,
+            "denominator": 3
+          },
+          "display_votes": "11.33",
+          "vote_rate_percent": "9.21",
+          "supporting_players": 12
+        },
+        {
+          "rank": 6,
+          "hero_id": 6,
+          "name": "桑吉斯（医生）",
+          "exact_votes": {
+            "numerator": 4,
+            "denominator": 1
+          },
+          "display_votes": "4.00",
+          "vote_rate_percent": "3.25",
+          "supporting_players": 4
+        },
+        {
+          "rank": 7,
+          "hero_id": 7,
+          "name": "克莱蕾（魔术师）",
+          "exact_votes": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "display_votes": "1.50",
+          "vote_rate_percent": "1.22",
+          "supporting_players": 2
+        },
+        {
+          "rank": 8,
+          "hero_id": 3,
+          "name": "莉莉丝（舞女）",
+          "exact_votes": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "display_votes": "1.00",
+          "vote_rate_percent": "0.81",
+          "supporting_players": 1
+        },
+        {
+          "rank": 8,
+          "hero_id": 15,
+          "name": "瓦格纳（黑拳）",
+          "exact_votes": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "display_votes": "1.00",
+          "vote_rate_percent": "0.81",
+          "supporting_players": 1
+        },
+        {
+          "rank": 8,
+          "hero_id": 18,
+          "name": "蓝慈（主教）",
+          "exact_votes": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "display_votes": "1.00",
+          "vote_rate_percent": "0.81",
+          "supporting_players": 1
+        },
+        {
+          "rank": 11,
+          "hero_id": 2,
+          "name": "美狄亚（驯兽师）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 4,
+          "name": "托兰（士兵）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 8,
+          "name": "多萝西娅（贵族）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 9,
+          "name": "亨特（猎人）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 10,
+          "name": "苏（爆破师）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 12,
+          "name": "伊文（水鬼）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 13,
+          "name": "劳埃德（管家）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 14,
+          "name": "伊万德（科学家）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 19,
+          "name": "赫拉（炼金师）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 21,
+          "name": "弥野（吟游诗人）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 22,
+          "name": "伊拉拉（学生会长）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 23,
+          "name": "小阿娇（歌女）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 24,
+          "name": "陈横（车夫）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 25,
+          "name": "怜星（公子）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        },
+        {
+          "rank": 11,
+          "hero_id": 26,
+          "name": "来福（乞丐）",
+          "exact_votes": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "display_votes": "0.00",
+          "vote_rate_percent": "0.00",
+          "supporting_players": 0
+        }
+      ],
+      "top_three": [
+        {
+          "rank": 1,
+          "hero_id": 20,
+          "name": "比努斯（行刑官）",
+          "exact_votes": {
+            "numerator": 142,
+            "denominator": 3
+          },
+          "display_votes": "47.33",
+          "vote_rate_percent": "38.48",
+          "supporting_players": 49
+        },
+        {
+          "rank": 2,
+          "hero_id": 16,
+          "name": "歌萝佩（船长）",
+          "exact_votes": {
+            "numerator": 73,
+            "denominator": 3
+          },
+          "display_votes": "24.33",
+          "vote_rate_percent": "19.78",
+          "supporting_players": 26
+        },
+        {
+          "rank": 3,
+          "hero_id": 17,
+          "name": "曦（灵媒）",
+          "exact_votes": {
+            "numerator": 16,
+            "denominator": 1
+          },
+          "display_votes": "16.00",
+          "vote_rate_percent": "13.01",
+          "supporting_players": 17
+        }
+      ]
+    }
+  },
+  "page_count": 9,
+  "performance_comments": {
+    "hunter": "你礼爷爷依旧五级大轰炸",
+    "survivor": "聆听，囚徒惨叫的哀嚎！"
+  },
+  "comparison": {
+    "available": true,
+    "snapshot_date": "2026-11-09",
+    "calendar_gap_days": 1,
+    "label": "较昨日11.09",
+    "file": "outputs/daily_images/2026-11-09/20261109_135100_四图/图片数据与口径.json",
+    "sha256": "015ebc16b5ccc4498ee4eefb0520d431366514dd7c41732e45a48e609a465aa1",
+    "origin": "publication manifest",
+    "rate_change_definition": "本期显示出场率减去上期显示出场率，单位为百分点；保留两位小数"
+  },
+  "source_sha256": "49c91242f3db04cf263ae87e46bcf3f4292dc7ac81930d91f5b4ca3f31ba10f0",
+  "source_file": "capture/analysis/20261110_093227/全员发布原始汇总.json",
+  "template_version": 8,
+  "cover_layout": "douyin_hero_v1",
+  "issue_number": 3,
+  "issue_label": "第三期",
+  "cover_art": {
+    "manifest": "collector/data/cover_assets/manifest.json",
+    "manifest_sha256": "112c2c6308a621993181e745ef468d8ee0d3dcd609373285bb78b8fe5eb2771f"
+  },
+  "role_frame_decoration": {
+    "source": "image_gen",
+    "file": "collector/role_frame_decor.py",
+    "sha256": "d17fae33e00cef4434b3e65243cf43c9f1c6eb6a97fa194e40e1f60f8a83d3fe",
+    "themes": {
+      "hunter:1": {
+        "name": "哑女",
+        "motif": "缝线面具与破铃",
+        "color": "#b6a2bc"
+      },
+      "hunter:2": {
+        "name": "怨灵小丑",
+        "motif": "小丑帽与菱形铃铛",
+        "color": "#d1a178"
+      },
+      "hunter:3": {
+        "name": "疯象",
+        "motif": "象耳象鼻与獠牙",
+        "color": "#aaa49a"
+      },
+      "hunter:4": {
+        "name": "魔警",
+        "motif": "警徽与锁链手铐",
+        "color": "#91a6bc"
+      },
+      "hunter:5": {
+        "name": "困兽",
+        "motif": "兽夹与铁链",
+        "color": "#b58e67"
+      },
+      "hunter:6": {
+        "name": "冥蛇",
+        "motif": "盘蛇与分叉蛇信",
+        "color": "#9eb581"
+      },
+      "hunter:7": {
+        "name": "丧心护士",
+        "motif": "刻度针筒与卷纱绷带",
+        "color": "#c4a1a4"
+      },
+      "hunter:8": {
+        "name": "血衣教师",
+        "motif": "滴血课本与刻度戒尺",
+        "color": "#ba9b83"
+      },
+      "hunter:9": {
+        "name": "影爪",
+        "motif": "黑猫眼耳、卷尾与切面珠宝",
+        "color": "#b0a0c5"
+      },
+      "hunter:10": {
+        "name": "转校生",
+        "motif": "兔子玩偶",
+        "color": "#b5b18b"
+      },
+      "hunter:11": {
+        "name": "画中女郎",
+        "motif": "雕框肖像与画笔",
+        "color": "#b69cb6"
+      },
+      "hunter:12": {
+        "name": "少盟主",
+        "motif": "刀刃、长枪与烈焰",
+        "color": "#b0b99a"
+      },
+      "survivor:2": {
+        "name": "驯兽师",
+        "motif": "驯兽鞭与火圈",
+        "color": "#b3a27c"
+      },
+      "survivor:3": {
+        "name": "舞女",
+        "motif": "欧式羽毛蕾丝扇与舞绸",
+        "color": "#c4a1b7"
+      },
+      "survivor:4": {
+        "name": "士兵",
+        "motif": "军盾与刺刀",
+        "color": "#9eafa2"
+      },
+      "survivor:5": {
+        "name": "矿工",
+        "motif": "矿镐与提灯",
+        "color": "#b9a77e"
+      },
+      "survivor:6": {
+        "name": "医生",
+        "motif": "药箱与医疗十字",
+        "color": "#b3c3ba"
+      },
+      "survivor:7": {
+        "name": "魔术师",
+        "motif": "高礼帽、纸牌与魔杖",
+        "color": "#b2a1c3"
+      },
+      "survivor:8": {
+        "name": "贵族",
+        "motif": "王冠与宝石花边",
+        "color": "#c2ad7d"
+      },
+      "survivor:9": {
+        "name": "猎人",
+        "motif": "猎枪",
+        "color": "#a4b491"
+      },
+      "survivor:10": {
+        "name": "爆破师",
+        "motif": "捆束炸药与引线",
+        "color": "#c1a078"
+      },
+      "survivor:11": {
+        "name": "报童",
+        "motif": "相机与报纸",
+        "color": "#b8af98"
+      },
+      "survivor:12": {
+        "name": "水鬼",
+        "motif": "鱼叉与海浪",
+        "color": "#8fbbb7"
+      },
+      "survivor:13": {
+        "name": "管家",
+        "motif": "茶杯与钥匙",
+        "color": "#aeb7b4"
+      },
+      "survivor:14": {
+        "name": "科学家",
+        "motif": "原子轨道与粒子",
+        "color": "#a1bec1"
+      },
+      "survivor:15": {
+        "name": "黑拳",
+        "motif": "拳套与缠手带",
+        "color": "#bb9d88"
+      },
+      "survivor:16": {
+        "name": "船长",
+        "motif": "双帆船、旗帜、罗盘与海浪",
+        "color": "#91bdc1"
+      },
+      "survivor:17": {
+        "name": "灵媒",
+        "motif": "水晶球与灵视之眼",
+        "color": "#b2a3c5"
+      },
+      "survivor:18": {
+        "name": "主教",
+        "motif": "主教冠与圣十字",
+        "color": "#bdb496"
+      },
+      "survivor:19": {
+        "name": "炼金师",
+        "motif": "炼金烧瓶与气泡",
+        "color": "#aebd91"
+      },
+      "survivor:20": {
+        "name": "行刑官",
+        "motif": "弯月长镰、缠握柄与垂链",
+        "color": "#adacb8"
+      },
+      "survivor:21": {
+        "name": "吟游诗人",
+        "motif": "鲁特琴与琴弦",
+        "color": "#baa58c"
+      },
+      "survivor:22": {
+        "name": "学生会长",
+        "motif": "学生徽章与签到夹板",
+        "color": "#b1b697"
+      },
+      "survivor:23": {
+        "name": "歌女",
+        "motif": "复古麦克风与音符",
+        "color": "#bcabc2"
+      },
+      "survivor:24": {
+        "name": "车夫",
+        "motif": "辐条车轮与车辕",
+        "color": "#baa47c"
+      },
+      "survivor:25": {
+        "name": "公子",
+        "motif": "折扇与花枝",
+        "color": "#b9a2b5"
+      },
+      "survivor:26": {
+        "name": "乞丐",
+        "motif": "乞讨碗与木杖",
+        "color": "#afa58b"
+      }
+    },
+    "asset_manifest": "collector/data/role_frame_assets/manifest.json",
+    "asset_manifest_sha256": "bca4fed5cf00a8f62d77792a4f4e5c82bdd4e3d1ebf8f6ed802743c49de5d789"
+  },
+  "layout": {
+    "platform": "douyin_photo",
+    "aspect_ratio": "3:4",
+    "size": [
+      1080,
+      1440
+    ],
+    "safe_box": [
+      64,
+      140,
+      900,
+      1216
+    ],
+    "right_gutter_px": 180,
+    "bottom_gutter_px": 224,
+    "overlay_preview": "示意遮挡，不是抖音实机截图；具体位置随设备、版本和文案长度变化"
+  },
+  "decoration": {
+    "source": "AI-created themed border; game portraits use verified original PNGs",
+    "file": "collector/data/poster_decor/night_border_v1.png",
+    "sha256": "e405a8130ce2028d330ad18fb2352bde819a5c1be5c5310b34e61be6e588375c",
+    "brass_corner_sha256": "e4923e877f28adfa61a3eab2e90577731c57d551d83b3d7c73b7ce761f05b371",
+    "panel_styles": [
+      "雕花铜饰",
+      "蒸汽管道",
+      "档案纸签",
+      "旧木板",
+      "警戒封条",
+      "幽光裂纹"
+    ]
+  },
+  "typography": {
+    "title": "ZCOOL KuaiLe",
+    "body": "NotoSansSC-VF",
+    "numbers_and_dates": "NotoSansSC-VF",
+    "all_text_artistic": false,
+    "font_file": "NotoSansSC-VF.ttf",
+    "title_font_license": "OFL-1.1"
+  },
+  "art": {
+    "source": "installed com.netease.party game art via cc.FileUtils",
+    "avatar_roles": 34,
+    "manifest_sha256": "bdee3788291416768335b63b8676f970eb3224816b9726723cb8d175bd716ed1"
+  },
+  "images": [
+    {
+      "name": "01_封面_2026-11-10.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 5,
+      "avatar_scale_checks": [],
+      "metric_layout_checks": [],
+      "header_layout_checks": [],
+      "role_frame_checks": [],
+      "role_frame_decor_checks": [],
+      "preferences_visible_roles": [],
+      "preferences_zero_vote_roles": [],
+      "cover_character_checks": [
+        {
+          "camp": "hunter",
+          "hero_id": 8
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 9
+        },
+        {
+          "camp": "hunter",
+          "hero_id": 7
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 20
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 16
+        },
+        {
+          "camp": "survivor",
+          "hero_id": 5
+        }
+      ],
+      "performance_comment": null,
+      "sha256": "126ff014e018c8aa23ef71dac1a01191d9e43b4c837b7c47107264c69d9a90ec"
+    },
+    {
+      "name": "02_追捕出场率_2026-11-10.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 105,
+      "avatar_scale_checks": [
+        {
+          "hero_id": 8,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            488.5,
+            108,
+            505.5
+          ],
+          "avatar_box": [
+            120,
+            472,
+            167,
+            520
+          ],
+          "name_box": [
+            180,
+            483.5,
+            396,
+            511.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 13,
+          "previous_avatar_gap": null
+        },
+        {
+          "hero_id": 9,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            545.5,
+            108,
+            562.5
+          ],
+          "avatar_box": [
+            125,
+            529,
+            163,
+            577
+          ],
+          "name_box": [
+            180,
+            540.5,
+            383,
+            569.5
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 17,
+          "previous_avatar_gap": 9
+        },
+        {
+          "hero_id": 7,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            602.5,
+            108,
+            619.5
+          ],
+          "avatar_box": [
+            125,
+            586,
+            163,
+            634
+          ],
+          "name_box": [
+            180,
+            597.5,
+            396,
+            625.5
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 17,
+          "previous_avatar_gap": 9
+        },
+        {
+          "hero_id": 10,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            659.5,
+            109,
+            676.5
+          ],
+          "avatar_box": [
+            126,
+            643,
+            162,
+            691
+          ],
+          "name_box": [
+            180,
+            654.5,
+            396,
+            681.5
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 18,
+          "previous_avatar_gap": 9
+        },
+        {
+          "hero_id": 11,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            716.5,
+            108,
+            733.5
+          ],
+          "avatar_box": [
+            120,
+            700,
+            167,
+            748
+          ],
+          "name_box": [
+            180,
+            713.5,
+            396,
+            737.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 13,
+          "previous_avatar_gap": 9
+        },
+        {
+          "hero_id": 5,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            773.5,
+            108,
+            790.5
+          ],
+          "avatar_box": [
+            127,
+            757,
+            160,
+            805
+          ],
+          "name_box": [
+            180,
+            767.5,
+            383,
+            796.5
+          ],
+          "rank_avatar_gap": 19,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 9
+        },
+        {
+          "hero_id": 12,
+          "avatar_height": 46,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            830.5,
+            108,
+            847.5
+          ],
+          "avatar_box": [
+            120,
+            815,
+            168,
+            861
+          ],
+          "name_box": [
+            180,
+            825.5,
+            383,
+            853.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 12,
+          "previous_avatar_gap": 10
+        },
+        {
+          "hero_id": 4,
+          "avatar_height": 40,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            887.5,
+            108,
+            904.5
+          ],
+          "avatar_box": [
+            120,
+            875,
+            168,
+            915
+          ],
+          "name_box": [
+            180,
+            882.5,
+            354,
+            910.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 12,
+          "previous_avatar_gap": 14
+        },
+        {
+          "hero_id": 6,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            944.5,
+            108,
+            961.5
+          ],
+          "avatar_box": [
+            128,
+            928,
+            160,
+            976
+          ],
+          "name_box": [
+            180,
+            938.5,
+            354,
+            967.5
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 13
+        },
+        {
+          "hero_id": 2,
+          "avatar_height": 43,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            1001.5,
+            108,
+            1018.5
+          ],
+          "avatar_box": [
+            120,
+            987,
+            168,
+            1030
+          ],
+          "name_box": [
+            180,
+            996.5,
+            396,
+            1023.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 12,
+          "previous_avatar_gap": 11
+        },
+        {
+          "hero_id": 3,
+          "avatar_height": 43,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            1058.5,
+            108,
+            1075.5
+          ],
+          "avatar_box": [
+            120,
+            1044,
+            168,
+            1087
+          ],
+          "name_box": [
+            180,
+            1053.5,
+            354,
+            1081.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 12,
+          "previous_avatar_gap": 14
+        },
+        {
+          "hero_id": 1,
+          "avatar_height": 40,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            1115.5,
+            108,
+            1132.5
+          ],
+          "avatar_box": [
+            120,
+            1103,
+            168,
+            1143
+          ],
+          "name_box": [
+            180,
+            1110.5,
+            383,
+            1138.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 12,
+          "previous_avatar_gap": 16
+        }
+      ],
+      "metric_layout_checks": [
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 12
+        },
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 11
+        },
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 12
+        }
+      ],
+      "header_layout_checks": [
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            817,
+            222,
+            885,
+            280
+          ],
+          "horizontal_gap": 167
+        },
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            690,
+            215,
+            762,
+            276
+          ],
+          "horizontal_gap": 40
+        },
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            745,
+            191,
+            847,
+            278
+          ],
+          "horizontal_gap": 95
+        }
+      ],
+      "role_frame_checks": [
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            8
+          ],
+          "box": [
+            78,
+            469.0,
+            887,
+            524.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            9
+          ],
+          "box": [
+            78,
+            526.0,
+            887,
+            581.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            7
+          ],
+          "box": [
+            78,
+            583.0,
+            887,
+            638.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            10
+          ],
+          "box": [
+            78,
+            640.0,
+            887,
+            695.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            11
+          ],
+          "box": [
+            78,
+            697.0,
+            887,
+            752.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            5
+          ],
+          "box": [
+            78,
+            754.0,
+            887,
+            809.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            12
+          ],
+          "box": [
+            78,
+            811.0,
+            887,
+            866.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            4
+          ],
+          "box": [
+            78,
+            868.0,
+            887,
+            923.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            6
+          ],
+          "box": [
+            78,
+            925.0,
+            887,
+            980.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            2
+          ],
+          "box": [
+            78,
+            982.0,
+            887,
+            1037.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            3
+          ],
+          "box": [
+            78,
+            1039.0,
+            887,
+            1094.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            1
+          ],
+          "box": [
+            78,
+            1096.0,
+            887,
+            1151.0
+          ],
+          "compact": true
+        }
+      ],
+      "role_frame_decor_checks": [
+        {
+          "box": [
+            78,
+            469,
+            887,
+            524
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            8
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            476,
+            880,
+            517
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              481,
+              435,
+              512
+            ]
+          ],
+          "themes": [
+            "血衣教师"
+          ]
+        },
+        {
+          "box": [
+            78,
+            526,
+            887,
+            581
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            9
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            533,
+            880,
+            574
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              537,
+              435,
+              569
+            ]
+          ],
+          "themes": [
+            "影爪"
+          ]
+        },
+        {
+          "box": [
+            78,
+            583,
+            887,
+            638
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            7
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            590,
+            880,
+            631
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              594,
+              435,
+              626
+            ]
+          ],
+          "themes": [
+            "丧心护士"
+          ]
+        },
+        {
+          "box": [
+            78,
+            640,
+            887,
+            695
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            10
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            647,
+            880,
+            688
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              651,
+              435,
+              683
+            ]
+          ],
+          "themes": [
+            "转校生"
+          ]
+        },
+        {
+          "box": [
+            78,
+            697,
+            887,
+            752
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            11
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            704,
+            880,
+            745
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              708,
+              435,
+              740
+            ]
+          ],
+          "themes": [
+            "画中女郎"
+          ]
+        },
+        {
+          "box": [
+            78,
+            754,
+            887,
+            809
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            5
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            761,
+            880,
+            802
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              766,
+              435,
+              797
+            ]
+          ],
+          "themes": [
+            "困兽"
+          ]
+        },
+        {
+          "box": [
+            78,
+            811,
+            887,
+            866
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            12
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            818,
+            880,
+            859
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              822,
+              435,
+              855
+            ]
+          ],
+          "themes": [
+            "少盟主"
+          ]
+        },
+        {
+          "box": [
+            78,
+            868,
+            887,
+            923
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            4
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            875,
+            880,
+            916
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              880,
+              435,
+              911
+            ]
+          ],
+          "themes": [
+            "魔警"
+          ]
+        },
+        {
+          "box": [
+            78,
+            925,
+            887,
+            980
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            6
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            932,
+            880,
+            973
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              937,
+              435,
+              968
+            ]
+          ],
+          "themes": [
+            "冥蛇"
+          ]
+        },
+        {
+          "box": [
+            78,
+            982,
+            887,
+            1037
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            2
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            989,
+            880,
+            1030
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              993,
+              435,
+              1026
+            ]
+          ],
+          "themes": [
+            "怨灵小丑"
+          ]
+        },
+        {
+          "box": [
+            78,
+            1039,
+            887,
+            1094
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            3
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            1046,
+            880,
+            1087
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              1051,
+              435,
+              1082
+            ]
+          ],
+          "themes": [
+            "疯象"
+          ]
+        },
+        {
+          "box": [
+            78,
+            1096,
+            887,
+            1151
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            1
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            1103,
+            880,
+            1144
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              1107,
+              435,
+              1139
+            ]
+          ],
+          "themes": [
+            "哑女"
+          ]
+        }
+      ],
+      "preferences_visible_roles": [],
+      "preferences_zero_vote_roles": [],
+      "cover_character_checks": [],
+      "performance_comment": null,
+      "sha256": "42168a31eebf263e660681d80a4b6a0e07d6823ae56d490e66556589741cb750"
+    },
+    {
+      "name": "03_逃生出场率_2026-11-10.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 173,
+      "avatar_scale_checks": [
+        {
+          "hero_id": 5,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            470.0,
+            107,
+            485.0
+          ],
+          "avatar_box": [
+            127,
+            460,
+            160,
+            494
+          ],
+          "name_box": [
+            180,
+            465.0,
+            355,
+            490.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": null
+        },
+        {
+          "hero_id": 11,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            504.0,
+            107,
+            519.0
+          ],
+          "avatar_box": [
+            125,
+            494,
+            162,
+            528
+          ],
+          "name_box": [
+            180,
+            499.0,
+            330,
+            524.0
+          ],
+          "rank_avatar_gap": 18,
+          "avatar_name_gap": 18,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 20,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            538.0,
+            107,
+            553.0
+          ],
+          "avatar_box": [
+            123,
+            528,
+            164,
+            562
+          ],
+          "name_box": [
+            180,
+            533.0,
+            380,
+            558.0
+          ],
+          "rank_avatar_gap": 16,
+          "avatar_name_gap": 16,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 17,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            572.0,
+            107,
+            587.0
+          ],
+          "avatar_box": [
+            124,
+            562,
+            163,
+            596
+          ],
+          "name_box": [
+            180,
+            567.0,
+            305,
+            592.0
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 17,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 6,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            606.0,
+            107,
+            621.0
+          ],
+          "avatar_box": [
+            128,
+            596,
+            160,
+            630
+          ],
+          "name_box": [
+            180,
+            601.0,
+            355,
+            626.0
+          ],
+          "rank_avatar_gap": 21,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 16,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            640.0,
+            107,
+            655.0
+          ],
+          "avatar_box": [
+            123,
+            630,
+            165,
+            664
+          ],
+          "name_box": [
+            180,
+            635.0,
+            355,
+            660.0
+          ],
+          "rank_avatar_gap": 16,
+          "avatar_name_gap": 15,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 7,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            674.0,
+            107,
+            689.0
+          ],
+          "avatar_box": [
+            130,
+            664,
+            158,
+            698
+          ],
+          "name_box": [
+            180,
+            669.0,
+            380,
+            694.0
+          ],
+          "rank_avatar_gap": 23,
+          "avatar_name_gap": 22,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 15,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            708.0,
+            107,
+            723.0
+          ],
+          "avatar_box": [
+            124,
+            698,
+            164,
+            732
+          ],
+          "name_box": [
+            180,
+            703.0,
+            355,
+            728.0
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 16,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 3,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            742.0,
+            107,
+            757.0
+          ],
+          "avatar_box": [
+            126,
+            732,
+            161,
+            766
+          ],
+          "name_box": [
+            180,
+            737.0,
+            355,
+            762.0
+          ],
+          "rank_avatar_gap": 19,
+          "avatar_name_gap": 19,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 10,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            776.0,
+            107,
+            791.0
+          ],
+          "avatar_box": [
+            123,
+            766,
+            164,
+            800
+          ],
+          "name_box": [
+            180,
+            771.0,
+            330,
+            796.0
+          ],
+          "rank_avatar_gap": 16,
+          "avatar_name_gap": 16,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 23,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            810.0,
+            107,
+            825.0
+          ],
+          "avatar_box": [
+            127,
+            800,
+            160,
+            834
+          ],
+          "name_box": [
+            180,
+            805.0,
+            355,
+            830.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 13,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            844.0,
+            107,
+            859.0
+          ],
+          "avatar_box": [
+            127,
+            834,
+            160,
+            868
+          ],
+          "name_box": [
+            180,
+            839.0,
+            355,
+            864.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 24,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            878.0,
+            107,
+            893.0
+          ],
+          "avatar_box": [
+            126,
+            868,
+            162,
+            902
+          ],
+          "name_box": [
+            180,
+            873.0,
+            330,
+            898.0
+          ],
+          "rank_avatar_gap": 19,
+          "avatar_name_gap": 18,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 18,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            912.0,
+            107,
+            927.0
+          ],
+          "avatar_box": [
+            124,
+            902,
+            163,
+            936
+          ],
+          "name_box": [
+            180,
+            907.0,
+            330,
+            932.0
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 17,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 19,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            946.0,
+            107,
+            961.0
+          ],
+          "avatar_box": [
+            124,
+            936,
+            164,
+            970
+          ],
+          "name_box": [
+            180,
+            941.0,
+            355,
+            966.0
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 16,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 22,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            980.0,
+            107,
+            995.0
+          ],
+          "avatar_box": [
+            125,
+            970,
+            162,
+            1004
+          ],
+          "name_box": [
+            180,
+            976.0,
+            396,
+            1000.0
+          ],
+          "rank_avatar_gap": 18,
+          "avatar_name_gap": 18,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 9,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1014.0,
+            107,
+            1029.0
+          ],
+          "avatar_box": [
+            127,
+            1004,
+            161,
+            1038
+          ],
+          "name_box": [
+            180,
+            1009.0,
+            330,
+            1034.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 19,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 4,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1048.0,
+            107,
+            1063.0
+          ],
+          "avatar_box": [
+            129,
+            1038,
+            158,
+            1072
+          ],
+          "name_box": [
+            180,
+            1043.0,
+            330,
+            1068.0
+          ],
+          "rank_avatar_gap": 22,
+          "avatar_name_gap": 22,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 12,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1082.0,
+            107,
+            1097.0
+          ],
+          "avatar_box": [
+            127,
+            1072,
+            161,
+            1106
+          ],
+          "name_box": [
+            180,
+            1077.0,
+            330,
+            1102.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 19,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 14,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1116.0,
+            107,
+            1131.0
+          ],
+          "avatar_box": [
+            126,
+            1106,
+            162,
+            1140
+          ],
+          "name_box": [
+            180,
+            1111.0,
+            380,
+            1136.0
+          ],
+          "rank_avatar_gap": 19,
+          "avatar_name_gap": 18,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 8,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1150.0,
+            107,
+            1165.0
+          ],
+          "avatar_box": [
+            127,
+            1140,
+            160,
+            1174
+          ],
+          "name_box": [
+            180,
+            1145.0,
+            380,
+            1170.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 2,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1184.0,
+            107,
+            1199.0
+          ],
+          "avatar_box": [
+            126,
+            1174,
+            161,
+            1208
+          ],
+          "name_box": [
+            180,
+            1179.0,
+            380,
+            1204.0
+          ],
+          "rank_avatar_gap": 19,
+          "avatar_name_gap": 19,
+          "previous_avatar_gap": 0
+        }
+      ],
+      "metric_layout_checks": [
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 12
+        },
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 11
+        },
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 12
+        }
+      ],
+      "header_layout_checks": [
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            817,
+            218,
+            885,
+            284
+          ],
+          "horizontal_gap": 167
+        },
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            690,
+            211,
+            762,
+            281
+          ],
+          "horizontal_gap": 40
+        },
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            745,
+            185,
+            847,
+            284
+          ],
+          "horizontal_gap": 95
+        }
+      ],
+      "role_frame_checks": [
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            5
+          ],
+          "box": [
+            78,
+            461.0,
+            887,
+            493.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            11
+          ],
+          "box": [
+            78,
+            495.0,
+            887,
+            527.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            20
+          ],
+          "box": [
+            78,
+            529.0,
+            887,
+            561.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            17
+          ],
+          "box": [
+            78,
+            563.0,
+            887,
+            595.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            6
+          ],
+          "box": [
+            78,
+            597.0,
+            887,
+            629.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            16
+          ],
+          "box": [
+            78,
+            631.0,
+            887,
+            663.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            7
+          ],
+          "box": [
+            78,
+            665.0,
+            887,
+            697.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            15
+          ],
+          "box": [
+            78,
+            699.0,
+            887,
+            731.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            3
+          ],
+          "box": [
+            78,
+            733.0,
+            887,
+            765.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            10
+          ],
+          "box": [
+            78,
+            767.0,
+            887,
+            799.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            23
+          ],
+          "box": [
+            78,
+            801.0,
+            887,
+            833.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            13
+          ],
+          "box": [
+            78,
+            835.0,
+            887,
+            867.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            24
+          ],
+          "box": [
+            78,
+            869.0,
+            887,
+            901.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            18
+          ],
+          "box": [
+            78,
+            903.0,
+            887,
+            935.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            19
+          ],
+          "box": [
+            78,
+            937.0,
+            887,
+            969.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            22
+          ],
+          "box": [
+            78,
+            971.0,
+            887,
+            1003.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            9
+          ],
+          "box": [
+            78,
+            1005.0,
+            887,
+            1037.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            4
+          ],
+          "box": [
+            78,
+            1039.0,
+            887,
+            1071.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            12
+          ],
+          "box": [
+            78,
+            1073.0,
+            887,
+            1105.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            14
+          ],
+          "box": [
+            78,
+            1107.0,
+            887,
+            1139.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            8
+          ],
+          "box": [
+            78,
+            1141.0,
+            887,
+            1173.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            2
+          ],
+          "box": [
+            78,
+            1175.0,
+            887,
+            1207.0
+          ],
+          "compact": true
+        }
+      ],
+      "role_frame_decor_checks": [
+        {
+          "box": [
+            78,
+            461,
+            887,
+            493
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            5
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            468,
+            880,
+            486
+          ],
+          "ornament_boxes": [
+            [
+              404,
+              463,
+              433,
+              491
+            ]
+          ],
+          "themes": [
+            "矿工"
+          ]
+        },
+        {
+          "box": [
+            78,
+            495,
+            887,
+            527
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            11
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            502,
+            880,
+            520
+          ],
+          "ornament_boxes": [
+            [
+              404,
+              497,
+              433,
+              525
+            ]
+          ],
+          "themes": [
+            "报童"
+          ]
+        },
+        {
+          "box": [
+            78,
+            529,
+            887,
+            561
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            20
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            536,
+            880,
+            554
+          ],
+          "ornament_boxes": [
+            [
+              405,
+              531,
+              433,
+              559
+            ]
+          ],
+          "themes": [
+            "行刑官"
+          ]
+        },
+        {
+          "box": [
+            78,
+            563,
+            887,
+            595
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            17
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            570,
+            880,
+            588
+          ],
+          "ornament_boxes": [
+            [
+              404,
+              565,
+              434,
+              593
+            ]
+          ],
+          "themes": [
+            "灵媒"
+          ]
+        },
+        {
+          "box": [
+            78,
+            597,
+            887,
+            629
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            6
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            604,
+            880,
+            622
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              599,
+              434,
+              627
+            ]
+          ],
+          "themes": [
+            "医生"
+          ]
+        },
+        {
+          "box": [
+            78,
+            631,
+            887,
+            663
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            16
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            638,
+            880,
+            656
+          ],
+          "ornament_boxes": [
+            [
+              405,
+              633,
+              433,
+              661
+            ]
+          ],
+          "themes": [
+            "船长"
+          ]
+        },
+        {
+          "box": [
+            78,
+            665,
+            887,
+            697
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            7
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            672,
+            880,
+            690
+          ],
+          "ornament_boxes": [
+            [
+              404,
+              667,
+              433,
+              695
+            ]
+          ],
+          "themes": [
+            "魔术师"
+          ]
+        },
+        {
+          "box": [
+            78,
+            699,
+            887,
+            731
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            15
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            706,
+            880,
+            724
+          ],
+          "ornament_boxes": [
+            [
+              406,
+              701,
+              432,
+              729
+            ]
+          ],
+          "themes": [
+            "黑拳"
+          ]
+        },
+        {
+          "box": [
+            78,
+            733,
+            887,
+            765
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            3
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            740,
+            880,
+            758
+          ],
+          "ornament_boxes": [
+            [
+              404,
+              735,
+              433,
+              763
+            ]
+          ],
+          "themes": [
+            "舞女"
+          ]
+        },
+        {
+          "box": [
+            78,
+            767,
+            887,
+            799
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            10
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            774,
+            880,
+            792
+          ],
+          "ornament_boxes": [
+            [
+              404,
+              769,
+              434,
+              797
+            ]
+          ],
+          "themes": [
+            "爆破师"
+          ]
+        },
+        {
+          "box": [
+            78,
+            801,
+            887,
+            833
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            23
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            808,
+            880,
+            826
+          ],
+          "ornament_boxes": [
+            [
+              405,
+              803,
+              433,
+              831
+            ]
+          ],
+          "themes": [
+            "歌女"
+          ]
+        },
+        {
+          "box": [
+            78,
+            835,
+            887,
+            867
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            13
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            842,
+            880,
+            860
+          ],
+          "ornament_boxes": [
+            [
+              405,
+              837,
+              433,
+              865
+            ]
+          ],
+          "themes": [
+            "管家"
+          ]
+        },
+        {
+          "box": [
+            78,
+            869,
+            887,
+            901
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            24
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            876,
+            880,
+            894
+          ],
+          "ornament_boxes": [
+            [
+              404,
+              871,
+              433,
+              899
+            ]
+          ],
+          "themes": [
+            "车夫"
+          ]
+        },
+        {
+          "box": [
+            78,
+            903,
+            887,
+            935
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            18
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            910,
+            880,
+            928
+          ],
+          "ornament_boxes": [
+            [
+              405,
+              905,
+              433,
+              933
+            ]
+          ],
+          "themes": [
+            "主教"
+          ]
+        },
+        {
+          "box": [
+            78,
+            937,
+            887,
+            969
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            19
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            944,
+            880,
+            962
+          ],
+          "ornament_boxes": [
+            [
+              405,
+              939,
+              433,
+              967
+            ]
+          ],
+          "themes": [
+            "炼金师"
+          ]
+        },
+        {
+          "box": [
+            78,
+            971,
+            887,
+            1003
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            22
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            978,
+            880,
+            996
+          ],
+          "ornament_boxes": [
+            [
+              405,
+              973,
+              433,
+              1001
+            ]
+          ],
+          "themes": [
+            "学生会长"
+          ]
+        },
+        {
+          "box": [
+            78,
+            1005,
+            887,
+            1037
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            9
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            1012,
+            880,
+            1030
+          ],
+          "ornament_boxes": [
+            [
+              405,
+              1007,
+              432,
+              1035
+            ]
+          ],
+          "themes": [
+            "猎人"
+          ]
+        },
+        {
+          "box": [
+            78,
+            1039,
+            887,
+            1071
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            4
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            1046,
+            880,
+            1064
+          ],
+          "ornament_boxes": [
+            [
+              405,
+              1041,
+              432,
+              1069
+            ]
+          ],
+          "themes": [
+            "士兵"
+          ]
+        },
+        {
+          "box": [
+            78,
+            1073,
+            887,
+            1105
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            12
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            1080,
+            880,
+            1098
+          ],
+          "ornament_boxes": [
+            [
+              405,
+              1075,
+              433,
+              1103
+            ]
+          ],
+          "themes": [
+            "水鬼"
+          ]
+        },
+        {
+          "box": [
+            78,
+            1107,
+            887,
+            1139
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            14
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            1114,
+            880,
+            1132
+          ],
+          "ornament_boxes": [
+            [
+              404,
+              1109,
+              434,
+              1137
+            ]
+          ],
+          "themes": [
+            "科学家"
+          ]
+        },
+        {
+          "box": [
+            78,
+            1141,
+            887,
+            1173
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            8
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            1148,
+            880,
+            1166
+          ],
+          "ornament_boxes": [
+            [
+              405,
+              1143,
+              432,
+              1171
+            ]
+          ],
+          "themes": [
+            "贵族"
+          ]
+        },
+        {
+          "box": [
+            78,
+            1175,
+            887,
+            1207
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            2
+          ],
+          "compact": true,
+          "protected_core": [
+            85,
+            1182,
+            880,
+            1200
+          ],
+          "ornament_boxes": [
+            [
+              403,
+              1177,
+              435,
+              1204
+            ]
+          ],
+          "themes": [
+            "驯兽师"
+          ]
+        }
+      ],
+      "preferences_visible_roles": [],
+      "preferences_zero_vote_roles": [],
+      "cover_character_checks": [],
+      "performance_comment": null,
+      "sha256": "2d047fb06ed9979f539cb3abfcf8926e2e9c0616d15bb5acb4289515886b37f7"
+    },
+    {
+      "name": "04_追捕组合_2026-11-10.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 39,
+      "avatar_scale_checks": [],
+      "metric_layout_checks": [
+        {
+          "value_top_padding": 102,
+          "label_bottom_padding": 29
+        },
+        {
+          "value_top_padding": 102,
+          "label_bottom_padding": 29
+        },
+        {
+          "value_top_padding": 102,
+          "label_bottom_padding": 29
+        }
+      ],
+      "header_layout_checks": [],
+      "role_frame_checks": [
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            8,
+            9
+          ],
+          "box": [
+            74,
+            349,
+            892,
+            570
+          ],
+          "compact": false
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            7,
+            8
+          ],
+          "box": [
+            74,
+            593,
+            892,
+            814
+          ],
+          "compact": false
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            7,
+            9
+          ],
+          "box": [
+            74,
+            837,
+            892,
+            1058
+          ],
+          "compact": false
+        }
+      ],
+      "role_frame_decor_checks": [
+        {
+          "box": [
+            74,
+            349,
+            892,
+            570
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            8,
+            9
+          ],
+          "compact": false,
+          "protected_core": [
+            92,
+            367,
+            874,
+            552
+          ],
+          "ornament_boxes": [
+            [
+              6,
+              500,
+              94,
+              588
+            ],
+            [
+              878,
+              500,
+              966,
+              588
+            ]
+          ],
+          "themes": [
+            "血衣教师",
+            "影爪"
+          ]
+        },
+        {
+          "box": [
+            74,
+            593,
+            892,
+            814
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            7,
+            8
+          ],
+          "compact": false,
+          "protected_core": [
+            92,
+            611,
+            874,
+            796
+          ],
+          "ornament_boxes": [
+            [
+              6,
+              744,
+              94,
+              832
+            ],
+            [
+              878,
+              744,
+              966,
+              832
+            ]
+          ],
+          "themes": [
+            "丧心护士",
+            "血衣教师"
+          ]
+        },
+        {
+          "box": [
+            74,
+            837,
+            892,
+            1058
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            7,
+            9
+          ],
+          "compact": false,
+          "protected_core": [
+            92,
+            855,
+            874,
+            1040
+          ],
+          "ornament_boxes": [
+            [
+              6,
+              988,
+              94,
+              1076
+            ],
+            [
+              878,
+              988,
+              966,
+              1076
+            ]
+          ],
+          "themes": [
+            "丧心护士",
+            "影爪"
+          ]
+        }
+      ],
+      "preferences_visible_roles": [],
+      "preferences_zero_vote_roles": [],
+      "cover_character_checks": [],
+      "performance_comment": null,
+      "sha256": "ae027d711657815015364359bc3f952fcc2a9fd8bf07b703ccb9eafc87e68492"
+    },
+    {
+      "name": "05_逃生表现_2026-11-10.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 33,
+      "avatar_scale_checks": [],
+      "metric_layout_checks": [
+        {
+          "value_top_padding": 110,
+          "label_bottom_padding": 12
+        },
+        {
+          "value_top_padding": 110,
+          "label_bottom_padding": 12
+        },
+        {
+          "value_top_padding": 110,
+          "label_bottom_padding": 10
+        },
+        {
+          "value_top_padding": 110,
+          "label_bottom_padding": 10
+        }
+      ],
+      "header_layout_checks": [],
+      "role_frame_checks": [
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            19
+          ],
+          "box": [
+            74,
+            349,
+            472,
+            679
+          ],
+          "compact": false
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            23
+          ],
+          "box": [
+            492,
+            349,
+            890,
+            679
+          ],
+          "compact": false
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            16
+          ],
+          "box": [
+            74,
+            704,
+            472,
+            1034
+          ],
+          "compact": false
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            20
+          ],
+          "box": [
+            492,
+            704,
+            890,
+            1034
+          ],
+          "compact": false
+        }
+      ],
+      "role_frame_decor_checks": [
+        {
+          "box": [
+            74,
+            349,
+            472,
+            679
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            19
+          ],
+          "compact": false,
+          "protected_core": [
+            92,
+            367,
+            454,
+            661
+          ],
+          "ornament_boxes": [
+            [
+              408,
+              621,
+              504,
+              717
+            ]
+          ],
+          "themes": [
+            "炼金师"
+          ]
+        },
+        {
+          "box": [
+            492,
+            349,
+            890,
+            679
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            23
+          ],
+          "compact": false,
+          "protected_core": [
+            510,
+            367,
+            872,
+            661
+          ],
+          "ornament_boxes": [
+            [
+              826,
+              621,
+              922,
+              717
+            ]
+          ],
+          "themes": [
+            "歌女"
+          ]
+        },
+        {
+          "box": [
+            74,
+            704,
+            472,
+            1034
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            16
+          ],
+          "compact": false,
+          "protected_core": [
+            92,
+            722,
+            454,
+            1016
+          ],
+          "ornament_boxes": [
+            [
+              408,
+              976,
+              504,
+              1072
+            ]
+          ],
+          "themes": [
+            "船长"
+          ]
+        },
+        {
+          "box": [
+            492,
+            704,
+            890,
+            1034
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            20
+          ],
+          "compact": false,
+          "protected_core": [
+            510,
+            722,
+            872,
+            1016
+          ],
+          "ornament_boxes": [
+            [
+              826,
+              976,
+              922,
+              1072
+            ]
+          ],
+          "themes": [
+            "行刑官"
+          ]
+        }
+      ],
+      "preferences_visible_roles": [],
+      "preferences_zero_vote_roles": [],
+      "cover_character_checks": [],
+      "performance_comment": "聆听，囚徒惨叫的哀嚎！",
+      "sha256": "ab78a759693e20a51f1cdeb6da481e1c4d2f4f9e0e9d929ee1a75b6a24b53ef7"
+    },
+    {
+      "name": "06_追捕表现_2026-11-10.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 27,
+      "avatar_scale_checks": [],
+      "metric_layout_checks": [
+        {
+          "value_top_padding": 431,
+          "label_bottom_padding": 106
+        },
+        {
+          "value_top_padding": 431,
+          "label_bottom_padding": 106
+        }
+      ],
+      "header_layout_checks": [],
+      "role_frame_checks": [
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            8
+          ],
+          "box": [
+            74,
+            349,
+            472,
+            1032
+          ],
+          "compact": false
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            8
+          ],
+          "box": [
+            492,
+            349,
+            890,
+            1032
+          ],
+          "compact": false
+        }
+      ],
+      "role_frame_decor_checks": [
+        {
+          "box": [
+            74,
+            349,
+            472,
+            1032
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            8
+          ],
+          "compact": false,
+          "protected_core": [
+            92,
+            367,
+            454,
+            1014
+          ],
+          "ornament_boxes": [
+            [
+              408,
+              974,
+              504,
+              1070
+            ]
+          ],
+          "themes": [
+            "血衣教师"
+          ]
+        },
+        {
+          "box": [
+            492,
+            349,
+            890,
+            1032
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            8
+          ],
+          "compact": false,
+          "protected_core": [
+            510,
+            367,
+            872,
+            1014
+          ],
+          "ornament_boxes": [
+            [
+              826,
+              974,
+              922,
+              1070
+            ]
+          ],
+          "themes": [
+            "血衣教师"
+          ]
+        }
+      ],
+      "preferences_visible_roles": [],
+      "preferences_zero_vote_roles": [],
+      "cover_character_checks": [],
+      "performance_comment": "你礼爷爷依旧五级大轰炸",
+      "sha256": "307d3419e72cd145af700d1119e397e133ea1f719c0693c48fce3376d6734c37"
+    },
+    {
+      "name": "07_追捕常用角色_2026-11-10.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 75,
+      "avatar_scale_checks": [
+        {
+          "hero_id": 8,
+          "avatar_height": 48,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            537,
+            171,
+            585
+          ],
+          "rank_box": [
+            85,
+            554.8181818181819,
+            111,
+            569.8181818181819
+          ],
+          "name_box": [
+            184,
+            547.8181818181819,
+            424,
+            577.8181818181819
+          ]
+        },
+        {
+          "hero_id": 9,
+          "avatar_height": 48,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            129,
+            589,
+            167,
+            637
+          ],
+          "rank_box": [
+            85,
+            606.4545454545455,
+            111,
+            621.4545454545455
+          ],
+          "name_box": [
+            184,
+            599.4545454545455,
+            394,
+            629.4545454545455
+          ]
+        },
+        {
+          "hero_id": 7,
+          "avatar_height": 48,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            129,
+            641,
+            167,
+            689
+          ],
+          "rank_box": [
+            85,
+            658.0909090909091,
+            111,
+            673.0909090909091
+          ],
+          "name_box": [
+            184,
+            651.0909090909091,
+            424,
+            681.0909090909091
+          ]
+        },
+        {
+          "hero_id": 12,
+          "avatar_height": 46,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            693,
+            172,
+            739
+          ],
+          "rank_box": [
+            85,
+            709.7272727272727,
+            111,
+            724.7272727272727
+          ],
+          "name_box": [
+            184,
+            702.7272727272727,
+            394,
+            731.7272727272727
+          ]
+        },
+        {
+          "hero_id": 5,
+          "avatar_height": 48,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            131,
+            744,
+            164,
+            792
+          ],
+          "rank_box": [
+            85,
+            761.3636363636364,
+            111,
+            776.3636363636364
+          ],
+          "name_box": [
+            184,
+            754.3636363636364,
+            394,
+            783.3636363636364
+          ]
+        },
+        {
+          "hero_id": 11,
+          "avatar_height": 48,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            796,
+            171,
+            844
+          ],
+          "rank_box": [
+            85,
+            813.0000000000001,
+            111,
+            828.0000000000001
+          ],
+          "name_box": [
+            184,
+            806.0000000000001,
+            454,
+            835.0000000000001
+          ]
+        },
+        {
+          "hero_id": 10,
+          "avatar_height": 48,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            130,
+            847,
+            166,
+            895
+          ],
+          "rank_box": [
+            85,
+            864.6363636363636,
+            111,
+            879.6363636363636
+          ],
+          "name_box": [
+            184,
+            857.6363636363636,
+            424,
+            886.6363636363636
+          ]
+        },
+        {
+          "hero_id": 4,
+          "avatar_height": 40,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            903,
+            172,
+            943
+          ],
+          "rank_box": [
+            85,
+            916.2727272727274,
+            111,
+            931.2727272727274
+          ],
+          "name_box": [
+            184,
+            909.2727272727274,
+            364,
+            938.2727272727274
+          ]
+        },
+        {
+          "hero_id": 6,
+          "avatar_height": 48,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            132,
+            950,
+            164,
+            998
+          ],
+          "rank_box": [
+            85,
+            967.9090909090909,
+            111,
+            982.9090909090909
+          ],
+          "name_box": [
+            184,
+            960.9090909090909,
+            364,
+            989.9090909090909
+          ]
+        },
+        {
+          "hero_id": 2,
+          "avatar_height": 43,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            1004,
+            172,
+            1047
+          ],
+          "rank_box": [
+            85,
+            1019.5454545454545,
+            111,
+            1034.5454545454545
+          ],
+          "name_box": [
+            184,
+            1012.5454545454545,
+            424,
+            1041.5454545454545
+          ]
+        },
+        {
+          "hero_id": 3,
+          "avatar_height": 43,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            1056,
+            172,
+            1099
+          ],
+          "rank_box": [
+            85,
+            1071.1818181818182,
+            111,
+            1086.1818181818182
+          ],
+          "name_box": [
+            184,
+            1064.1818181818182,
+            364,
+            1093.1818181818182
+          ]
+        }
+      ],
+      "metric_layout_checks": [],
+      "header_layout_checks": [],
+      "role_frame_checks": [
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            8
+          ],
+          "box": [
+            80,
+            537.0,
+            886,
+            586.6363636363636
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            9
+          ],
+          "box": [
+            80,
+            588.6363636363636,
+            886,
+            638.2727272727273
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            7
+          ],
+          "box": [
+            80,
+            640.2727272727273,
+            886,
+            689.9090909090909
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            12
+          ],
+          "box": [
+            80,
+            691.9090909090909,
+            886,
+            741.5454545454545
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            5
+          ],
+          "box": [
+            80,
+            743.5454545454545,
+            886,
+            793.1818181818181
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            11
+          ],
+          "box": [
+            80,
+            795.1818181818182,
+            886,
+            844.8181818181819
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            10
+          ],
+          "box": [
+            80,
+            846.8181818181818,
+            886,
+            896.4545454545454
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            4
+          ],
+          "box": [
+            80,
+            898.4545454545455,
+            886,
+            948.0909090909091
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            6
+          ],
+          "box": [
+            80,
+            950.090909090909,
+            886,
+            999.7272727272726
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            2
+          ],
+          "box": [
+            80,
+            1001.7272727272727,
+            886,
+            1051.3636363636365
+          ],
+          "compact": true
+        },
+        {
+          "camp": "hunter",
+          "hero_ids": [
+            3
+          ],
+          "box": [
+            80,
+            1053.3636363636365,
+            886,
+            1103.0000000000002
+          ],
+          "compact": true
+        }
+      ],
+      "role_frame_decor_checks": [
+        {
+          "box": [
+            80,
+            537,
+            886,
+            586
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            8
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            544,
+            879,
+            579
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              545,
+              581,
+              577
+            ]
+          ],
+          "themes": [
+            "血衣教师"
+          ]
+        },
+        {
+          "box": [
+            80,
+            588,
+            886,
+            638
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            9
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            595,
+            879,
+            631
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              596,
+              581,
+              629
+            ]
+          ],
+          "themes": [
+            "影爪"
+          ]
+        },
+        {
+          "box": [
+            80,
+            640,
+            886,
+            689
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            7
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            647,
+            879,
+            682
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              648,
+              581,
+              681
+            ]
+          ],
+          "themes": [
+            "丧心护士"
+          ]
+        },
+        {
+          "box": [
+            80,
+            691,
+            886,
+            741
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            12
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            698,
+            879,
+            734
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              699,
+              581,
+              733
+            ]
+          ],
+          "themes": [
+            "少盟主"
+          ]
+        },
+        {
+          "box": [
+            80,
+            743,
+            886,
+            793
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            5
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            750,
+            879,
+            786
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              752,
+              581,
+              784
+            ]
+          ],
+          "themes": [
+            "困兽"
+          ]
+        },
+        {
+          "box": [
+            80,
+            795,
+            886,
+            844
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            11
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            802,
+            879,
+            837
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              803,
+              581,
+              836
+            ]
+          ],
+          "themes": [
+            "画中女郎"
+          ]
+        },
+        {
+          "box": [
+            80,
+            846,
+            886,
+            896
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            10
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            853,
+            879,
+            889
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              854,
+              581,
+              887
+            ]
+          ],
+          "themes": [
+            "转校生"
+          ]
+        },
+        {
+          "box": [
+            80,
+            898,
+            886,
+            948
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            4
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            905,
+            879,
+            941
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              907,
+              581,
+              939
+            ]
+          ],
+          "themes": [
+            "魔警"
+          ]
+        },
+        {
+          "box": [
+            80,
+            950,
+            886,
+            999
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            6
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            957,
+            879,
+            992
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              958,
+              581,
+              990
+            ]
+          ],
+          "themes": [
+            "冥蛇"
+          ]
+        },
+        {
+          "box": [
+            80,
+            1001,
+            886,
+            1051
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            2
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            1008,
+            879,
+            1044
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              1009,
+              581,
+              1043
+            ]
+          ],
+          "themes": [
+            "怨灵小丑"
+          ]
+        },
+        {
+          "box": [
+            80,
+            1053,
+            886,
+            1103
+          ],
+          "camp": "hunter",
+          "hero_ids": [
+            3
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            1060,
+            879,
+            1096
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              1062,
+              581,
+              1094
+            ]
+          ],
+          "themes": [
+            "疯象"
+          ]
+        }
+      ],
+      "preferences_visible_roles": [
+        8,
+        9,
+        7,
+        12,
+        5,
+        11,
+        10,
+        4,
+        6,
+        2,
+        3
+      ],
+      "preferences_zero_vote_roles": [
+        1
+      ],
+      "cover_character_checks": [],
+      "performance_comment": null,
+      "sha256": "c9c6b0b410a0203b0fe7ec8388f5ca0f08d3edeb82ce826aadebf007823e8bd7"
+    },
+    {
+      "name": "08_逃生常用角色_2026-11-10.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 70,
+      "avatar_scale_checks": [
+        {
+          "hero_id": 20,
+          "avatar_height": 40,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            544,
+            172,
+            584
+          ],
+          "rank_box": [
+            85,
+            557.4,
+            111,
+            572.4
+          ],
+          "name_box": [
+            184,
+            550.4,
+            424,
+            580.4
+          ]
+        },
+        {
+          "hero_id": 16,
+          "avatar_height": 39,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            601,
+            172,
+            640
+          ],
+          "rank_box": [
+            85,
+            614.1999999999999,
+            111,
+            629.1999999999999
+          ],
+          "name_box": [
+            184,
+            607.1999999999999,
+            394,
+            637.1999999999999
+          ]
+        },
+        {
+          "hero_id": 17,
+          "avatar_height": 42,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            657,
+            172,
+            699
+          ],
+          "rank_box": [
+            85,
+            671.0,
+            111,
+            686.0
+          ],
+          "name_box": [
+            184,
+            664.0,
+            334,
+            694.0
+          ]
+        },
+        {
+          "hero_id": 11,
+          "avatar_height": 44,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            712,
+            172,
+            756
+          ],
+          "rank_box": [
+            85,
+            727.8,
+            111,
+            742.8
+          ],
+          "name_box": [
+            184,
+            720.8,
+            364,
+            749.8
+          ]
+        },
+        {
+          "hero_id": 5,
+          "avatar_height": 48,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            767,
+            171,
+            815
+          ],
+          "rank_box": [
+            85,
+            784.6,
+            111,
+            799.6
+          ],
+          "name_box": [
+            184,
+            777.6,
+            394,
+            806.6
+          ]
+        },
+        {
+          "hero_id": 6,
+          "avatar_height": 48,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            125,
+            824,
+            171,
+            872
+          ],
+          "rank_box": [
+            85,
+            841.4,
+            111,
+            856.4
+          ],
+          "name_box": [
+            184,
+            834.4,
+            394,
+            863.4
+          ]
+        },
+        {
+          "hero_id": 7,
+          "avatar_height": 48,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            128,
+            881,
+            168,
+            929
+          ],
+          "rank_box": [
+            85,
+            898.1999999999999,
+            111,
+            913.1999999999999
+          ],
+          "name_box": [
+            184,
+            891.1999999999999,
+            424,
+            920.1999999999999
+          ]
+        },
+        {
+          "hero_id": 3,
+          "avatar_height": 47,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            937,
+            172,
+            984
+          ],
+          "rank_box": [
+            85,
+            954.9999999999999,
+            111,
+            969.9999999999999
+          ],
+          "name_box": [
+            184,
+            947.9999999999999,
+            394,
+            976.9999999999999
+          ]
+        },
+        {
+          "hero_id": 15,
+          "avatar_height": 41,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            997,
+            172,
+            1038
+          ],
+          "rank_box": [
+            85,
+            1011.8,
+            111,
+            1026.8
+          ],
+          "name_box": [
+            184,
+            1004.8,
+            394,
+            1033.8
+          ]
+        },
+        {
+          "hero_id": 18,
+          "avatar_height": 42,
+          "rank_digit_height": 15.0,
+          "avatar_box": [
+            124,
+            1054,
+            172,
+            1096
+          ],
+          "rank_box": [
+            85,
+            1068.6000000000001,
+            111,
+            1083.6000000000001
+          ],
+          "name_box": [
+            184,
+            1061.6000000000001,
+            364,
+            1090.6000000000001
+          ]
+        }
+      ],
+      "metric_layout_checks": [],
+      "header_layout_checks": [],
+      "role_frame_checks": [
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            20
+          ],
+          "box": [
+            80,
+            537.0,
+            886,
+            591.8
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            16
+          ],
+          "box": [
+            80,
+            593.8,
+            886,
+            648.5999999999999
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            17
+          ],
+          "box": [
+            80,
+            650.6,
+            886,
+            705.4
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            11
+          ],
+          "box": [
+            80,
+            707.4,
+            886,
+            762.1999999999999
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            5
+          ],
+          "box": [
+            80,
+            764.2,
+            886,
+            819.0
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            6
+          ],
+          "box": [
+            80,
+            821.0,
+            886,
+            875.8
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            7
+          ],
+          "box": [
+            80,
+            877.8,
+            886,
+            932.5999999999999
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            3
+          ],
+          "box": [
+            80,
+            934.5999999999999,
+            886,
+            989.3999999999999
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            15
+          ],
+          "box": [
+            80,
+            991.4,
+            886,
+            1046.2
+          ],
+          "compact": true
+        },
+        {
+          "camp": "survivor",
+          "hero_ids": [
+            18
+          ],
+          "box": [
+            80,
+            1048.2,
+            886,
+            1103.0
+          ],
+          "compact": true
+        }
+      ],
+      "role_frame_decor_checks": [
+        {
+          "box": [
+            80,
+            537,
+            886,
+            591
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            20
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            544,
+            879,
+            584
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              547,
+              581,
+              580
+            ]
+          ],
+          "themes": [
+            "行刑官"
+          ]
+        },
+        {
+          "box": [
+            80,
+            593,
+            886,
+            648
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            16
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            600,
+            879,
+            641
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              604,
+              581,
+              637
+            ]
+          ],
+          "themes": [
+            "船长"
+          ]
+        },
+        {
+          "box": [
+            80,
+            650,
+            886,
+            705
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            17
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            657,
+            879,
+            698
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              662,
+              581,
+              693
+            ]
+          ],
+          "themes": [
+            "灵媒"
+          ]
+        },
+        {
+          "box": [
+            80,
+            707,
+            886,
+            762
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            11
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            714,
+            879,
+            755
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              719,
+              581,
+              750
+            ]
+          ],
+          "themes": [
+            "报童"
+          ]
+        },
+        {
+          "box": [
+            80,
+            764,
+            886,
+            819
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            5
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            771,
+            879,
+            812
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              776,
+              581,
+              807
+            ]
+          ],
+          "themes": [
+            "矿工"
+          ]
+        },
+        {
+          "box": [
+            80,
+            821,
+            886,
+            875
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            6
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            828,
+            879,
+            868
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              833,
+              581,
+              863
+            ]
+          ],
+          "themes": [
+            "医生"
+          ]
+        },
+        {
+          "box": [
+            80,
+            877,
+            886,
+            932
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            7
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            884,
+            879,
+            925
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              888,
+              581,
+              920
+            ]
+          ],
+          "themes": [
+            "魔术师"
+          ]
+        },
+        {
+          "box": [
+            80,
+            934,
+            886,
+            989
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            3
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            941,
+            879,
+            982
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              946,
+              581,
+              977
+            ]
+          ],
+          "themes": [
+            "舞女"
+          ]
+        },
+        {
+          "box": [
+            80,
+            991,
+            886,
+            1046
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            15
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            998,
+            879,
+            1039
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              1000,
+              581,
+              1036
+            ]
+          ],
+          "themes": [
+            "黑拳"
+          ]
+        },
+        {
+          "box": [
+            80,
+            1048,
+            886,
+            1103
+          ],
+          "camp": "survivor",
+          "hero_ids": [
+            18
+          ],
+          "compact": true,
+          "protected_core": [
+            87,
+            1055,
+            879,
+            1096
+          ],
+          "ornament_boxes": [
+            [
+              548,
+              1059,
+              581,
+              1092
+            ]
+          ],
+          "themes": [
+            "主教"
+          ]
+        }
+      ],
+      "preferences_visible_roles": [
+        20,
+        16,
+        17,
+        11,
+        5,
+        6,
+        7,
+        3,
+        15,
+        18
+      ],
+      "preferences_zero_vote_roles": [
+        2,
+        4,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "cover_character_checks": [],
+      "performance_comment": null,
+      "sha256": "81b3d5d0c86e5caebe3c61829052af1db1905f6e2337da8843b22d76599f030b"
+    },
+    {
+      "name": "09_统计口径说明_2026-11-10.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 28,
+      "avatar_scale_checks": [],
+      "metric_layout_checks": [],
+      "header_layout_checks": [],
+      "role_frame_checks": [],
+      "role_frame_decor_checks": [],
+      "preferences_visible_roles": [],
+      "preferences_zero_vote_roles": [],
+      "cover_character_checks": [],
+      "performance_comment": null,
+      "sha256": "4513870daa8f1e50d2805eda5d2a3186b5537236b3fc6791afd028aed0fc11fd"
+    }
+  ]
+}

@@ -1,0 +1,1550 @@
+{
+  "schema_version": 1,
+  "run_id": "20261109_135100",
+  "snapshot_date": "2026-11-09",
+  "collection_started_at": "2026-11-09T13:51:02.770996+08:00",
+  "collected_at": "2026-11-09T15:00:48.867587+08:00",
+  "policy_version": "all-participants-no-ai-1347-v2",
+  "scope": "当天单批采集的最近可查公开战绩涉及对局，去重后统计全部参赛者",
+  "date_definition": "北京时间采集日期，不是对局发生日期；不合并往日快照",
+  "pick_rate_definition": "角色出场人次 / 本阵营总人次；同局重复角色逐人累计",
+  "match_count": 3034,
+  "participant_picks": 30340,
+  "top_each": 300,
+  "leaderboard_players": 599,
+  "public_players": 304,
+  "unavailable_players": 295,
+  "battle_time_min": "2026-10-27T21:45:04+08:00",
+  "battle_time_max": "2026-11-08T23:00:19+08:00",
+  "sides": {
+    "hunter": {
+      "sample_picks": 6068,
+      "roles": [
+        {
+          "hero_id": 8,
+          "name": "礼温（血衣教师）",
+          "picks": 1971,
+          "pick_rate_percent": "32.48",
+          "rank": 1,
+          "change_status": "compared",
+          "previous_rank": 1,
+          "previous_pick_rate_percent": "32.48",
+          "rank_change": 0,
+          "rate_change_pp": "0.00"
+        },
+        {
+          "hero_id": 9,
+          "name": "梵蒂娅（影爪）",
+          "picks": 1403,
+          "pick_rate_percent": "23.12",
+          "rank": 2,
+          "change_status": "compared",
+          "previous_rank": 2,
+          "previous_pick_rate_percent": "22.76",
+          "rank_change": 0,
+          "rate_change_pp": "0.36"
+        },
+        {
+          "hero_id": 7,
+          "name": "海瑟（丧心护士）",
+          "picks": 866,
+          "pick_rate_percent": "14.27",
+          "rank": 3,
+          "change_status": "compared",
+          "previous_rank": 3,
+          "previous_pick_rate_percent": "13.25",
+          "rank_change": 0,
+          "rate_change_pp": "1.02"
+        },
+        {
+          "hero_id": 10,
+          "name": "桃乐丝（转校生）",
+          "picks": 393,
+          "pick_rate_percent": "6.48",
+          "rank": 4,
+          "change_status": "compared",
+          "previous_rank": 4,
+          "previous_pick_rate_percent": "6.91",
+          "rank_change": 0,
+          "rate_change_pp": "-0.43"
+        },
+        {
+          "hero_id": 11,
+          "name": "贝琳达（画中女郎）",
+          "picks": 305,
+          "pick_rate_percent": "5.03",
+          "rank": 5,
+          "change_status": "compared",
+          "previous_rank": 6,
+          "previous_pick_rate_percent": "4.72",
+          "rank_change": 1,
+          "rate_change_pp": "0.31"
+        },
+        {
+          "hero_id": 5,
+          "name": "雷蒙德（困兽）",
+          "picks": 292,
+          "pick_rate_percent": "4.81",
+          "rank": 6,
+          "change_status": "compared",
+          "previous_rank": 5,
+          "previous_pick_rate_percent": "5.24",
+          "rank_change": -1,
+          "rate_change_pp": "-0.43"
+        },
+        {
+          "hero_id": 4,
+          "name": "艾琳（魔警）",
+          "picks": 224,
+          "pick_rate_percent": "3.69",
+          "rank": 7,
+          "change_status": "compared",
+          "previous_rank": 8,
+          "previous_pick_rate_percent": "3.77",
+          "rank_change": 1,
+          "rate_change_pp": "-0.08"
+        },
+        {
+          "hero_id": 12,
+          "name": "沈昭（少盟主）",
+          "picks": 218,
+          "pick_rate_percent": "3.59",
+          "rank": 8,
+          "change_status": "compared",
+          "previous_rank": 7,
+          "previous_pick_rate_percent": "4.22",
+          "rank_change": -1,
+          "rate_change_pp": "-0.63"
+        },
+        {
+          "hero_id": 6,
+          "name": "佩姬（冥蛇）",
+          "picks": 201,
+          "pick_rate_percent": "3.31",
+          "rank": 9,
+          "change_status": "compared",
+          "previous_rank": 9,
+          "previous_pick_rate_percent": "3.49",
+          "rank_change": 0,
+          "rate_change_pp": "-0.18"
+        },
+        {
+          "hero_id": 2,
+          "name": "阿巴（怨灵小丑）",
+          "picks": 96,
+          "pick_rate_percent": "1.58",
+          "rank": 10,
+          "change_status": "compared",
+          "previous_rank": 11,
+          "previous_pick_rate_percent": "1.31",
+          "rank_change": 1,
+          "rate_change_pp": "0.27"
+        },
+        {
+          "hero_id": 3,
+          "name": "莫比（疯象）",
+          "picks": 61,
+          "pick_rate_percent": "1.01",
+          "rank": 11,
+          "change_status": "compared",
+          "previous_rank": 10,
+          "previous_pick_rate_percent": "1.41",
+          "rank_change": -1,
+          "rate_change_pp": "-0.40"
+        },
+        {
+          "hero_id": 1,
+          "name": "斯黛拉（哑女）",
+          "picks": 38,
+          "pick_rate_percent": "0.63",
+          "rank": 12,
+          "change_status": "compared",
+          "previous_rank": 12,
+          "previous_pick_rate_percent": "0.45",
+          "rank_change": 0,
+          "rate_change_pp": "0.18"
+        }
+      ]
+    },
+    "survivor": {
+      "sample_picks": 24272,
+      "roles": [
+        {
+          "hero_id": 5,
+          "name": "卢修斯（矿工）",
+          "picks": 5492,
+          "pick_rate_percent": "22.63",
+          "rank": 1,
+          "change_status": "compared",
+          "previous_rank": 1,
+          "previous_pick_rate_percent": "22.60",
+          "rank_change": 0,
+          "rate_change_pp": "0.03"
+        },
+        {
+          "hero_id": 11,
+          "name": "米隆（报童）",
+          "picks": 3036,
+          "pick_rate_percent": "12.51",
+          "rank": 2,
+          "change_status": "compared",
+          "previous_rank": 2,
+          "previous_pick_rate_percent": "12.44",
+          "rank_change": 0,
+          "rate_change_pp": "0.07"
+        },
+        {
+          "hero_id": 20,
+          "name": "比努斯（行刑官）",
+          "picks": 3015,
+          "pick_rate_percent": "12.42",
+          "rank": 3,
+          "change_status": "compared",
+          "previous_rank": 3,
+          "previous_pick_rate_percent": "12.41",
+          "rank_change": 0,
+          "rate_change_pp": "0.01"
+        },
+        {
+          "hero_id": 17,
+          "name": "曦（灵媒）",
+          "picks": 2976,
+          "pick_rate_percent": "12.26",
+          "rank": 4,
+          "change_status": "compared",
+          "previous_rank": 4,
+          "previous_pick_rate_percent": "12.25",
+          "rank_change": 0,
+          "rate_change_pp": "0.01"
+        },
+        {
+          "hero_id": 6,
+          "name": "桑吉斯（医生）",
+          "picks": 2962,
+          "pick_rate_percent": "12.20",
+          "rank": 5,
+          "change_status": "compared",
+          "previous_rank": 5,
+          "previous_pick_rate_percent": "12.18",
+          "rank_change": 0,
+          "rate_change_pp": "0.02"
+        },
+        {
+          "hero_id": 16,
+          "name": "歌萝佩（船长）",
+          "picks": 2872,
+          "pick_rate_percent": "11.83",
+          "rank": 6,
+          "change_status": "compared",
+          "previous_rank": 6,
+          "previous_pick_rate_percent": "11.81",
+          "rank_change": 0,
+          "rate_change_pp": "0.02"
+        },
+        {
+          "hero_id": 7,
+          "name": "克莱蕾（魔术师）",
+          "picks": 1328,
+          "pick_rate_percent": "5.47",
+          "rank": 7,
+          "change_status": "compared",
+          "previous_rank": 7,
+          "previous_pick_rate_percent": "5.47",
+          "rank_change": 0,
+          "rate_change_pp": "0.00"
+        },
+        {
+          "hero_id": 15,
+          "name": "瓦格纳（黑拳）",
+          "picks": 942,
+          "pick_rate_percent": "3.88",
+          "rank": 8,
+          "change_status": "compared",
+          "previous_rank": 8,
+          "previous_pick_rate_percent": "3.60",
+          "rank_change": 0,
+          "rate_change_pp": "0.28"
+        },
+        {
+          "hero_id": 10,
+          "name": "苏（爆破师）",
+          "picks": 443,
+          "pick_rate_percent": "1.83",
+          "rank": 9,
+          "change_status": "compared",
+          "previous_rank": 9,
+          "previous_pick_rate_percent": "1.95",
+          "rank_change": 0,
+          "rate_change_pp": "-0.12"
+        },
+        {
+          "hero_id": 3,
+          "name": "莉莉丝（舞女）",
+          "picks": 436,
+          "pick_rate_percent": "1.80",
+          "rank": 10,
+          "change_status": "compared",
+          "previous_rank": 10,
+          "previous_pick_rate_percent": "1.82",
+          "rank_change": 0,
+          "rate_change_pp": "-0.02"
+        },
+        {
+          "hero_id": 23,
+          "name": "小阿娇（歌女）",
+          "picks": 194,
+          "pick_rate_percent": "0.80",
+          "rank": 11,
+          "change_status": "compared",
+          "previous_rank": 11,
+          "previous_pick_rate_percent": "0.91",
+          "rank_change": 0,
+          "rate_change_pp": "-0.11"
+        },
+        {
+          "hero_id": 24,
+          "name": "陈横（车夫）",
+          "picks": 136,
+          "pick_rate_percent": "0.56",
+          "rank": 12,
+          "change_status": "compared",
+          "previous_rank": 12,
+          "previous_pick_rate_percent": "0.64",
+          "rank_change": 0,
+          "rate_change_pp": "-0.08"
+        },
+        {
+          "hero_id": 13,
+          "name": "劳埃德（管家）",
+          "picks": 120,
+          "pick_rate_percent": "0.49",
+          "rank": 13,
+          "change_status": "compared",
+          "previous_rank": 13,
+          "previous_pick_rate_percent": "0.49",
+          "rank_change": 0,
+          "rate_change_pp": "0.00"
+        },
+        {
+          "hero_id": 18,
+          "name": "蓝慈（主教）",
+          "picks": 75,
+          "pick_rate_percent": "0.31",
+          "rank": 14,
+          "change_status": "compared",
+          "previous_rank": 15,
+          "previous_pick_rate_percent": "0.31",
+          "rank_change": 1,
+          "rate_change_pp": "0.00"
+        },
+        {
+          "hero_id": 19,
+          "name": "赫拉（炼金师）",
+          "picks": 53,
+          "pick_rate_percent": "0.22",
+          "rank": 15,
+          "change_status": "compared",
+          "previous_rank": 14,
+          "previous_pick_rate_percent": "0.33",
+          "rank_change": -1,
+          "rate_change_pp": "-0.11"
+        },
+        {
+          "hero_id": 22,
+          "name": "伊拉拉（学生会长）",
+          "picks": 45,
+          "pick_rate_percent": "0.19",
+          "rank": 16,
+          "change_status": "compared",
+          "previous_rank": 16,
+          "previous_pick_rate_percent": "0.16",
+          "rank_change": 0,
+          "rate_change_pp": "0.03"
+        },
+        {
+          "hero_id": 9,
+          "name": "亨特（猎人）",
+          "picks": 41,
+          "pick_rate_percent": "0.17",
+          "rank": 17,
+          "change_status": "compared",
+          "previous_rank": 18,
+          "previous_pick_rate_percent": "0.14",
+          "rank_change": 1,
+          "rate_change_pp": "0.03"
+        },
+        {
+          "hero_id": 12,
+          "name": "伊文（水鬼）",
+          "picks": 34,
+          "pick_rate_percent": "0.14",
+          "rank": 18,
+          "change_status": "compared",
+          "previous_rank": 17,
+          "previous_pick_rate_percent": "0.16",
+          "rank_change": -1,
+          "rate_change_pp": "-0.02"
+        },
+        {
+          "hero_id": 4,
+          "name": "托兰（士兵）",
+          "picks": 31,
+          "pick_rate_percent": "0.13",
+          "rank": 19,
+          "change_status": "compared",
+          "previous_rank": 19,
+          "previous_pick_rate_percent": "0.12",
+          "rank_change": 0,
+          "rate_change_pp": "0.01"
+        },
+        {
+          "hero_id": 14,
+          "name": "伊万德（科学家）",
+          "picks": 16,
+          "pick_rate_percent": "0.07",
+          "rank": 20,
+          "change_status": "compared",
+          "previous_rank": 21,
+          "previous_pick_rate_percent": "0.07",
+          "rank_change": 1,
+          "rate_change_pp": "0.00"
+        },
+        {
+          "hero_id": 8,
+          "name": "多萝西娅（贵族）",
+          "picks": 14,
+          "pick_rate_percent": "0.06",
+          "rank": 21,
+          "change_status": "compared",
+          "previous_rank": 20,
+          "previous_pick_rate_percent": "0.11",
+          "rank_change": -1,
+          "rate_change_pp": "-0.05"
+        },
+        {
+          "hero_id": 2,
+          "name": "美狄亚（驯兽师）",
+          "picks": 11,
+          "pick_rate_percent": "0.05",
+          "rank": 22,
+          "change_status": "compared",
+          "previous_rank": 22,
+          "previous_pick_rate_percent": "0.03",
+          "rank_change": 0,
+          "rate_change_pp": "0.02"
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "available": true,
+    "snapshot_date": "2026-11-07",
+    "calendar_gap_days": 2,
+    "label": "较上期11.07",
+    "file": "outputs/daily_images/2026-11-07/baseline_from_images.json",
+    "sha256": "b25a43f1612fb0e223bf1749d992ed055ec20d8a91a4649aae82f89686070308",
+    "origin": "完整发布图片逐行转录；人次、名次、百分比均已交叉核对",
+    "rate_change_definition": "本期显示出场率减去上期显示出场率，单位为百分点；保留两位小数"
+  },
+  "source_sha256": "2cfa69c801a054366b3bea75f7ba461f6fe99786174c66ee4b51eef3838ad19e",
+  "source_file": "capture/analysis/20261109_135100/全员发布原始汇总.json",
+  "template_version": 5,
+  "layout": {
+    "platform": "douyin_photo",
+    "aspect_ratio": "3:4",
+    "size": [
+      1080,
+      1440
+    ],
+    "safe_box": [
+      64,
+      140,
+      900,
+      1216
+    ],
+    "right_gutter_px": 180,
+    "bottom_gutter_px": 224,
+    "overlay_preview": "示意遮挡，不是抖音实机截图；具体位置随设备、版本和文案长度变化"
+  },
+  "decoration": {
+    "source": "AI-created themed border; game portraits use verified original PNGs",
+    "file": "collector/data/poster_decor/night_border_v1.png",
+    "sha256": "e405a8130ce2028d330ad18fb2352bde819a5c1be5c5310b34e61be6e588375c",
+    "brass_corner_sha256": "e4923e877f28adfa61a3eab2e90577731c57d551d83b3d7c73b7ce761f05b371",
+    "panel_styles": [
+      "雕花铜饰",
+      "蒸汽管道",
+      "档案纸签",
+      "旧木板",
+      "警戒封条",
+      "幽光裂纹"
+    ]
+  },
+  "typography": {
+    "title": "ZCOOL KuaiLe",
+    "body": "NotoSansSC-VF",
+    "numbers_and_dates": "NotoSansSC-VF",
+    "all_text_artistic": false,
+    "font_file": "NotoSansSC-VF.ttf",
+    "title_font_license": "OFL-1.1"
+  },
+  "art": {
+    "source": "installed com.netease.party game art via cc.FileUtils",
+    "avatar_roles": 34,
+    "manifest_sha256": "bdee3788291416768335b63b8676f970eb3224816b9726723cb8d175bd716ed1"
+  },
+  "images": [
+    {
+      "name": "01_封面_2026-11-09.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 20,
+      "avatar_scale_checks": [],
+      "metric_layout_checks": [],
+      "header_layout_checks": [],
+      "sha256": "292cc8e785f6d6d2ee53e032dc8c0723ad7cf8e5428c85aff9b3bf0c17a056b0"
+    },
+    {
+      "name": "02_追捕出场率_2026-11-09.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 105,
+      "avatar_scale_checks": [
+        {
+          "hero_id": 8,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            488.5,
+            108,
+            505.5
+          ],
+          "avatar_box": [
+            120,
+            472,
+            167,
+            520
+          ],
+          "name_box": [
+            180,
+            482.5,
+            412,
+            512.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 13,
+          "previous_avatar_gap": null
+        },
+        {
+          "hero_id": 9,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            545.5,
+            108,
+            562.5
+          ],
+          "avatar_box": [
+            125,
+            529,
+            163,
+            577
+          ],
+          "name_box": [
+            180,
+            540.5,
+            383,
+            569.5
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 17,
+          "previous_avatar_gap": 9
+        },
+        {
+          "hero_id": 7,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            602.5,
+            108,
+            619.5
+          ],
+          "avatar_box": [
+            125,
+            586,
+            163,
+            634
+          ],
+          "name_box": [
+            180,
+            597.5,
+            412,
+            626.5
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 17,
+          "previous_avatar_gap": 9
+        },
+        {
+          "hero_id": 10,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            659.5,
+            109,
+            676.5
+          ],
+          "avatar_box": [
+            126,
+            643,
+            162,
+            691
+          ],
+          "name_box": [
+            180,
+            654.5,
+            412,
+            682.5
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 18,
+          "previous_avatar_gap": 9
+        },
+        {
+          "hero_id": 11,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            716.5,
+            108,
+            733.5
+          ],
+          "avatar_box": [
+            120,
+            700,
+            167,
+            748
+          ],
+          "name_box": [
+            180,
+            711.5,
+            423,
+            738.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 13,
+          "previous_avatar_gap": 9
+        },
+        {
+          "hero_id": 5,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            773.5,
+            108,
+            790.5
+          ],
+          "avatar_box": [
+            127,
+            757,
+            160,
+            805
+          ],
+          "name_box": [
+            180,
+            767.5,
+            383,
+            796.5
+          ],
+          "rank_avatar_gap": 19,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 9
+        },
+        {
+          "hero_id": 4,
+          "avatar_height": 40,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            830.5,
+            108,
+            847.5
+          ],
+          "avatar_box": [
+            120,
+            818,
+            168,
+            858
+          ],
+          "name_box": [
+            180,
+            825.5,
+            354,
+            853.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 12,
+          "previous_avatar_gap": 13
+        },
+        {
+          "hero_id": 12,
+          "avatar_height": 46,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            887.5,
+            108,
+            904.5
+          ],
+          "avatar_box": [
+            120,
+            872,
+            168,
+            918
+          ],
+          "name_box": [
+            180,
+            882.5,
+            383,
+            910.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 12,
+          "previous_avatar_gap": 14
+        },
+        {
+          "hero_id": 6,
+          "avatar_height": 48,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            944.5,
+            108,
+            961.5
+          ],
+          "avatar_box": [
+            128,
+            928,
+            160,
+            976
+          ],
+          "name_box": [
+            180,
+            938.5,
+            354,
+            967.5
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 10
+        },
+        {
+          "hero_id": 2,
+          "avatar_height": 43,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            1001.5,
+            108,
+            1018.5
+          ],
+          "avatar_box": [
+            120,
+            987,
+            168,
+            1030
+          ],
+          "name_box": [
+            180,
+            996.5,
+            412,
+            1024.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 12,
+          "previous_avatar_gap": 11
+        },
+        {
+          "hero_id": 3,
+          "avatar_height": 43,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            1058.5,
+            108,
+            1075.5
+          ],
+          "avatar_box": [
+            120,
+            1044,
+            168,
+            1087
+          ],
+          "name_box": [
+            180,
+            1053.5,
+            354,
+            1081.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 12,
+          "previous_avatar_gap": 14
+        },
+        {
+          "hero_id": 1,
+          "avatar_height": 40,
+          "rank_digit_height": 17.0,
+          "rank_box": [
+            82,
+            1115.5,
+            108,
+            1132.5
+          ],
+          "avatar_box": [
+            120,
+            1103,
+            168,
+            1143
+          ],
+          "name_box": [
+            180,
+            1110.5,
+            383,
+            1138.5
+          ],
+          "rank_avatar_gap": 12,
+          "avatar_name_gap": 12,
+          "previous_avatar_gap": 16
+        }
+      ],
+      "metric_layout_checks": [
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 12
+        },
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 11
+        },
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 12
+        }
+      ],
+      "header_layout_checks": [
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            817,
+            222,
+            885,
+            280
+          ],
+          "horizontal_gap": 167
+        },
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            690,
+            215,
+            762,
+            276
+          ],
+          "horizontal_gap": 40
+        },
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            745,
+            191,
+            847,
+            278
+          ],
+          "horizontal_gap": 95
+        }
+      ],
+      "sha256": "1f0aebef8677e22c0206a247cbef992b27b0e6e1b7c27f9d9dc291586b7b7fa8"
+    },
+    {
+      "name": "03_逃生出场率_2026-11-09.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 173,
+      "avatar_scale_checks": [
+        {
+          "hero_id": 5,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            470.0,
+            107,
+            485.0
+          ],
+          "avatar_box": [
+            127,
+            460,
+            160,
+            494
+          ],
+          "name_box": [
+            180,
+            465.0,
+            355,
+            490.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": null
+        },
+        {
+          "hero_id": 11,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            504.0,
+            107,
+            519.0
+          ],
+          "avatar_box": [
+            125,
+            494,
+            162,
+            528
+          ],
+          "name_box": [
+            180,
+            499.0,
+            330,
+            524.0
+          ],
+          "rank_avatar_gap": 18,
+          "avatar_name_gap": 18,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 20,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            538.0,
+            107,
+            553.0
+          ],
+          "avatar_box": [
+            123,
+            528,
+            164,
+            562
+          ],
+          "name_box": [
+            180,
+            533.0,
+            380,
+            558.0
+          ],
+          "rank_avatar_gap": 16,
+          "avatar_name_gap": 16,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 17,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            572.0,
+            107,
+            587.0
+          ],
+          "avatar_box": [
+            124,
+            562,
+            163,
+            596
+          ],
+          "name_box": [
+            180,
+            567.0,
+            305,
+            592.0
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 17,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 6,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            606.0,
+            107,
+            621.0
+          ],
+          "avatar_box": [
+            128,
+            596,
+            160,
+            630
+          ],
+          "name_box": [
+            180,
+            601.0,
+            355,
+            626.0
+          ],
+          "rank_avatar_gap": 21,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 16,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            640.0,
+            107,
+            655.0
+          ],
+          "avatar_box": [
+            123,
+            630,
+            165,
+            664
+          ],
+          "name_box": [
+            180,
+            635.0,
+            355,
+            660.0
+          ],
+          "rank_avatar_gap": 16,
+          "avatar_name_gap": 15,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 7,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            674.0,
+            107,
+            689.0
+          ],
+          "avatar_box": [
+            130,
+            664,
+            158,
+            698
+          ],
+          "name_box": [
+            180,
+            669.0,
+            380,
+            694.0
+          ],
+          "rank_avatar_gap": 23,
+          "avatar_name_gap": 22,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 15,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            708.0,
+            107,
+            723.0
+          ],
+          "avatar_box": [
+            124,
+            698,
+            164,
+            732
+          ],
+          "name_box": [
+            180,
+            703.0,
+            355,
+            728.0
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 16,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 10,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            742.0,
+            107,
+            757.0
+          ],
+          "avatar_box": [
+            123,
+            732,
+            164,
+            766
+          ],
+          "name_box": [
+            180,
+            737.0,
+            330,
+            762.0
+          ],
+          "rank_avatar_gap": 16,
+          "avatar_name_gap": 16,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 3,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            776.0,
+            107,
+            791.0
+          ],
+          "avatar_box": [
+            126,
+            766,
+            161,
+            800
+          ],
+          "name_box": [
+            180,
+            771.0,
+            355,
+            796.0
+          ],
+          "rank_avatar_gap": 19,
+          "avatar_name_gap": 19,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 23,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            810.0,
+            107,
+            825.0
+          ],
+          "avatar_box": [
+            127,
+            800,
+            160,
+            834
+          ],
+          "name_box": [
+            180,
+            805.0,
+            355,
+            830.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 24,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            844.0,
+            107,
+            859.0
+          ],
+          "avatar_box": [
+            126,
+            834,
+            162,
+            868
+          ],
+          "name_box": [
+            180,
+            839.0,
+            330,
+            864.0
+          ],
+          "rank_avatar_gap": 19,
+          "avatar_name_gap": 18,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 13,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            878.0,
+            107,
+            893.0
+          ],
+          "avatar_box": [
+            127,
+            868,
+            160,
+            902
+          ],
+          "name_box": [
+            180,
+            873.0,
+            355,
+            898.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 18,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            912.0,
+            107,
+            927.0
+          ],
+          "avatar_box": [
+            124,
+            902,
+            163,
+            936
+          ],
+          "name_box": [
+            180,
+            907.0,
+            330,
+            932.0
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 17,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 19,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            946.0,
+            107,
+            961.0
+          ],
+          "avatar_box": [
+            124,
+            936,
+            164,
+            970
+          ],
+          "name_box": [
+            180,
+            941.0,
+            355,
+            966.0
+          ],
+          "rank_avatar_gap": 17,
+          "avatar_name_gap": 16,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 22,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            980.0,
+            107,
+            995.0
+          ],
+          "avatar_box": [
+            125,
+            970,
+            162,
+            1004
+          ],
+          "name_box": [
+            180,
+            975.0,
+            405,
+            1000.0
+          ],
+          "rank_avatar_gap": 18,
+          "avatar_name_gap": 18,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 9,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1014.0,
+            107,
+            1029.0
+          ],
+          "avatar_box": [
+            127,
+            1004,
+            161,
+            1038
+          ],
+          "name_box": [
+            180,
+            1009.0,
+            330,
+            1034.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 19,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 12,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1048.0,
+            107,
+            1063.0
+          ],
+          "avatar_box": [
+            127,
+            1038,
+            161,
+            1072
+          ],
+          "name_box": [
+            180,
+            1043.0,
+            330,
+            1068.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 19,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 4,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1082.0,
+            107,
+            1097.0
+          ],
+          "avatar_box": [
+            129,
+            1072,
+            158,
+            1106
+          ],
+          "name_box": [
+            180,
+            1077.0,
+            330,
+            1102.0
+          ],
+          "rank_avatar_gap": 22,
+          "avatar_name_gap": 22,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 14,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1116.0,
+            107,
+            1131.0
+          ],
+          "avatar_box": [
+            126,
+            1106,
+            162,
+            1140
+          ],
+          "name_box": [
+            180,
+            1111.0,
+            380,
+            1136.0
+          ],
+          "rank_avatar_gap": 19,
+          "avatar_name_gap": 18,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 8,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1150.0,
+            107,
+            1165.0
+          ],
+          "avatar_box": [
+            127,
+            1140,
+            160,
+            1174
+          ],
+          "name_box": [
+            180,
+            1145.0,
+            380,
+            1170.0
+          ],
+          "rank_avatar_gap": 20,
+          "avatar_name_gap": 20,
+          "previous_avatar_gap": 0
+        },
+        {
+          "hero_id": 2,
+          "avatar_height": 34,
+          "rank_digit_height": 15.0,
+          "rank_box": [
+            83,
+            1184.0,
+            107,
+            1199.0
+          ],
+          "avatar_box": [
+            126,
+            1174,
+            161,
+            1208
+          ],
+          "name_box": [
+            180,
+            1179.0,
+            380,
+            1204.0
+          ],
+          "rank_avatar_gap": 19,
+          "avatar_name_gap": 19,
+          "previous_avatar_gap": 0
+        }
+      ],
+      "metric_layout_checks": [
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 12
+        },
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 11
+        },
+        {
+          "value_top_padding": 21,
+          "label_bottom_padding": 12
+        }
+      ],
+      "header_layout_checks": [
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            817,
+            218,
+            885,
+            284
+          ],
+          "horizontal_gap": 167
+        },
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            690,
+            211,
+            762,
+            281
+          ],
+          "horizontal_gap": 40
+        },
+        {
+          "comparison_box": [
+            521,
+            273,
+            650,
+            296
+          ],
+          "portrait_box": [
+            745,
+            185,
+            847,
+            284
+          ],
+          "horizontal_gap": 95
+        }
+      ],
+      "sha256": "0b129adfd6d7dbe5068498f07500a15f4083b12c92b591fe94cd667889c8e8cc"
+    },
+    {
+      "name": "04_统计口径说明_2026-11-09.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "critical_elements_checked": 23,
+      "avatar_scale_checks": [],
+      "metric_layout_checks": [],
+      "header_layout_checks": [],
+      "sha256": "d262eee29892a1e5426c64189f669ca3300fe701813d4cf1db4e24735cd2af4a"
+    }
+  ]
+}

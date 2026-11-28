@@ -1,0 +1,56 @@
+/* 全局样式：暗色"惊魂夜"主题 */
+page {
+  background: #12141c;
+  color: #e8eaf2;
+  font-size: 28rpx;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* 通用卡片 */
+.muted { color: #7a8199; font-size: 22rpx; line-height: 1.6; }
+.card {
+  background: #1b1f2d;
+  border-radius: 20rpx;
+  padding: 28rpx;
+  margin: 20rpx 24rpx;
+  box-shadow: 0 4rpx 24rpx rgba(0, 0, 0, 0.35);
+}
+
+/* 通用小标签 */
+.tag {
+  display: inline-block;
+  font-size: 20rpx;
+  padding: 4rpx 14rpx;
+  border-radius: 999rpx;
+  background: #2a3040;
+  color: #9aa3bd;
+}
+.tag.warn {
+  background: rgba(255, 176, 32, 0.15);
+  color: #ffb020;
+}
+
+/* 条形图条 */
+.bar-track {
+  height: 14rpx;
+  background: #262b3b;
+  border-radius: 999rpx;
+  overflow: hidden;
+  flex: 1;
+}
+.bar-fill {
+  height: 100%;
+  border-radius: 999rpx;
+  transition: width 0.4s ease;
+}
+.bar-fill.pick { background: linear-gradient(90deg, #2f7cf6, #4da3ff); }
+.bar-fill.win { background: linear-gradient(90deg, #18c79a, #4de2c2); }
+.bar-fill.win.hunter { background: linear-gradient(90deg, #e0483e, #ff7a5c); }
+
+/* 空态/加载 */
+.empty {
+  text-align: center;
+  color: #7a8199;
+  padding: 80rpx 0;
+  font-size: 26rpx;
+}

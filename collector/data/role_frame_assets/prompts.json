@@ -1,0 +1,85 @@
+{
+  "tool": "built-in image_gen",
+  "intent": "stylized-concept, then background-extraction for hunter and survivor B",
+  "shared_generation_prompt": "Production transparent sprite atlas of richly hand-painted, dimensional vintage gothic horror game UI frame ornaments. Aged brass, weathered iron, cloth, wood, glass and gems, teal moonlit rim light and restrained warm highlights. Distinct isolated clusters of recognizable profession props and curling edge embellishments, no uniform medallions, no text, labels, grid lines, faces or card backgrounds. Four equal columns, generous transparent gutters, no cell crossing.",
+  "sheets": [
+    {
+      "file": "atlas_hunter_v1.png",
+      "rows": 3,
+      "columns": 4,
+      "subjects_in_row_major_order": [
+        "缝线面具与破铃",
+        "小丑帽与菱形铃铛",
+        "象耳象鼻与獠牙",
+        "警徽与锁链手铐",
+        "兽夹与铁链",
+        "盘蛇与分叉蛇信",
+        "刻度针筒与卷纱绷带",
+        "滴血课本与刻度戒尺",
+        "黑猫眼耳、卷尾与切面珠宝",
+        "兔子玩偶",
+        "雕框肖像与画笔",
+        "刀刃、长枪与烈焰"
+      ],
+      "unused_cells": "empty alpha transparency"
+    },
+    {
+      "file": "atlas_survivor_a_v1.png",
+      "rows": 4,
+      "columns": 4,
+      "subjects_in_row_major_order": [
+        "UNUSED PLACEHOLDER; not a real role; excluded from all outputs",
+        "驯兽鞭与火圈",
+        "欧式羽毛蕾丝扇与舞绸",
+        "军盾与刺刀",
+        "矿镐与提灯",
+        "药箱与医疗十字",
+        "高礼帽、纸牌与魔杖",
+        "王冠与宝石花边",
+        "猎枪",
+        "捆束炸药与引线",
+        "相机与报纸",
+        "鱼叉与海浪",
+        "茶杯与钥匙"
+      ],
+      "unused_cells": "empty alpha transparency"
+    },
+    {
+      "file": "atlas_survivor_b_v1.png",
+      "rows": 4,
+      "columns": 4,
+      "subjects_in_row_major_order": [
+        "原子轨道与粒子",
+        "拳套与缠手带",
+        "双帆船、旗帜、罗盘与海浪",
+        "水晶球与灵视之眼",
+        "主教冠与圣十字",
+        "炼金烧瓶与气泡",
+        "弯月长镰、缠握柄与垂链",
+        "鲁特琴与琴弦",
+        "学生徽章与签到夹板",
+        "复古麦克风与音符",
+        "辐条车轮与车辕",
+        "折扇与花枝",
+        "乞讨碗与木杖"
+      ],
+      "unused_cells": "empty alpha transparency"
+    }
+  ],
+  "critical_requests": [
+    "Captain: recognizable wooden sailing ship AND turquoise sea waves, rope and compass.",
+    "Executioner: long crescent scythe, chain and dark cloth, not a sword.",
+    "Nurse: glass syringe, needle and rolled white gauze bandages.",
+    "Shadow claw: full black cat with pointed ears and curled tail, purple gemstones, pearls and jewelry."
+  ],
+  "user_corrected_motifs": {
+    "hunter:10": "桃乐丝：兔子玩偶，移除书包与领带。",
+    "hunter:12": "沈昭：刀刃、长枪与大火。",
+    "survivor:3": "舞女：欧式羽毛蕾丝折扇与舞绸。",
+    "survivor:7": "魔术师：高礼帽、纸牌与魔杖。",
+    "survivor:9": "猎人：猎枪，移除弩箭。",
+    "survivor:11": "报童：相机与报纸。",
+    "survivor:12": "水鬼：鱼叉与海浪。"
+  },
+  "background_extraction_prompt": "Preserve all ornament designs, colors, positions and cell layout. Remove only pale white/gray paper and backdrop haze, including between prop elements. All background and gutters must be alpha-zero, with no bright matte fringe. Keep solid painted props opaque and preserve fine antialiased fur, chains, jewelry, cloth and water details. No resizing, rearranging, additions or text."
+}
